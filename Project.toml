@@ -1,0 +1,17 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+name = "WaveTimeSteppers"
+uuid = "e71bfc26-e85f-4b0d-938c-f5d036c101d7"
+authors = ["Dr. Denys Dutykh <contact@waterwavelab.org>"]
+version = "0.1.0"
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+WaterWaveBase = "afd7bf03-9ec5-4f70-bbf0-93a12d007ba5"
+
+[compat]
+LinearAlgebra = "1"
+Random = "1"
+WaterWaveBase = "0.1"
+julia = "1.10"

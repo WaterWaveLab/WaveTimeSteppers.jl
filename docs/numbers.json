@@ -1,0 +1,3836 @@
+{
+  "memory": {
+    "header": [
+      "Method",
+      "Bytes per mode",
+      "Arrays of state size"
+    ],
+    "digits": [
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "ETDRK43()",
+        560,
+        35
+      ],
+      [
+        "Krogstad43()",
+        592,
+        37
+      ],
+      [
+        "ETDRK54()",
+        816,
+        51
+      ],
+      [
+        "ETDRK54FSAL()",
+        768,
+        48
+      ],
+      [
+        "ETDHeun21()",
+        352,
+        22
+      ],
+      [
+        "LawsonDP54()",
+        416,
+        26
+      ]
+    ]
+  },
+  "response": {
+    "value": "0.11",
+    "digits": 0
+  },
+  "defect": {
+    "value": "0.37",
+    "digits": 0
+  },
+  "slope": {
+    "value": "147",
+    "digits": 0
+  },
+  "gainSteps": {
+    "value": 2000,
+    "digits": 0
+  },
+  "gainWith": {
+    "value": "3.1",
+    "digits": 0
+  },
+  "gainWithout": {
+    "value": "3.1",
+    "digits": 0
+  },
+  "gainMillion": {
+    "value": "22",
+    "digits": 0
+  },
+  "gainHalf": {
+    "value": "0.32",
+    "digits": 0
+  },
+  "gainHalfMillion": {
+    "value": "1.4",
+    "digits": 0
+  },
+  "gainLoss": {
+    "value": "3.2",
+    "digits": 0
+  },
+  "gainLossHalf": {
+    "value": 96,
+    "digits": 0
+  },
+  "gainLossQuarter": {
+    "value": 6,
+    "digits": 0
+  },
+  "gainChange": {
+    "value": "2.9",
+    "digits": 0
+  },
+  "gainOmega": {
+    "value": 0.99,
+    "digits": 2
+  },
+  "gainNu": {
+    "value": 0.49,
+    "digits": 2
+  },
+  "stiff": {
+    "header": [
+      "Wave",
+      "ETDRK43()",
+      "Krogstad43()",
+      "HochbruckOstermann4()",
+      "LawsonDP54()",
+      "GeneralizedLawson(LawsonDP54(), 1)"
+    ],
+    "digits": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "rows": [
+      [
+        "Damped sea",
+        5.6,
+        5.6,
+        5.6,
+        3.0,
+        3.0
+      ],
+      [
+        "Viscous front",
+        6.5,
+        6.5,
+        6.0,
+        5.3,
+        4.4
+      ],
+      [
+        "Carried front",
+        5.4,
+        5.4,
+        5.7,
+        3.9,
+        3.4
+      ],
+      [
+        "Falling film",
+        8.3,
+        8.1,
+        5.9,
+        8.6,
+        4.7
+      ]
+    ]
+  },
+  "webStiff": {
+    "header": [
+      "Wave",
+      "ETDRK43",
+      "Krogstad43",
+      "HochbruckOstermann4",
+      "LawsonDP54",
+      "Generalized (1)"
+    ],
+    "digits": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "rows": [
+      [
+        "Damped sea",
+        5.6,
+        5.6,
+        5.6,
+        3.0,
+        3.0
+      ],
+      [
+        "Viscous front",
+        6.5,
+        6.5,
+        6.0,
+        5.3,
+        4.4
+      ],
+      [
+        "Carried front",
+        5.4,
+        5.4,
+        5.7,
+        3.9,
+        3.4
+      ],
+      [
+        "Falling film",
+        8.3,
+        8.1,
+        5.9,
+        8.6,
+        4.7
+      ]
+    ]
+  },
+  "scores": {
+    "header": [
+      "Method",
+      "10⁻³",
+      "10⁻⁶",
+      "Worst",
+      "10⁻⁹",
+      "Time"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "ETDRK43",
+        "1.9",
+        "2.2",
+        "4.75",
+        "4.0",
+        "2.3"
+      ],
+      [
+        "Krogstad43",
+        "2.0",
+        "2.2",
+        "4.66",
+        "3.8",
+        "2.3"
+      ],
+      [
+        "DingKang43",
+        "1.5",
+        "1.8",
+        "3.80",
+        "3.2",
+        "1.9"
+      ],
+      [
+        "LawsonDP54",
+        "3.2",
+        "2.3",
+        "2466",
+        "2.3",
+        "2.2"
+      ],
+      [
+        "Generalized (1)",
+        "2.9",
+        "1.9",
+        "2449",
+        "1.8",
+        "2.2"
+      ],
+      [
+        "Generalized (2)",
+        "3.0",
+        "2.0",
+        "2433",
+        "1.7",
+        "2.5"
+      ]
+    ]
+  },
+  "target": {
+    "value": "10⁻⁶",
+    "digits": 0
+  },
+  "budget": {
+    "value": "200,000",
+    "digits": 0
+  },
+  "margin": {
+    "value": "ten per cent",
+    "digits": 0
+  },
+  "lead": {
+    "value": "Krogstad43()",
+    "digits": 0
+  },
+  "risk": {
+    "value": "4.66",
+    "digits": 0
+  },
+  "krogstadRisk": {
+    "value": "4.66",
+    "digits": 0
+  },
+  "etdRisk": {
+    "value": "4.75",
+    "digits": 0
+  },
+  "riskWave": {
+    "value": "Disturbed KdV train",
+    "digits": 0
+  },
+  "filmRatio": {
+    "value": 1.9928137092316196,
+    "digits": 1
+  },
+  "tight": {
+    "value": "10⁻⁹",
+    "digits": 0
+  },
+  "tightRatio": {
+    "value": 10.47614247311828,
+    "digits": 1
+  },
+  "tightDP": {
+    "value": 31177,
+    "digits": 0
+  },
+  "tightG": {
+    "value": 2976,
+    "digits": 0
+  },
+  "steadyDP": {
+    "value": 41920,
+    "digits": 0
+  },
+  "steadyK": {
+    "value": 26,
+    "digits": 0
+  },
+  "trainETD": {
+    "value": 4361,
+    "digits": 0
+  },
+  "trainDP": {
+    "value": 41720,
+    "digits": 0
+  },
+  "trainMid": {
+    "value": 171558,
+    "digits": 0
+  },
+  "trainFine": {
+    "value": 690766,
+    "digits": 0
+  },
+  "boreDP": {
+    "value": 434,
+    "digits": 0
+  },
+  "boreG": {
+    "value": 408,
+    "digits": 0
+  },
+  "fineDP": {
+    "value": 434,
+    "digits": 0
+  },
+  "fineG": {
+    "value": 408,
+    "digits": 0
+  },
+  "peak": {
+    "value": "2.41421356",
+    "digits": 0
+  },
+  "default": {
+    "value": "ETDRK43()",
+    "digits": 0
+  },
+  "plainDefault": {
+    "value": "LawsonDP54()",
+    "digits": 0
+  },
+  "shortDefault": {
+    "value": "ETDRK43()",
+    "digits": 0
+  },
+  "generalized": {
+    "value": "GeneralizedLawson(LawsonDP54(), 2)",
+    "digits": 0
+  },
+  "drift": {
+    "value": "0.0015",
+    "digits": 0
+  },
+  "relaxed": {
+    "value": "4.4 × 10⁻¹⁶",
+    "digits": 0
+  },
+  "discrepancy": {
+    "value": "1.6",
+    "digits": 0
+  },
+  "trainKappa": {
+    "value": 1.6944261695879583,
+    "digits": 4
+  },
+  "trainAmplitude": {
+    "value": 0.2486054932376843,
+    "digits": 5
+  },
+  "pays": {
+    "header": [
+      "Points",
+      "Method",
+      "10⁻³",
+      "10⁻⁶",
+      "10⁻⁹"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        65,
+        "ETDRK43()",
+        13146,
+        76519,
+        431135
+      ],
+      [
+        65,
+        "LawsonDP54()",
+        42115,
+        40316,
+        44424
+      ],
+      [
+        129,
+        "ETDRK43()",
+        13146,
+        76519,
+        431135
+      ],
+      [
+        129,
+        "LawsonDP54()",
+        168870,
+        166794,
+        162512
+      ],
+      [
+        257,
+        "ETDRK43()",
+        13146,
+        76519,
+        431136
+      ],
+      [
+        257,
+        "LawsonDP54()",
+        681266,
+        680996,
+        666106
+      ]
+    ]
+  },
+  "faith": {
+    "header": [
+      "Wave",
+      "ETDRK43()",
+      "LawsonDP54()"
+    ],
+    "digits": [
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "NLS soliton",
+        "0.069 to 0.092",
+        "0.0074 to 0.41"
+      ],
+      [
+        "NLS bound state",
+        "0.030 to 0.079",
+        "0.030 to 1.5"
+      ],
+      [
+        "NLS breather",
+        "1.1 to 1.3",
+        "0.037 to 0.79"
+      ],
+      [
+        "Undamped sea",
+        "1.2 to 1.4",
+        "0.014 to 0.64"
+      ],
+      [
+        "Damped sea",
+        "0.80 to 0.90",
+        "0.0082 to 0.67"
+      ],
+      [
+        "Focusing sea",
+        "0.022 to 0.055",
+        "0.0085 to 0.75"
+      ],
+      [
+        "Defocusing sea",
+        "0.011 to 0.017",
+        "0.013 to 0.064"
+      ],
+      [
+        "KdV train",
+        "0.034 to 0.052",
+        "1.8 to 5.6"
+      ],
+      [
+        "Disturbed KdV train",
+        "5.0 to 19",
+        "0.096 to 5.1"
+      ],
+      [
+        "Steady KdV train",
+        "–",
+        "1.8 to 4.3"
+      ],
+      [
+        "Overtaking KdV waves",
+        "0.073 to 0.21",
+        "0.18 to 1.4"
+      ],
+      [
+        "Serre solitary wave",
+        "0.0069 to 0.0080",
+        "0.018 to 0.075"
+      ],
+      [
+        "Serre train",
+        "0.011 to 0.012",
+        "0.0080 to 0.049"
+      ],
+      [
+        "Viscous front",
+        "0.0017 to 0.0028",
+        "7.2 × 10⁻⁴ to 0.0019"
+      ],
+      [
+        "Carried front",
+        "0.0097 to 0.012",
+        "0.010 to 0.018"
+      ],
+      [
+        "Falling film",
+        "0.028 to 0.11",
+        "0.014 to 0.097"
+      ]
+    ]
+  },
+  "faithGrids": {
+    "header": [
+      "Wave",
+      "ETDRK43()",
+      "LawsonDP54()"
+    ],
+    "digits": [
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "KdV train (65)",
+        "0.037 to 0.052",
+        "1.8 to 4.8"
+      ],
+      [
+        "KdV train (129)",
+        "0.037 to 0.052",
+        "4.9 to 9.8"
+      ],
+      [
+        "KdV train (257)",
+        "0.037 to 0.052",
+        "9.3 to 17"
+      ],
+      [
+        "Carried front (1153)",
+        "0.0097 to 0.012",
+        "0.010 to 0.018"
+      ],
+      [
+        "Disturbed KdV train (129)",
+        "5.0 to 19",
+        "4.5 to 11"
+      ],
+      [
+        "Disturbed KdV train (257)",
+        "5.0 to 19",
+        "8.8 to 19"
+      ]
+    ]
+  },
+  "faithMost": {
+    "value": "1.4",
+    "digits": 0
+  },
+  "faithTrain": {
+    "value": "5.0 to 19",
+    "digits": 0
+  },
+  "weak": {
+    "header": [
+      "Step",
+      "After (%)",
+      "Split (%)"
+    ],
+    "digits": [
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "0.1",
+        "10",
+        "1.1"
+      ],
+      [
+        "0.05",
+        "5.0",
+        "0.29"
+      ],
+      [
+        "0.025",
+        "2.5",
+        "0.073"
+      ],
+      [
+        "0.0125",
+        "1.3",
+        "0.018"
+      ]
+    ]
+  },
+  "weakExact": {
+    "value": "0.28960",
+    "digits": 0
+  },
+  "noiseMean": {
+    "value": "0.99",
+    "digits": 0
+  },
+  "doomed": {
+    "header": [
+      "Step",
+      "Predicted",
+      "Measured",
+      "Error at 5",
+      "Breakdown"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "0.0005",
+        "1.27",
+        "1.26",
+        "4.0 × 10⁻¹⁰",
+        "30.6"
+      ],
+      [
+        "0.0004",
+        "1.03",
+        "1.03",
+        "1.6 × 10⁻¹⁰",
+        "37.4"
+      ],
+      [
+        "0.0003",
+        "0.467",
+        "0.468",
+        "5.1 × 10⁻¹¹",
+        "80.7"
+      ],
+      [
+        "0.00025",
+        "0.239",
+        "0.241",
+        "2.4 × 10⁻¹¹",
+        "157"
+      ]
+    ]
+  },
+  "period": {
+    "value": "3.708",
+    "digits": 0
+  },
+  "longPeriods": {
+    "value": 1100,
+    "digits": 0
+  },
+  "longError": {
+    "value": "0.0015",
+    "digits": 0
+  },
+  "longShift": {
+    "value": "−0.0017",
+    "digits": 0
+  },
+  "longShifted": {
+    "value": "1.6 × 10⁻⁶",
+    "digits": 0
+  },
+  "longRelaxed": {
+    "value": "2.7 × 10⁻⁵",
+    "digits": 0
+  },
+  "longDPPeriods": {
+    "value": 280,
+    "digits": 0
+  },
+  "longDP": {
+    "value": "0.0017",
+    "digits": 0
+  },
+  "frames": {
+    "header": [
+      "Train",
+      "Method",
+      "Laboratory",
+      "Moving frame"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "Exact",
+        "ETDRK43()",
+        4361,
+        26
+      ],
+      [
+        "Exact",
+        "LawsonDP54()",
+        41720,
+        41829
+      ],
+      [
+        "Slightly disturbed",
+        "ETDRK43()",
+        24099,
+        24282
+      ],
+      [
+        "Slightly disturbed",
+        "LawsonDP54()",
+        41582,
+        42161
+      ]
+    ]
+  },
+  "cut": {
+    "header": [
+      "Harmonics",
+      "ETDRK43(), 65 points",
+      "ETDRK43(), 129 points",
+      "LawsonDP54(), 65 points",
+      "LawsonDP54(), 129 points"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "All",
+        38020,
+        37965,
+        41372,
+        167438
+      ],
+      [
+        "First fourteen",
+        38020,
+        37965,
+        17036,
+        16838
+      ],
+      [
+        "All, weakly damped",
+        36790,
+        36765,
+        39404,
+        145730
+      ]
+    ]
+  },
+  "cutChange": {
+    "value": "5.1 × 10⁻¹²",
+    "digits": 0
+  },
+  "current": {
+    "header": [
+      "Method",
+      "No current",
+      "Current in N",
+      "Current in L"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "LawsonDP54",
+        110,
+        716,
+        110
+      ],
+      [
+        "GeneralizedLawson (1)",
+        110,
+        572,
+        104
+      ],
+      [
+        "ETDRK43",
+        241,
+        1756,
+        881
+      ]
+    ]
+  },
+  "currentGain": {
+    "value": "seven",
+    "digits": 0
+  },
+  "seaETD": {
+    "value": 945,
+    "digits": 0
+  },
+  "seaDP": {
+    "value": 250,
+    "digits": 0
+  },
+  "breatherDP": {
+    "value": 851,
+    "digits": 0
+  },
+  "etdGrowth": {
+    "value": 0.2,
+    "digits": 1
+  },
+  "dpGrowth": {
+    "value": "163 and 308",
+    "digits": 0
+  },
+  "trainGap": {
+    "value": "5.3, 4.0 and 4.1",
+    "digits": 0
+  },
+  "weeks": {
+    "header": [
+      "Tolerance",
+      "Error",
+      "After shift",
+      "Short harmonics",
+      "Calls (millions)"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rows": [
+      [
+        "10⁻⁶",
+        "0.021",
+        "5.1 × 10⁻⁶",
+        "1.2 × 10⁻⁷",
+        34.6
+      ],
+      [
+        "10⁻⁴",
+        "0.96",
+        "0.0021",
+        "1.9 × 10⁻⁵",
+        10.2
+      ]
+    ]
+  },
+  "slow": {
+    "header": [
+      "Method",
+      "Tolerance",
+      "Step",
+      "Rate from the matrix",
+      "Rate from two runs",
+      "Time of 1 %"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "ETDRK4",
+        "–",
+        "0.002",
+        "1.4 × 10⁻⁴",
+        "1.4 × 10⁻⁴",
+        "213,000"
+      ],
+      [
+        "ETDRK4",
+        "–",
+        "0.004",
+        "0.0096",
+        "0.0096",
+        "2200"
+      ],
+      [
+        "ETDRK4",
+        "–",
+        "0.006",
+        "0.027",
+        "0.027",
+        "632"
+      ],
+      [
+        "ETDRK43",
+        "10⁻⁴",
+        "0.0081",
+        "0.0021",
+        "0.0021",
+        "–"
+      ],
+      [
+        "ETDRK43",
+        "10⁻⁵, to time 384",
+        "0.0045",
+        "0.025",
+        "0.025",
+        "–"
+      ],
+      [
+        "ETDRK43",
+        "10⁻⁵, later",
+        "varies",
+        "–",
+        "4.9 × 10⁻⁶",
+        "–"
+      ],
+      [
+        "ETDRK43",
+        "10⁻⁶",
+        "0.0025",
+        "0.0012",
+        "0.0011",
+        "–"
+      ]
+    ]
+  },
+  "sea": {
+    "header": [
+      "Method",
+      "Action",
+      "Energy",
+      "Calls"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "ETDRK43",
+        "1.2 × 10⁻⁷",
+        "1.2 × 10⁻⁷",
+        176739
+      ],
+      [
+        "LawsonDP54",
+        "6.1 × 10⁻⁷",
+        "−1.6 × 10⁻⁶",
+        65012
+      ],
+      [
+        "LawsonRK4",
+        "2.6 × 10⁻⁶",
+        "−3.7 × 10⁻⁶",
+        81920
+      ]
+    ]
+  },
+  "weeksFineError": {
+    "value": "0.021",
+    "digits": 0
+  },
+  "weeksFineShift": {
+    "value": "−0.025",
+    "digits": 0
+  },
+  "weeksFineShifted": {
+    "value": "5.1 × 10⁻⁶",
+    "digits": 0
+  },
+  "weeksFineUpper": {
+    "value": "1.2 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksFineUpperTime": {
+    "value": 9728,
+    "digits": 0
+  },
+  "weeksFineCalls": {
+    "value": 34630436,
+    "digits": 0
+  },
+  "weeksLooseError": {
+    "value": "0.96",
+    "digits": 0
+  },
+  "weeksLooseShift": {
+    "value": "1.6",
+    "digits": 0
+  },
+  "weeksLooseShifted": {
+    "value": "0.0021",
+    "digits": 0
+  },
+  "weeksLooseUpper": {
+    "value": "1.9 × 10⁻⁵",
+    "digits": 0
+  },
+  "weeksLooseUpperTime": {
+    "value": 12544,
+    "digits": 0
+  },
+  "weeksLooseCalls": {
+    "value": 10219756,
+    "digits": 0
+  },
+  "weeksTime": {
+    "value": 16384,
+    "digits": 0
+  },
+  "weeksSamples": {
+    "value": 64,
+    "digits": 0
+  },
+  "weeksStep2Matrix": {
+    "value": "1.4 × 10⁻⁴",
+    "digits": 0
+  },
+  "weeksStep2Crossing": {
+    "value": "213,000",
+    "digits": 0
+  },
+  "weeksStep2Rate": {
+    "value": "1.4 × 10⁻⁴",
+    "digits": 0
+  },
+  "weeksStep2Gap": {
+    "value": "9.8 × 10⁻⁶",
+    "digits": 0
+  },
+  "weeksStep4Matrix": {
+    "value": "0.0096",
+    "digits": 0
+  },
+  "weeksStep4Crossing": {
+    "value": "2200",
+    "digits": 0
+  },
+  "weeksStep4Rate": {
+    "value": "0.0096",
+    "digits": 0
+  },
+  "weeksStep4Gap": {
+    "value": "9.8 × 10⁻⁶",
+    "digits": 0
+  },
+  "weeksStep6Matrix": {
+    "value": "0.027",
+    "digits": 0
+  },
+  "weeksStep6Crossing": {
+    "value": "632",
+    "digits": 0
+  },
+  "weeksStep6Rate": {
+    "value": "0.027",
+    "digits": 0
+  },
+  "weeksStep6Gap": {
+    "value": "1.0 × 10⁻⁵",
+    "digits": 0
+  },
+  "weeksAdaptiveTime": {
+    "value": 4096,
+    "digits": 0
+  },
+  "weeksTol4Rate": {
+    "value": "0.0021",
+    "digits": 0
+  },
+  "weeksTol4Gap": {
+    "value": "1.2 × 10⁻⁸",
+    "digits": 0
+  },
+  "slowFrom": {
+    "value": 192,
+    "digits": 0
+  },
+  "slowEarly": {
+    "value": 384,
+    "digits": 0
+  },
+  "slowKept": {
+    "value": 437,
+    "digits": 0
+  },
+  "slowMean": {
+    "value": "0.00406",
+    "digits": 0
+  },
+  "slowMeanRate": {
+    "value": "0.020",
+    "digits": 0
+  },
+  "weeksTol5Rate": {
+    "value": "4.9 × 10⁻⁶",
+    "digits": 0
+  },
+  "weeksTol5Gap": {
+    "value": "4.3 × 10⁻⁸",
+    "digits": 0
+  },
+  "weeksTol6Rate": {
+    "value": "0.0011",
+    "digits": 0
+  },
+  "weeksTol6Gap": {
+    "value": "2.5 × 10⁻¹⁰",
+    "digits": 0
+  },
+  "weeksETDAction": {
+    "value": "1.2 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksETDEnergy": {
+    "value": "1.2 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksETDCalls": {
+    "value": 176739,
+    "digits": 0
+  },
+  "weeksDPAction": {
+    "value": "6.1 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksDPEnergy": {
+    "value": "−1.6 × 10⁻⁶",
+    "digits": 0
+  },
+  "weeksDPCalls": {
+    "value": 65012,
+    "digits": 0
+  },
+  "weeksRKAction": {
+    "value": "2.6 × 10⁻⁶",
+    "digits": 0
+  },
+  "weeksRKEnergy": {
+    "value": "−3.7 × 10⁻⁶",
+    "digits": 0
+  },
+  "weeksRKCalls": {
+    "value": 81920,
+    "digits": 0
+  },
+  "weeksSeaTime": {
+    "value": 1024,
+    "digits": 0
+  },
+  "pairs": {
+    "header": [
+      "Tolerance",
+      "ETDRK43 calls (millions)",
+      "Final error",
+      "Krogstad43 calls (millions)",
+      "Final error",
+      "DingKang43 calls (millions)",
+      "Final error"
+    ],
+    "digits": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "rows": [
+      [
+        "10⁻⁴",
+        1.3,
+        "0.13",
+        5.9,
+        "0.054",
+        0.9,
+        "0.22"
+      ],
+      [
+        "10⁻⁵",
+        2.5,
+        "0.0051",
+        2.7,
+        "0.0051",
+        1.5,
+        "0.018"
+      ],
+      [
+        "10⁻⁶",
+        4.0,
+        "3.7 × 10⁻⁴",
+        14.5,
+        "7.9 × 10⁻⁵",
+        2.8,
+        "8.5 × 10⁻⁴"
+      ]
+    ]
+  },
+  "pairTime": {
+    "value": 2048,
+    "digits": 0
+  },
+  "pairPeriods": {
+    "value": 552,
+    "digits": 0
+  },
+  "weeksPairETD4Total": {
+    "value": 1261506,
+    "digits": 0
+  },
+  "weeksPairETD4Calls": {
+    "value": 315375,
+    "digits": 0
+  },
+  "weeksPairETD4Error": {
+    "value": "0.13",
+    "digits": 0
+  },
+  "weeksPairETD4Shape": {
+    "value": "2.8 × 10⁻⁴",
+    "digits": 0
+  },
+  "weeksPairETD4Disturbance": {
+    "value": "5.7 × 10⁻⁹",
+    "digits": 0
+  },
+  "weeksPairETD4Harmonic": {
+    "value": "2.2 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksPairETD4Smallest": {
+    "value": "0.0073",
+    "digits": 0
+  },
+  "weeksPairETD4Largest": {
+    "value": "0.0081",
+    "digits": 0
+  },
+  "weeksPairK4Total": {
+    "value": 5931076,
+    "digits": 0
+  },
+  "weeksPairK4Calls": {
+    "value": 3450345,
+    "digits": 0
+  },
+  "weeksPairK4Error": {
+    "value": "0.054",
+    "digits": 0
+  },
+  "weeksPairK4Shape": {
+    "value": "7.8 × 10⁻⁵",
+    "digits": 0
+  },
+  "weeksPairK4Disturbance": {
+    "value": "1.3 × 10⁻⁵",
+    "digits": 0
+  },
+  "weeksPairK4Harmonic": {
+    "value": "1.3 × 10⁻⁵",
+    "digits": 0
+  },
+  "weeksPairK4Smallest": {
+    "value": "4.4 × 10⁻⁴",
+    "digits": 0
+  },
+  "weeksPairK4Largest": {
+    "value": "0.0017",
+    "digits": 0
+  },
+  "weeksPairDK4Total": {
+    "value": 940007,
+    "digits": 0
+  },
+  "weeksPairDK4Calls": {
+    "value": 238268,
+    "digits": 0
+  },
+  "weeksPairDK4Error": {
+    "value": "0.22",
+    "digits": 0
+  },
+  "weeksPairDK4Shape": {
+    "value": "4.4 × 10⁻⁴",
+    "digits": 0
+  },
+  "weeksPairDK4Disturbance": {
+    "value": "5.7 × 10⁻⁹",
+    "digits": 0
+  },
+  "weeksPairDK4Harmonic": {
+    "value": "2.2 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksPairDK4Smallest": {
+    "value": "0.0076",
+    "digits": 0
+  },
+  "weeksPairDK4Largest": {
+    "value": "0.0086",
+    "digits": 0
+  },
+  "weeksPairRatio4": {
+    "value": "4.7",
+    "digits": 0
+  },
+  "weeksPairETD5Total": {
+    "value": 2466906,
+    "digits": 0
+  },
+  "weeksPairETD5Calls": {
+    "value": 629800,
+    "digits": 0
+  },
+  "weeksPairETD5Error": {
+    "value": "0.0051",
+    "digits": 0
+  },
+  "weeksPairETD5Shape": {
+    "value": "1.0 × 10⁻⁵",
+    "digits": 0
+  },
+  "weeksPairETD5Disturbance": {
+    "value": "4.9 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksPairETD5Harmonic": {
+    "value": "4.9 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksPairETD5Smallest": {
+    "value": "0.0028",
+    "digits": 0
+  },
+  "weeksPairETD5Largest": {
+    "value": "0.0042",
+    "digits": 0
+  },
+  "weeksPairK5Total": {
+    "value": 2671426,
+    "digits": 0
+  },
+  "weeksPairK5Calls": {
+    "value": 686905,
+    "digits": 0
+  },
+  "weeksPairK5Error": {
+    "value": "0.0051",
+    "digits": 0
+  },
+  "weeksPairK5Shape": {
+    "value": "1.1 × 10⁻⁵",
+    "digits": 0
+  },
+  "weeksPairK5Disturbance": {
+    "value": "7.0 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksPairK5Harmonic": {
+    "value": "7.0 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksPairK5Smallest": {
+    "value": "5.4 × 10⁻⁴",
+    "digits": 0
+  },
+  "weeksPairK5Largest": {
+    "value": "0.0046",
+    "digits": 0
+  },
+  "weeksPairDK5Total": {
+    "value": 1489607,
+    "digits": 0
+  },
+  "weeksPairDK5Calls": {
+    "value": 372400,
+    "digits": 0
+  },
+  "weeksPairDK5Error": {
+    "value": "0.018",
+    "digits": 0
+  },
+  "weeksPairDK5Shape": {
+    "value": "4.0 × 10⁻⁵",
+    "digits": 0
+  },
+  "weeksPairDK5Disturbance": {
+    "value": "6.6 × 10⁻⁹",
+    "digits": 0
+  },
+  "weeksPairDK5Harmonic": {
+    "value": "2.2 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksPairDK5Smallest": {
+    "value": "0.0025",
+    "digits": 0
+  },
+  "weeksPairDK5Largest": {
+    "value": "0.0055",
+    "digits": 0
+  },
+  "weeksPairRatio5": {
+    "value": "1.1",
+    "digits": 0
+  },
+  "weeksPairETD6Total": {
+    "value": 4037141,
+    "digits": 0
+  },
+  "weeksPairETD6Calls": {
+    "value": 1009285,
+    "digits": 0
+  },
+  "weeksPairETD6Error": {
+    "value": "3.7 × 10⁻⁴",
+    "digits": 0
+  },
+  "weeksPairETD6Shape": {
+    "value": "8.0 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksPairETD6Disturbance": {
+    "value": "3.1 × 10⁻¹⁰",
+    "digits": 0
+  },
+  "weeksPairETD6Harmonic": {
+    "value": "2.2 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksPairETD6Smallest": {
+    "value": "0.0010",
+    "digits": 0
+  },
+  "weeksPairETD6Largest": {
+    "value": "0.0025",
+    "digits": 0
+  },
+  "weeksPairK6Total": {
+    "value": 14526900,
+    "digits": 0
+  },
+  "weeksPairK6Calls": {
+    "value": 5772943,
+    "digits": 0
+  },
+  "weeksPairK6Error": {
+    "value": "7.9 × 10⁻⁵",
+    "digits": 0
+  },
+  "weeksPairK6Shape": {
+    "value": "3.2 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksPairK6Disturbance": {
+    "value": "1.5 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksPairK6Harmonic": {
+    "value": "2.2 × 10⁻⁷",
+    "digits": 0
+  },
+  "weeksPairK6Smallest": {
+    "value": "2.8 × 10⁻⁴",
+    "digits": 0
+  },
+  "weeksPairK6Largest": {
+    "value": "8.9 × 10⁻⁴",
+    "digits": 0
+  },
+  "weeksPairDK6Total": {
+    "value": 2837155,
+    "digits": 0
+  },
+  "weeksPairDK6Calls": {
+    "value": 727112,
+    "digits": 0
+  },
+  "weeksPairDK6Error": {
+    "value": "8.5 × 10⁻⁴",
+    "digits": 0
+  },
+  "weeksPairDK6Shape": {
+    "value": "6.7 × 10⁻⁵",
+    "digits": 0
+  },
+  "weeksPairDK6Disturbance": {
+    "value": "3.4 × 10⁻⁵",
+    "digits": 0
+  },
+  "weeksPairDK6Harmonic": {
+    "value": "3.4 × 10⁻⁵",
+    "digits": 0
+  },
+  "weeksPairDK6Smallest": {
+    "value": "8.5 × 10⁻⁵",
+    "digits": 0
+  },
+  "weeksPairDK6Largest": {
+    "value": "0.0028",
+    "digits": 0
+  },
+  "weeksPairDP6Total": {
+    "value": 58585520,
+    "digits": 0
+  },
+  "weeksPairDP6Calls": {
+    "value": 21885870,
+    "digits": 0
+  },
+  "weeksPairDP6Error": {
+    "value": "0.0045",
+    "digits": 0
+  },
+  "weeksPairDP6Shape": {
+    "value": "0.0045",
+    "digits": 0
+  },
+  "weeksPairDP6Disturbance": {
+    "value": "0.0019",
+    "digits": 0
+  },
+  "weeksPairDP6Harmonic": {
+    "value": "0.0019",
+    "digits": 0
+  },
+  "weeksPairDP6Smallest": {
+    "value": "1.2 × 10⁻⁵",
+    "digits": 0
+  },
+  "weeksPairDP6Largest": {
+    "value": "1.5 × 10⁻⁴",
+    "digits": 0
+  },
+  "weeksPairRatio6": {
+    "value": "3.6",
+    "digits": 0
+  },
+  "pairRange": {
+    "value": "1.08 to 4.70",
+    "digits": 0
+  },
+  "pairGain": {
+    "value": "11",
+    "digits": 0
+  },
+  "controlLow": {
+    "value": 4,
+    "digits": 0
+  },
+  "controlHigh": {
+    "value": "10 to 17",
+    "digits": 0
+  },
+  "controlFall": {
+    "value": "6 and 14",
+    "digits": 0
+  },
+  "startCount": {
+    "value": 7,
+    "digits": 0
+  },
+  "startLoose": {
+    "value": "4.7 and 6.0",
+    "digits": 0
+  },
+  "startTight": {
+    "value": "12.0 and 21.7",
+    "digits": 0
+  },
+  "pairMost": {
+    "value": "5.4",
+    "digits": 0
+  },
+  "lateTime": {
+    "value": 128,
+    "digits": 0
+  },
+  "lateNear": {
+    "value": 13,
+    "digits": 0
+  },
+  "latePeriods": {
+    "value": 35,
+    "digits": 0
+  },
+  "lastTime": {
+    "value": 512,
+    "digits": 0
+  },
+  "lastPeriods": {
+    "value": 138,
+    "digits": 0
+  },
+  "lastDP": {
+    "value": "2.3 × 10⁻⁶",
+    "digits": 0
+  },
+  "lastFine": {
+    "value": "2 × 10⁻⁹",
+    "digits": 0
+  },
+  "lastETD": {
+    "value": "1.7 × 10⁻⁵",
+    "digits": 0
+  },
+  "lastDPCalls": {
+    "value": 4.7,
+    "digits": 1
+  },
+  "lastFineCalls": {
+    "value": 11.9,
+    "digits": 1
+  },
+  "lastETDCalls": {
+    "value": 12.2,
+    "digits": 1
+  },
+  "riseMeasured": {
+    "value": "0.030 and 0.035",
+    "digits": 0
+  },
+  "riseTheorem": {
+    "value": "0.031 and 0.037",
+    "digits": 0
+  },
+  "lateDPCalls": {
+    "value": 1.1,
+    "digits": 1
+  },
+  "evenCoarse": {
+    "value": "2.3 × 10⁻⁴",
+    "digits": 0
+  },
+  "evenFine": {
+    "value": "8.7 × 10⁻⁷",
+    "digits": 0
+  },
+  "forced": {
+    "header": [
+      "Method",
+      "Calls per step",
+      "Sea, all",
+      "Sea, outside",
+      "Wave, all",
+      "Wave, outside"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "ETDRK4()",
+        4,
+        "1.000 ± 0.003",
+        "0.526 ± 0.002",
+        "0.999 ± 0.005",
+        "0.0108 ± 0.0001"
+      ],
+      [
+        "Krogstad4()",
+        4,
+        "0.999 ± 0.003",
+        "0.527 ± 0.002",
+        "0.998 ± 0.005",
+        "0.0107 ± 0.0001"
+      ],
+      [
+        "LawsonRK4()",
+        4,
+        "0.993 ± 0.003",
+        "0.522 ± 0.002",
+        "1.006 ± 0.005",
+        "0.0127 ± 0.0001"
+      ],
+      [
+        "HochbruckOstermann4()",
+        5,
+        "0.924 ± 0.002",
+        "0.458 ± 0.001",
+        "0.997 ± 0.005",
+        "0.0103 ± 0.0001"
+      ],
+      [
+        "LawsonDP54()",
+        7,
+        "–",
+        "–",
+        "–",
+        "–"
+      ],
+      [
+        "ETDRK4(), short steps",
+        4,
+        "1.003 ± 0.003",
+        "0.534 ± 0.002",
+        "1.006 ± 0.005",
+        "0.0112 ± 0.0001"
+      ]
+    ]
+  },
+  "forcedSea": {
+    "value": 16,
+    "digits": 0
+  },
+  "forcedWave": {
+    "value": 40,
+    "digits": 0
+  },
+  "forcedSeaSpan": {
+    "value": 2000,
+    "digits": 0
+  },
+  "forcedWaveSpan": {
+    "value": 1000,
+    "digits": 0
+  },
+  "forcedSeaRatio": {
+    "value": "0.6",
+    "digits": 0
+  },
+  "forcedWaveRatio": {
+    "value": "2.8",
+    "digits": 0
+  },
+  "methods": {
+    "header": [
+      "Method",
+      "Order",
+      "Companion",
+      "Calls, tolerance",
+      "Calls, equal steps",
+      "Limit, frequency",
+      "Limit, damping",
+      "Error constant"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "LawsonRK4()",
+        4,
+        "–",
+        "–",
+        4,
+        "2.828",
+        "2.785",
+        "0.0145"
+      ],
+      [
+        "LawsonRK43()",
+        4,
+        "3",
+        "5",
+        4,
+        "2.828",
+        "2.785",
+        "0.0145"
+      ],
+      [
+        "LawsonBS32()",
+        3,
+        "2",
+        "3",
+        3,
+        "1.732",
+        "2.513",
+        "0.0418"
+      ],
+      [
+        "LawsonCashKarp54()",
+        5,
+        "4",
+        "6",
+        6,
+        "0",
+        "3.734",
+        "9.48 × 10⁻⁴"
+      ],
+      [
+        "LawsonDP54()",
+        5,
+        "4",
+        "6",
+        6,
+        "0.997",
+        "3.307",
+        "3.99 × 10⁻⁴"
+      ],
+      [
+        "LawsonTsit54()",
+        5,
+        "4",
+        "6",
+        6,
+        "0.478",
+        "3.507",
+        "1.39 × 10⁻⁴"
+      ],
+      [
+        "LawsonVerner(6)",
+        6,
+        "5",
+        "8",
+        7,
+        "0",
+        "4.457",
+        "4.73 × 10⁻⁴"
+      ],
+      [
+        "LawsonVerner(7)",
+        7,
+        "6",
+        "10",
+        9,
+        "2.960",
+        "5.062",
+        "1.97 × 10⁻⁴"
+      ],
+      [
+        "LawsonVerner(8)",
+        8,
+        "7",
+        "13",
+        12,
+        "4.775",
+        "5.077",
+        "1.74 × 10⁻⁵"
+      ],
+      [
+        "LawsonVerner(9)",
+        9,
+        "8",
+        "16",
+        15,
+        "2.929",
+        "4.192",
+        "6.11 × 10⁻⁵"
+      ],
+      [
+        "ETDHeun21()",
+        2,
+        "1",
+        "2",
+        2,
+        "0",
+        "2.000",
+        "0.186"
+      ],
+      [
+        "ETDRK4()",
+        4,
+        "–",
+        "–",
+        4,
+        "2.828",
+        "2.785",
+        "0.0145"
+      ],
+      [
+        "ETDRK43()",
+        4,
+        "3",
+        "5",
+        4,
+        "2.828",
+        "2.785",
+        "0.0145"
+      ],
+      [
+        "DingKang43()",
+        4,
+        "3",
+        "4",
+        4,
+        "2.828",
+        "2.785",
+        "0.0145"
+      ],
+      [
+        "Krogstad4()",
+        4,
+        "–",
+        "–",
+        4,
+        "2.828",
+        "2.785",
+        "0.0145"
+      ],
+      [
+        "Krogstad43()",
+        4,
+        "3",
+        "5",
+        4,
+        "2.828",
+        "2.785",
+        "0.0145"
+      ],
+      [
+        "HochbruckOstermann4()",
+        4,
+        "–",
+        "–",
+        5,
+        "2.828",
+        "2.785",
+        "0.0104"
+      ],
+      [
+        "ETDRK54()",
+        5,
+        "4",
+        "7",
+        6,
+        "0.852",
+        "3.386",
+        "9.80 × 10⁻⁴"
+      ],
+      [
+        "ETDRK54FSAL()",
+        5,
+        "4",
+        "6",
+        6,
+        "0.852",
+        "3.386",
+        "9.80 × 10⁻⁴"
+      ],
+      [
+        "LawsonAdamsBashforth(3)",
+        3,
+        "–",
+        "–",
+        1,
+        "0.724",
+        "0.545",
+        "–"
+      ],
+      [
+        "LawsonAdamsBashforth(4)",
+        4,
+        "–",
+        "–",
+        1,
+        "0.430",
+        "0.300",
+        "–"
+      ]
+    ]
+  },
+  "tableauRK43": {
+    "header": [
+      "Node",
+      "Force 1",
+      "Force 2",
+      "Force 3",
+      "Force 4",
+      "Force 5"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "0",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "1/2",
+        "1/2",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "1/2",
+        "",
+        "1/2",
+        "",
+        "",
+        ""
+      ],
+      [
+        "3/4",
+        "",
+        "3/4",
+        "",
+        "",
+        ""
+      ],
+      [
+        "1",
+        "",
+        "",
+        "1",
+        "",
+        ""
+      ],
+      [
+        "b",
+        "1/6",
+        "1/3",
+        "1/3",
+        "",
+        "1/6"
+      ],
+      [
+        "b⋆",
+        "2/9",
+        "1/3",
+        "",
+        "4/9",
+        ""
+      ]
+    ]
+  },
+  "tableauBS32": {
+    "header": [
+      "Node",
+      "Force 1",
+      "Force 2",
+      "Force 3",
+      "Force 4"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "0",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "1/2",
+        "1/2",
+        "",
+        "",
+        ""
+      ],
+      [
+        "3/4",
+        "",
+        "3/4",
+        "",
+        ""
+      ],
+      [
+        "1",
+        "2/9",
+        "1/3",
+        "4/9",
+        ""
+      ],
+      [
+        "b",
+        "2/9",
+        "1/3",
+        "4/9",
+        ""
+      ],
+      [
+        "b⋆",
+        "7/24",
+        "1/4",
+        "1/3",
+        "1/8"
+      ]
+    ]
+  },
+  "tableauCashKarp": {
+    "header": [
+      "Node",
+      "Force 1",
+      "Force 2",
+      "Force 3",
+      "Force 4",
+      "Force 5",
+      "Force 6"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "1/5",
+        "1/5",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "3/10",
+        "3/40",
+        "9/40",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "3/5",
+        "3/10",
+        "−9/10",
+        "6/5",
+        "",
+        "",
+        ""
+      ],
+      [
+        "1",
+        "−11/54",
+        "5/2",
+        "−70/27",
+        "35/27",
+        "",
+        ""
+      ],
+      [
+        "7/8",
+        "1631/55296",
+        "175/512",
+        "575/13824",
+        "44275/110592",
+        "253/4096",
+        ""
+      ],
+      [
+        "b",
+        "37/378",
+        "",
+        "250/621",
+        "125/594",
+        "",
+        "512/1771"
+      ],
+      [
+        "b⋆",
+        "2825/27648",
+        "",
+        "18575/48384",
+        "13525/55296",
+        "277/14336",
+        "1/4"
+      ]
+    ]
+  },
+  "tableauDormandPrince": {
+    "header": [
+      "Node",
+      "Force 1",
+      "Force 2",
+      "Force 3",
+      "Force 4",
+      "Force 5",
+      "Force 6",
+      "Force 7"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "1/5",
+        "1/5",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "3/10",
+        "3/40",
+        "9/40",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "4/5",
+        "44/45",
+        "−56/15",
+        "32/9",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "8/9",
+        "19372/6561",
+        "−25360/2187",
+        "64448/6561",
+        "−212/729",
+        "",
+        "",
+        ""
+      ],
+      [
+        "1",
+        "9017/3168",
+        "−355/33",
+        "46732/5247",
+        "49/176",
+        "−5103/18656",
+        "",
+        ""
+      ],
+      [
+        "1",
+        "35/384",
+        "",
+        "500/1113",
+        "125/192",
+        "−2187/6784",
+        "11/84",
+        ""
+      ],
+      [
+        "b",
+        "35/384",
+        "",
+        "500/1113",
+        "125/192",
+        "−2187/6784",
+        "11/84",
+        ""
+      ],
+      [
+        "b⋆",
+        "5179/57600",
+        "",
+        "7571/16695",
+        "393/640",
+        "−92097/339200",
+        "187/2100",
+        "1/40"
+      ]
+    ]
+  },
+  "stagesTsitouras": {
+    "header": [
+      "Stage",
+      "Node",
+      "Coefficients"
+    ],
+    "digits": [
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        1,
+        "0",
+        "–"
+      ],
+      [
+        2,
+        "0.161",
+        "a₂₁ = 0.161"
+      ],
+      [
+        3,
+        "0.327",
+        "a₃₁ = −0.0084806554923569885444; a₃₂ = 0.33548065549235698854"
+      ],
+      [
+        4,
+        "0.9",
+        "a₄₁ = 2.8971530571054934321; a₄₂ = −6.3594484899750748431; a₄₃ = 4.362295432869581411"
+      ],
+      [
+        5,
+        "0.98002554090450968573",
+        "a₅₁ = 5.3258648284392566044; a₅₂ = −11.748883564062827878; a₅₃ = 7.4955393428898362083; a₅₄ = −0.092495066361755249257"
+      ],
+      [
+        6,
+        "1",
+        "a₆₁ = 5.8614554429464200287; a₆₂ = −12.920969317847109292; a₆₃ = 8.1593678985761586432; a₆₄ = −0.071584973281400997225; a₆₅ = −0.028269050394068382909"
+      ],
+      [
+        7,
+        "1",
+        "a₇₁ = 0.096460766818065229518; a₇₂ = 0.01; a₇₃ = 0.47988965041449957478; a₇₄ = 1.3790085741037418932; a₇₅ = −3.2900695154360806799; a₇₆ = 2.3247105240997739824"
+      ],
+      [
+        "b",
+        "–",
+        "b₁ = 0.096460766818065229518; b₂ = 0.01; b₃ = 0.47988965041449957478; b₄ = 1.3790085741037418932; b₅ = −3.2900695154360806799; b₆ = 2.3247105240997739824"
+      ],
+      [
+        "b⋆",
+        "–",
+        "b⋆₁ = 0.094680755765839458075; b⋆₂ = 0.0091835655403432530968; b⋆₃ = 0.48777052842476157079; b⋆₄ = 1.2342975669304789857; b⋆₅ = −2.7077123499835254549; b⋆₆ = 1.8666284181705870358; b⋆₇ = 0.015151515151515151515"
+      ]
+    ]
+  },
+  "stagesVerner6": {
+    "header": [
+      "Stage",
+      "Node",
+      "Coefficients"
+    ],
+    "digits": [
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        1,
+        "0",
+        "–"
+      ],
+      [
+        2,
+        "1/18",
+        "a₂₁ = 1/18"
+      ],
+      [
+        3,
+        "1/6",
+        "a₃₁ = −1/12; a₃₂ = 1/4"
+      ],
+      [
+        4,
+        "2/9",
+        "a₄₁ = −2/81; a₄₂ = 4/27; a₄₃ = 8/81"
+      ],
+      [
+        5,
+        "2/3",
+        "a₅₁ = 40/33; a₅₂ = −4/11; a₅₃ = −56/11; a₅₄ = 54/11"
+      ],
+      [
+        6,
+        "8/9",
+        "a₆₁ = −8716/891; a₆₂ = 656/297; a₆₃ = 39520/891; a₆₄ = −416/11; a₆₅ = 52/27"
+      ],
+      [
+        7,
+        "1",
+        "a₇₁ = −369/73; a₇₂ = 72/73; a₇₃ = 5380/219; a₇₄ = −12285/584; a₇₅ = 2695/1752"
+      ],
+      [
+        8,
+        "1",
+        "a₈₁ = 3015/256; a₈₂ = −9/4; a₈₃ = −4219/78; a₈₄ = 5985/128; a₈₅ = −539/384; a₈₆ = 693/3328"
+      ],
+      [
+        "b",
+        "–",
+        "b₁ = 57/640; b₃ = −16/65; b₄ = 1377/2240; b₅ = 121/320; b₆ = 891/8320; b₈ = 2/35"
+      ],
+      [
+        "b⋆",
+        "–",
+        "b⋆₁ = 3/80; b⋆₃ = 4/25; b⋆₄ = 243/1120; b⋆₅ = 77/160; b⋆₇ = 73/700"
+      ]
+    ]
+  },
+  "stagesVerner7": {
+    "header": [
+      "Stage",
+      "Node",
+      "Coefficients"
+    ],
+    "digits": [
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        1,
+        "0",
+        "–"
+      ],
+      [
+        2,
+        "1/12",
+        "a₂₁ = 1/12"
+      ],
+      [
+        3,
+        "1/6",
+        "a₃₂ = 1/6"
+      ],
+      [
+        4,
+        "1/4",
+        "a₄₁ = 1/16; a₄₃ = 3/16"
+      ],
+      [
+        5,
+        "3/4",
+        "a₅₁ = 21/16; a₅₃ = −81/16; a₅₄ = 9/2"
+      ],
+      [
+        6,
+        "16/17",
+        "a₆₁ = 1344688/250563; a₆₃ = −1709184/83521; a₆₄ = 1365632/83521; a₆₅ = −78208/250563"
+      ],
+      [
+        7,
+        "1/2",
+        "a₇₁ = −559/384; a₇₃ = 6; a₇₄ = −204/47; a₇₅ = 14/39; a₇₆ = −4913/78208"
+      ],
+      [
+        8,
+        "1",
+        "a₈₁ = −625/224; a₈₃ = 12; a₈₄ = −456/47; a₈₅ = 48/91; a₈₆ = 14739/136864; a₈₇ = 6/7"
+      ],
+      [
+        9,
+        "2/3",
+        "a₉₁ = −12253/99144; a₉₃ = 16/27; a₉₄ = 16/459; a₉₅ = 29072/161109; a₉₆ = −2023/75816; a₉₇ = 112/12393"
+      ],
+      [
+        10,
+        "1",
+        "a₁₀,₁ = 30517/2512; a₁₀,₃ = −7296/157; a₁₀,₄ = 268728/7379; a₁₀,₅ = 2472/2041; a₁₀,₆ = −3522621/10743824; a₁₀,₇ = 132/157; a₁₀,₉ = −12393/4396"
+      ],
+      [
+        "b",
+        "–",
+        "b₁ = 2881/40320; b₄ = 1216/2961; b₅ = −2624/4095; b₆ = 24137569/57482880; b₇ = −4/21; b₉ = 4131/3920; b₁₀ = −157/1260"
+      ],
+      [
+        "b⋆",
+        "–",
+        "b⋆₁ = 7/90; b⋆₄ = 16/45; b⋆₅ = 16/45; b⋆₇ = 2/15; b⋆₈ = 7/90"
+      ]
+    ]
+  },
+  "stagesVerner8": {
+    "header": [
+      "Stage",
+      "Node",
+      "Coefficients"
+    ],
+    "digits": [
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        1,
+        "0",
+        "–"
+      ],
+      [
+        2,
+        "1/4",
+        "a₂₁ = 1/4"
+      ],
+      [
+        3,
+        "1/12",
+        "a₃₁ = 5/72; a₃₂ = 1/72"
+      ],
+      [
+        4,
+        "1/8",
+        "a₄₁ = 1/32; a₄₃ = 3/32"
+      ],
+      [
+        5,
+        "2/5",
+        "a₅₁ = 106/125; a₅₃ = −408/125; a₅₄ = 352/125"
+      ],
+      [
+        6,
+        "1/2",
+        "a₆₁ = 1/48; a₆₄ = 8/33; a₆₅ = 125/528"
+      ],
+      [
+        7,
+        "6/7",
+        "a₇₁ = −1263/2401; a₇₄ = 39936/26411; a₇₅ = −64125/26411; a₇₆ = 5520/2401"
+      ],
+      [
+        8,
+        "1/7",
+        "a₈₁ = 37/392; a₈₅ = 1625/9408; a₈₆ = −2/15; a₈₇ = 61/6720"
+      ],
+      [
+        9,
+        "2/3",
+        "a₉₁ = 17176/25515; a₉₄ = −47104/25515; a₉₅ = 1325/504; a₉₆ = −41792/25515; a₉₇ = 20237/145800; a₉₈ = 4312/6075"
+      ],
+      [
+        10,
+        "2/7",
+        "a₁₀,₁ = −23834/180075; a₁₀,₄ = −77824/1980825; a₁₀,₅ = −636635/633864; a₁₀,₆ = 254048/300125; a₁₀,₇ = −183/7000; a₁₀,₈ = 8/11; a₁₀,₉ = −324/3773"
+      ],
+      [
+        11,
+        "1",
+        "a₁₁,₁ = 12733/7600; a₁₁,₄ = −20032/5225; a₁₁,₅ = 456485/80256; a₁₁,₆ = −42599/7125; a₁₁,₇ = 339227/912000; a₁₁,₈ = −1029/4180; a₁₁,₉ = 1701/1408; a₁₁,₁₀ = 5145/2432"
+      ],
+      [
+        12,
+        "1/3",
+        "a₁₂,₁ = −27061/204120; a₁₂,₄ = 40448/280665; a₁₂,₅ = −1353775/1197504; a₁₂,₆ = 17662/25515; a₁₂,₇ = −71687/1166400; a₁₂,₈ = 98/225; a₁₂,₉ = 1/16; a₁₂,₁₀ = 3773/11664"
+      ],
+      [
+        13,
+        "1",
+        "a₁₃,₁ = 11203/8680; a₁₃,₄ = −38144/11935; a₁₃,₅ = 2354425/458304; a₁₃,₆ = −84046/16275; a₁₃,₇ = 673309/1636800; a₁₃,₈ = 4704/8525; a₁₃,₉ = 9477/10912; a₁₃,₁₀ = −1029/992; a₁₃,₁₂ = 729/341"
+      ],
+      [
+        "b",
+        "–",
+        "b₁ = 31/720; b₆ = 16/75; b₇ = 16807/79200; b₈ = 16807/79200; b₉ = 243/1760; b₁₂ = 243/1760; b₁₃ = 31/720"
+      ],
+      [
+        "b⋆",
+        "–",
+        "b⋆₁ = 13/288; b⋆₆ = 32/125; b⋆₇ = 31213/144000; b⋆₈ = 2401/12375; b⋆₉ = 1701/14080; b⋆₁₀ = 2401/19200; b⋆₁₁ = 19/450"
+      ]
+    ]
+  },
+  "stagesVerner9": {
+    "header": [
+      "Stage",
+      "Node",
+      "Coefficients"
+    ],
+    "digits": [
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        1,
+        "0",
+        "–"
+      ],
+      [
+        2,
+        "1/12",
+        "a₂₁ = 1/12"
+      ],
+      [
+        3,
+        "1/9",
+        "a₃₁ = 1/27; a₃₂ = 2/27"
+      ],
+      [
+        4,
+        "1/6",
+        "a₄₁ = 1/24; a₄₃ = 1/8"
+      ],
+      [
+        5,
+        "(2+2√6)/15",
+        "a₅₁ = (4+94√6)/375; a₅₃ = (−94−84√6)/125; a₅₄ = (328+208√6)/375"
+      ],
+      [
+        6,
+        "(6+√6)/15",
+        "a₆₁ = (9−√6)/150; a₆₄ = (312+32√6)/1425; a₆₅ = (69+29√6)/570"
+      ],
+      [
+        7,
+        "(6−√6)/15",
+        "a₇₁ = (927−347√6)/1250; a₇₄ = (−16248+7328√6)/9375; a₇₅ = (−489+179√6)/3750; a₇₆ = (14268−5798√6)/9375"
+      ],
+      [
+        8,
+        "2/3",
+        "a₈₁ = 2/27; a₈₆ = (16−√6)/54; a₈₇ = (16+√6)/54"
+      ],
+      [
+        9,
+        "1/2",
+        "a₉₁ = 19/256; a₉₆ = (118−23√6)/512; a₉₇ = (118+23√6)/512; a₉₈ = −9/256"
+      ],
+      [
+        10,
+        "1/3",
+        "a₁₀,₁ = 11/144; a₁₀,₆ = (266−√6)/864; a₁₀,₇ = (266+√6)/864; a₁₀,₈ = −1/16; a₁₀,₉ = −8/27"
+      ],
+      [
+        11,
+        "1/4",
+        "a₁₁,₁ = (5034−271√6)/61440; a₁₁,₇ = (7859−1626√6)/10240; a₁₁,₈ = (−2232+813√6)/20480; a₁₁,₉ = (−594+271√6)/960; a₁₁,₁₀ = (657−813√6)/5120"
+      ],
+      [
+        12,
+        "4/3",
+        "a₁₂,₁ = (5996−3794√6)/405; a₁₂,₆ = (−4342−338√6)/9; a₁₂,₇ = (154922−40458√6)/135; a₁₂,₈ = (−4176+3794√6)/45; a₁₂,₉ = (−340864+242816√6)/405; a₁₂,₁₀ = (26304−15176√6)/45; a₁₂,₁₁ = −26624/81"
+      ],
+      [
+        13,
+        "5/6",
+        "a₁₃,₁ = (3793+2168√6)/103680; a₁₃,₆ = (4042+2263√6)/13824; a₁₃,₇ = (−231278+40717√6)/69120; a₁₃,₈ = (7947−2168√6)/11520; a₁₃,₉ = (1048−542√6)/405; a₁₃,₁₀ = (−1383+542√6)/720; a₁₃,₁₁ = 2624/1053; a₁₃,₁₂ = 3/1664"
+      ],
+      [
+        14,
+        "1",
+        "a₁₄,₁ = −137/1296; a₁₄,₆ = (5642−337√6)/864; a₁₄,₇ = (5642+337√6)/864; a₁₄,₈ = −299/48; a₁₄,₉ = 184/81; a₁₄,₁₀ = −44/9; a₁₄,₁₁ = −5120/1053; a₁₄,₁₂ = −11/468; a₁₄,₁₃ = 16/9"
+      ],
+      [
+        15,
+        "1/6",
+        "a₁₅,₁ = (33617−2168√6)/518400; a₁₅,₆ = (−3846+31√6)/13824; a₁₅,₇ = (155338−52807√6)/345600; a₁₅,₈ = (−12537+2168√6)/57600; a₁₅,₉ = (92+542√6)/2025; a₁₅,₁₀ = (−1797−542√6)/3600; a₁₅,₁₁ = 320/567; a₁₅,₁₂ = −1/1920; a₁₅,₁₃ = 4/105"
+      ],
+      [
+        16,
+        "1",
+        "a₁₆,₁ = (−36487−30352√6)/279600; a₁₆,₆ = (−29666−4499√6)/7456; a₁₆,₇ = (2779182−615973√6)/186400; a₁₆,₈ = (−94329+91056√6)/93200; a₁₆,₉ = (−232192+121408√6)/17475; a₁₆,₁₀ = (101226−22764√6)/5825; a₁₆,₁₁ = −169984/9087; a₁₆,₁₂ = −87/30290; a₁₆,₁₃ = 492/1165; a₁₆,₁₅ = 1260/233"
+      ],
+      [
+        "b",
+        "–",
+        "b₁ = 23/525; b₈ = 171/1400; b₉ = 86/525; b₁₀ = 93/280; b₁₁ = −2048/6825; b₁₂ = −3/18200; b₁₃ = 39/175; b₁₅ = 9/25; b₁₆ = 233/4200"
+      ],
+      [
+        "b⋆",
+        "–",
+        "b⋆₁ = 103/1680; b⋆₈ = −27/140; b⋆₉ = 76/105; b⋆₁₀ = −201/280; b⋆₁₁ = 1024/1365; b⋆₁₂ = 3/7280; b⋆₁₃ = 12/35; b⋆₁₄ = 9/280"
+      ]
+    ]
+  },
+  "wallCM": {
+    "value": "3.3",
+    "digits": 0
+  },
+  "wallKrogstad": {
+    "value": "4.1",
+    "digits": 0
+  },
+  "wallLawson": {
+    "value": "1.2",
+    "digits": 0
+  },
+  "oneDigitFourth": {
+    "value": 1.7782794100389228,
+    "digits": 1
+  },
+  "threeDigitsFourth": {
+    "value": 5.623413251903491,
+    "digits": 1
+  },
+  "threeDigitsFifth": {
+    "value": 3.9810717055349722,
+    "digits": 1
+  },
+  "faithLoose": {
+    "value": "10⁻³",
+    "digits": 0
+  },
+  "faithTight": {
+    "value": "10⁻⁸",
+    "digits": 0
+  },
+  "faithFactor": {
+    "value": 88,
+    "digits": 0
+  },
+  "faithVary": {
+    "value": 5,
+    "digits": 0
+  },
+  "energyStep": {
+    "value": 0.2,
+    "digits": 1
+  },
+  "seaStep": {
+    "value": 0.05,
+    "digits": 2
+  },
+  "breatherFine": {
+    "value": 513,
+    "digits": 0
+  },
+  "classicalMin": {
+    "value": 1.3602676273803396,
+    "digits": 1
+  },
+  "largeBudget": {
+    "value": 5000000,
+    "digits": 0
+  },
+  "growthGrids": {
+    "value": "33 and 65",
+    "digits": 0
+  },
+  "growthAngles": {
+    "value": 2000,
+    "digits": 0
+  },
+  "growthLimit": {
+    "value": 100.0,
+    "digits": 0
+  },
+  "seaPoints": {
+    "value": 255,
+    "digits": 0
+  },
+  "boreTime": {
+    "value": 5,
+    "digits": 0
+  },
+  "pairLoose": {
+    "value": "10⁻⁴",
+    "digits": 0
+  },
+  "pairMiddle": {
+    "value": "10⁻⁵",
+    "digits": 0
+  },
+  "localTolerance": {
+    "value": "10⁻⁶",
+    "digits": 0
+  },
+  "responseOne": {
+    "value": 70.27701860306207,
+    "digits": 1
+  },
+  "gainSpacing": {
+    "value": 0.010000000000000009,
+    "digits": 2
+  },
+  "etdArrays": {
+    "value": 35,
+    "digits": 0
+  },
+  "dpArrays": {
+    "value": 26,
+    "digits": 0
+  },
+  "memorySmall": {
+    "value": 1024,
+    "digits": 0
+  },
+  "memoryLarge": {
+    "value": 2048,
+    "digits": 0
+  },
+  "memorySteps": {
+    "value": 8,
+    "digits": 0
+  },
+  "trainPoints": {
+    "value": 65,
+    "digits": 0
+  },
+  "trainGrids": {
+    "value": "65, 129 and 257",
+    "digits": 0
+  },
+  "trainLast": {
+    "value": 32,
+    "digits": 0
+  },
+  "trainTime": {
+    "value": 5,
+    "digits": 0
+  },
+  "borePoints": {
+    "value": 577,
+    "digits": 0
+  },
+  "boreFine": {
+    "value": 1153,
+    "digits": 0
+  },
+  "steadyETD": {
+    "value": 26,
+    "digits": 0
+  },
+  "weeksPeriods": {
+    "value": 4418,
+    "digits": 0
+  },
+  "failureStep": {
+    "value": "0.0005",
+    "digits": 0
+  },
+  "failureError": {
+    "value": "4.0 × 10⁻¹⁰",
+    "digits": 0
+  },
+  "failureTime": {
+    "value": "30.6",
+    "digits": 0
+  },
+  "failurePeriods": {
+    "value": 8,
+    "digits": 0
+  },
+  "failureLimit": {
+    "value": 157,
+    "digits": 0
+  },
+  "energyTime": {
+    "value": 1000,
+    "digits": 0
+  },
+  "ensemble": {
+    "value": 32768,
+    "digits": 0
+  },
+  "crestHeight": {
+    "value": "2.414214",
+    "digits": 0
+  },
+  "crestTimes": {
+    "value": 201,
+    "digits": 0
+  },
+  "crestStart": {
+    "value": "−5",
+    "digits": 0
+  },
+  "crestEnd": {
+    "value": 5,
+    "digits": 0
+  },
+  "crestInterval": {
+    "value": 0.04999999999999982,
+    "digits": 2
+  },
+  "classicalPoints": {
+    "value": 64,
+    "digits": 0
+  },
+  "classicalFrequency": {
+    "value": 1024,
+    "digits": 0
+  },
+  "classicalLeast": {
+    "value": 3621,
+    "digits": 0
+  },
+  "classicalFew": {
+    "value": 3600,
+    "digits": 0
+  },
+  "classicalEnough": {
+    "value": 3622,
+    "digits": 0
+  },
+  "classicalCalls": {
+    "value": 14488,
+    "digits": 0
+  },
+  "classicalError": {
+    "value": "2.0 × 10⁻⁹",
+    "digits": 0
+  },
+  "weeksKept": {
+    "value": "8704 and 12,288",
+    "digits": 0
+  },
+  "weeksMore": {
+    "value": "23 and 5",
+    "digits": 0
+  },
+  "weeksGrowth": {
+    "value": "0.00119 and 0.00212",
+    "digits": 0
+  },
+  "weeksMatrix": {
+    "value": "0.00119 and 0.00214",
+    "digits": 0
+  },
+  "weeksWindow": {
+    "value": 256,
+    "digits": 0
+  },
+  "weeksAfter": {
+    "value": "24 and 41",
+    "digits": 0
+  },
+  "weeksWould": {
+    "value": "9300 and 5900",
+    "digits": 0
+  },
+  "sixteen": {
+    "header": [
+      "Wave",
+      "R",
+      "LawsonDP54()",
+      "GeneralizedLawson(LawsonDP54(), 1)",
+      "ETDRK43()",
+      "ClassicalRK4()"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "Undamped sea",
+        "0.40",
+        250,
+        250,
+        945,
+        5314
+      ],
+      [
+        "Damped sea",
+        "0.41",
+        230,
+        230,
+        844,
+        4625
+      ],
+      [
+        "Carried front",
+        "1.0",
+        434,
+        369,
+        896,
+        32768
+      ],
+      [
+        "Defocusing sea",
+        "1.1",
+        1642,
+        777,
+        1943,
+        2643
+      ],
+      [
+        "NLS breather",
+        "1.1",
+        851,
+        621,
+        2126,
+        7771
+      ],
+      [
+        "Disturbed KdV train",
+        "1.2",
+        40316,
+        41846,
+        76519,
+        1321124
+      ],
+      [
+        "Serre solitary wave",
+        "1.4",
+        170,
+        170,
+        256,
+        542
+      ],
+      [
+        "Serre train",
+        "1.5",
+        141,
+        141,
+        267,
+        552
+      ],
+      [
+        "NLS bound state",
+        "1.7",
+        926,
+        751,
+        1079,
+        3252
+      ],
+      [
+        "NLS soliton",
+        "2.2",
+        751,
+        616,
+        1211,
+        3252
+      ],
+      [
+        "Viscous front",
+        "3.3",
+        107,
+        108,
+        259,
+        32768
+      ],
+      [
+        "Focusing sea",
+        "3.7",
+        1721,
+        946,
+        1791,
+        1369
+      ],
+      [
+        "Overtaking KdV waves",
+        "3.9",
+        6323,
+        6046,
+        6898,
+        52016
+      ],
+      [
+        "KdV train",
+        "11",
+        41720,
+        41258,
+        4361,
+        "–"
+      ],
+      [
+        "Falling film",
+        "270",
+        3605,
+        939,
+        1714,
+        65536
+      ],
+      [
+        "Steady KdV train",
+        "∞",
+        41924,
+        41638,
+        26,
+        "–"
+      ]
+    ]
+  },
+  "webSixteen": {
+    "header": [
+      "Wave",
+      "R",
+      "LawsonDP54",
+      "Generalized (1)",
+      "ETDRK43",
+      "ClassicalRK4"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "Undamped sea",
+        "0.40",
+        250,
+        250,
+        945,
+        5314
+      ],
+      [
+        "Damped sea",
+        "0.41",
+        230,
+        230,
+        844,
+        4625
+      ],
+      [
+        "Carried front",
+        "1.0",
+        434,
+        369,
+        896,
+        32768
+      ],
+      [
+        "Defocusing sea",
+        "1.1",
+        1642,
+        777,
+        1943,
+        2643
+      ],
+      [
+        "NLS breather",
+        "1.1",
+        851,
+        621,
+        2126,
+        7771
+      ],
+      [
+        "Disturbed KdV train",
+        "1.2",
+        40316,
+        41846,
+        76519,
+        1321124
+      ],
+      [
+        "Serre solitary wave",
+        "1.4",
+        170,
+        170,
+        256,
+        542
+      ],
+      [
+        "Serre train",
+        "1.5",
+        141,
+        141,
+        267,
+        552
+      ],
+      [
+        "NLS bound state",
+        "1.7",
+        926,
+        751,
+        1079,
+        3252
+      ],
+      [
+        "NLS soliton",
+        "2.2",
+        751,
+        616,
+        1211,
+        3252
+      ],
+      [
+        "Viscous front",
+        "3.3",
+        107,
+        108,
+        259,
+        32768
+      ],
+      [
+        "Focusing sea",
+        "3.7",
+        1721,
+        946,
+        1791,
+        1369
+      ],
+      [
+        "Overtaking KdV waves",
+        "3.9",
+        6323,
+        6046,
+        6898,
+        52016
+      ],
+      [
+        "KdV train",
+        "11",
+        41720,
+        41258,
+        4361,
+        "–"
+      ],
+      [
+        "Falling film",
+        "270",
+        3605,
+        939,
+        1714,
+        65536
+      ],
+      [
+        "Steady KdV train",
+        "∞",
+        41924,
+        41638,
+        26,
+        "–"
+      ]
+    ]
+  },
+  "others": {
+    "header": [
+      "Wave",
+      "R",
+      "10⁻³",
+      "10⁻⁶",
+      "10⁻⁹",
+      "10⁻³",
+      "10⁻⁶",
+      "10⁻⁹"
+    ],
+    "digits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      [
+        "Derivative NLS",
+        "0.026",
+        "0.17",
+        "0.050",
+        "0.023",
+        "0.17",
+        "0.050",
+        "0.023"
+      ],
+      [
+        "Ginzburg–Landau",
+        "0.036",
+        "0.13",
+        "0.039",
+        "0.018",
+        "0.13",
+        "0.041",
+        "0.019"
+      ],
+      [
+        "Quintic NLS",
+        "0.042",
+        "0.19",
+        "0.075",
+        "0.033",
+        "0.19",
+        "0.070",
+        "0.034"
+      ],
+      [
+        "Quintic NLS with a short wave",
+        "0.043",
+        "0.16",
+        "0.080",
+        "0.17",
+        "0.16",
+        "0.080",
+        "0.17"
+      ],
+      [
+        "Regularised long waves",
+        "0.85",
+        "0.84",
+        "0.39",
+        "0.19",
+        "0.84",
+        "0.39",
+        "0.19"
+      ],
+      [
+        "Klein–Gordon, from rest",
+        "1.1",
+        "0.84",
+        "0.55",
+        "0.31",
+        "0.84",
+        "0.55",
+        "0.31"
+      ],
+      [
+        "Klein–Gordon, moving",
+        "1.1",
+        "0.79",
+        "0.58",
+        "0.32",
+        "0.79",
+        "0.58",
+        "0.32"
+      ],
+      [
+        "KdV train, speed 16, q = 0.5",
+        "1.2",
+        "2.3",
+        "0.40",
+        "0.18",
+        "5.1",
+        "0.79",
+        "0.18"
+      ],
+      [
+        "KdV train, speed 16, q = 0.15",
+        "1.2",
+        "2.2",
+        "0.36",
+        "0.16",
+        "4.5",
+        "0.79",
+        "0.16"
+      ],
+      [
+        "KdV train, speed 16, q = 0.04",
+        "1.3",
+        "2.0",
+        "0.34",
+        "0.14",
+        "6.0",
+        "1.1",
+        "0.21"
+      ],
+      [
+        "KdV train, speed 4, q = 0.5",
+        "2.3",
+        "1.9",
+        "0.59",
+        "0.30",
+        "7.8",
+        "1.1",
+        "0.30"
+      ],
+      [
+        "KdV train, speed 4, q = 0.15",
+        "2.4",
+        "2.3",
+        "0.57",
+        "0.31",
+        "7.4",
+        "1.4",
+        "0.31"
+      ],
+      [
+        "KdV train, speed 4, q = 0.04",
+        "3.1",
+        "3.4",
+        "0.64",
+        "0.25",
+        "13",
+        "2.3",
+        "0.43"
+      ],
+      [
+        "KdV train, speed 1, q = 0.5",
+        "7.9",
+        "2.3",
+        "1.0",
+        "0.55",
+        "10",
+        "1.5",
+        "0.55"
+      ],
+      [
+        "KdV train, speed 1, q = 0.15",
+        "8.3",
+        "2.8",
+        "1.0",
+        "0.55",
+        "9.1",
+        "2.5",
+        "0.55"
+      ],
+      [
+        "Allen–Cahn to time 8",
+        "10",
+        "0.80",
+        "0.37",
+        "0.26",
+        "0.80",
+        "0.37",
+        "0.26"
+      ],
+      [
+        "Kawahara",
+        "11",
+        "1.2",
+        "0.85",
+        "0.49",
+        "2.2",
+        "0.85",
+        "0.49"
+      ],
+      [
+        "KdV train, speed 1, q = 0.04",
+        "12",
+        "5.0",
+        "1.5",
+        "0.44",
+        "20",
+        "3.7",
+        "0.73"
+      ],
+      [
+        "Benjamin–Ono",
+        "13",
+        "2.7",
+        "0.80",
+        "0.24",
+        "7.5",
+        "2.2",
+        "0.33"
+      ],
+      [
+        "Modified KdV",
+        "21",
+        "4.4",
+        "0.68",
+        "0.27",
+        "11",
+        "2.1",
+        "0.33"
+      ],
+      [
+        "KdV train, speed 0.25, q = 0.5",
+        "31",
+        "3.2",
+        "1.2",
+        "0.89",
+        "15",
+        "2.1",
+        "0.89"
+      ],
+      [
+        "KdV train, speed 0.25, q = 0.15",
+        "33",
+        "4.0",
+        "1.5",
+        "0.77",
+        "13",
+        "3.7",
+        "0.77"
+      ],
+      [
+        "KdV train, speed 0.25, q = 0.04",
+        "47",
+        "8.5",
+        "1.9",
+        "1.2",
+        "35",
+        "5.8",
+        "1.2"
+      ],
+      [
+        "Allen–Cahn to time 12",
+        "220",
+        "0.83",
+        "0.49",
+        "0.22",
+        "0.83",
+        "0.49",
+        "0.22"
+      ]
+    ]
+  },
+  "plainWithin": {
+    "value": 12,
+    "digits": 0
+  },
+  "waveCount": {
+    "value": 40,
+    "digits": 0
+  },
+  "ratioSea": {
+    "value": "0.40",
+    "digits": 0
+  },
+  "ratioTrain": {
+    "value": "11",
+    "digits": 0
+  },
+  "ratioRest": {
+    "value": 1600.0,
+    "digits": 0
+  },
+  "ratioLowLeast": {
+    "value": "1.2",
+    "digits": 0
+  },
+  "ratioLowMost": {
+    "value": "55",
+    "digits": 0
+  },
+  "ratioKdvCoarse": {
+    "value": "11 of 19",
+    "digits": 0
+  },
+  "ratioKdvFine": {
+    "value": "3 of 16",
+    "digits": 0
+  },
+  "faithTrainMost": {
+    "value": "19",
+    "digits": 0
+  },
+  "faithRange": {
+    "value": "7.2 × 10⁻⁴ to 19",
+    "digits": 0
+  },
+  "tightLeast": {
+    "value": "4.1",
+    "digits": 0
+  },
+  "tightMost": {
+    "value": "30",
+    "digits": 0
+  },
+  "tightWithin": {
+    "value": 33,
+    "digits": 0
+  },
+  "cnPeriod": {
+    "value": "3.708149",
+    "digits": 0
+  },
+  "ratioFirst": {
+    "value": "2.6",
+    "digits": 0
+  },
+  "ratioLast": {
+    "value": "0.73",
+    "digits": 0
+  },
+  "drivenEnd": {
+    "value": 50,
+    "digits": 0
+  },
+  "drivenSteps": {
+    "value": 7,
+    "digits": 0
+  },
+  "drivenInside": {
+    "value": "4.1 × 10⁻¹⁰",
+    "digits": 0
+  },
+  "blindEnd": {
+    "value": "22",
+    "digits": 0
+  },
+  "blindInside": {
+    "value": "0.092",
+    "digits": 0
+  },
+  "shareNear": {
+    "value": "0.304",
+    "digits": 0
+  },
+  "sinkFocusing": {
+    "value": "30.7",
+    "digits": 0
+  },
+  "sinkDefocusing": {
+    "value": "7.88",
+    "digits": 0
+  },
+  "solitonPoints": {
+    "value": 511,
+    "digits": 0
+  },
+  "solitonTime": {
+    "value": "10",
+    "digits": 0
+  },
+  "bound_statePoints": {
+    "value": 1023,
+    "digits": 0
+  },
+  "bound_stateTime": {
+    "value": "1.57",
+    "digits": 0
+  },
+  "breatherPoints": {
+    "value": 63,
+    "digits": 0
+  },
+  "breatherTime": {
+    "value": "5",
+    "digits": 0
+  },
+  "turbulencePoints": {
+    "value": 1023,
+    "digits": 0
+  },
+  "turbulenceTime": {
+    "value": "5",
+    "digits": 0
+  },
+  "damped_turbulencePoints": {
+    "value": 1023,
+    "digits": 0
+  },
+  "damped_turbulenceTime": {
+    "value": "5",
+    "digits": 0
+  },
+  "viscous_borePoints": {
+    "value": 577,
+    "digits": 0
+  },
+  "viscous_boreTime": {
+    "value": "5",
+    "digits": 0
+  },
+  "carried_borePoints": {
+    "value": 577,
+    "digits": 0
+  },
+  "carried_boreTime": {
+    "value": "5",
+    "digits": 0
+  },
+  "falling_filmPoints": {
+    "value": 193,
+    "digits": 0
+  },
+  "falling_filmTime": {
+    "value": "30",
+    "digits": 0
+  },
+  "cnoidalPoints": {
+    "value": 65,
+    "digits": 0
+  },
+  "cnoidalTime": {
+    "value": "5",
+    "digits": 0
+  },
+  "steady_trainPoints": {
+    "value": 65,
+    "digits": 0
+  },
+  "steady_trainTime": {
+    "value": "5",
+    "digits": 0
+  },
+  "overtakingPoints": {
+    "value": 513,
+    "digits": 0
+  },
+  "overtakingTime": {
+    "value": "4",
+    "digits": 0
+  },
+  "serre_solitaryPoints": {
+    "value": 341,
+    "digits": 0
+  },
+  "serre_solitaryTime": {
+    "value": "10",
+    "digits": 0
+  },
+  "serre_cnoidalPoints": {
+    "value": 65,
+    "digits": 0
+  },
+  "serre_cnoidalTime": {
+    "value": "10",
+    "digits": 0
+  },
+  "focusing_seaPoints": {
+    "value": 511,
+    "digits": 0
+  },
+  "focusing_seaTime": {
+    "value": "2",
+    "digits": 0
+  },
+  "defocusing_seaPoints": {
+    "value": 511,
+    "digits": 0
+  },
+  "defocusing_seaTime": {
+    "value": "2",
+    "digits": 0
+  },
+  "disturbed_trainPoints": {
+    "value": 65,
+    "digits": 0
+  },
+  "disturbed_trainTime": {
+    "value": "5",
+    "digits": 0
+  },
+  "timeLeast": {
+    "value": "1.8",
+    "digits": 0
+  },
+  "timeMost": {
+    "value": "64",
+    "digits": 0
+  },
+  "lowShare": {
+    "value": "4 to 39 %",
+    "digits": 0
+  },
+  "otherShare": {
+    "value": "29 to 70 %",
+    "digits": 0
+  },
+  "savedLeast": {
+    "value": 11,
+    "digits": 0
+  },
+  "savedMost": {
+    "value": 26,
+    "digits": 0
+  },
+  "savedShare": {
+    "value": "11 to 26 %",
+    "digits": 0
+  }
+}

@@ -1,0 +1,10 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+amplitude,speed,method,calls
+0.0,0,ETDRK43(),4361
+0.0,0,LawsonDP54(),41720
+0.0,1,ETDRK43(),26
+0.0,1,LawsonDP54(),41829
+0.001,0,ETDRK43(),24099
+0.001,0,LawsonDP54(),41582
+0.001,1,ETDRK43(),24282
+0.001,1,LawsonDP54(),42161

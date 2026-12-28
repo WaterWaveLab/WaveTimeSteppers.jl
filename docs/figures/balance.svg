@@ -1,0 +1,598 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 198.480368" role="img" aria-label="With strong damping, large steps give large errors for LawsonRK4 but small errors for ETDRK4." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="balance-figure_1">
+  <g id="balance-patch_1">
+   <path d="M 0 198.480368  L 439.67952 198.480368  L 439.67952 -0  L 0 -0  L 0 198.480368  z " fill="none" />
+  </g>
+  <g id="balance-axes_1">
+   <g id="balance-patch_2">
+    <path d="M 44.326328 164.216071  L 434.63952 164.216071  L 434.63952 22.92649  L 44.326328 22.92649  L 44.326328 164.216071  z " fill="none" />
+   </g>
+   <g id="balance-matplotlib.axis_1">
+    <g id="balance-xtick_1">
+     <g id="balance-line2d_1">
+      <defs>
+       <path id="balance-m6a1d891369" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#balance-m6a1d891369" x="52.787016" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="balance-text_1">
+      
+      <g transform="translate(44.854516 177.346775) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="balance-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="balance-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+        <path id="balance-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="balance-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#balance-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#balance-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#balance-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#balance-LinLibertineO-34" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_2">
+     <g id="balance-line2d_2">
+      <g>
+       <use xlink:href="#balance-m6a1d891369" x="159.943409" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="balance-text_2">
+      
+      <g transform="translate(152.010909 177.346775) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="balance-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#balance-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#balance-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#balance-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#balance-LinLibertineO-33" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_3">
+     <g id="balance-line2d_3">
+      <g>
+       <use xlink:href="#balance-m6a1d891369" x="267.099802" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="balance-text_3">
+      
+      <g transform="translate(259.167302 177.346775) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="balance-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#balance-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#balance-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#balance-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#balance-LinLibertineO-32" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_4">
+     <g id="balance-line2d_4">
+      <g>
+       <use xlink:href="#balance-m6a1d891369" x="374.256195" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="balance-text_4">
+      
+      <g transform="translate(366.323695 177.346775) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#balance-LinLibertineO-31" transform="translate(0 0.276563)" />
+       <use xlink:href="#balance-LinLibertineO-30" transform="translate(46.499985 0.276563)" />
+       <use xlink:href="#balance-LinLibertineO-2212" transform="translate(93.75411 30.442188) scale(0.7)" />
+       <use xlink:href="#balance-LinLibertineO-31" transform="translate(132.254099 30.442188) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_5">
+     <g id="balance-line2d_5">
+      <defs>
+       <path id="balance-m53674297a5" d="M 0 0  L 0 1.8  " stroke-width="0.5" />
+      </defs>
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="47.883808" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_6">
+     <g id="balance-line2d_6">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="85.044304" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_7">
+     <g id="balance-line2d_7">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="103.913608" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_8">
+     <g id="balance-line2d_8">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="117.301593" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_9">
+     <g id="balance-line2d_9">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="127.68612" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_10">
+     <g id="balance-line2d_10">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="136.170897" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_11">
+     <g id="balance-line2d_11">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="143.344673" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_12">
+     <g id="balance-line2d_12">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="149.558881" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_13">
+     <g id="balance-line2d_13">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="155.040201" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_14">
+     <g id="balance-line2d_14">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="192.200697" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_15">
+     <g id="balance-line2d_15">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="211.070002" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_16">
+     <g id="balance-line2d_16">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="224.457986" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_17">
+     <g id="balance-line2d_17">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="234.842513" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_18">
+     <g id="balance-line2d_18">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="243.32729" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_19">
+     <g id="balance-line2d_19">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="250.501067" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_20">
+     <g id="balance-line2d_20">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="256.715275" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_21">
+     <g id="balance-line2d_21">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="262.196594" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_22">
+     <g id="balance-line2d_22">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="299.357091" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_23">
+     <g id="balance-line2d_23">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="318.226395" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_24">
+     <g id="balance-line2d_24">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="331.614379" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_25">
+     <g id="balance-line2d_25">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="341.998907" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_26">
+     <g id="balance-line2d_26">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="350.483683" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_27">
+     <g id="balance-line2d_27">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="357.65746" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_28">
+     <g id="balance-line2d_28">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="363.871668" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_29">
+     <g id="balance-line2d_29">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="369.352988" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_30">
+     <g id="balance-line2d_30">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="406.513484" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-xtick_31">
+     <g id="balance-line2d_31">
+      <g>
+       <use xlink:href="#balance-m53674297a5" x="425.382788" y="164.216071" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-text_5">
+     
+     <g transform="translate(224.835424 190.920368) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="balance-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="balance-LinLibertineOI-68" d="M 1120 461  L 1370 1523  C 1773 2048 2189 2426 2419 2426  C 2554 2426 2643 2387 2643 2189  C 2643 2099 2630 1978 2579 1760  L 2336 736  C 2285 531 2227 269 2227 147  C 2227 26 2298 -64 2490 -64  C 2797 -64 3085 154 3379 531  C 3360 589 3322 640 3232 640  C 3066 448 2880 320 2816 320  C 2765 320 2752 352 2752 429  C 2752 486 2784 627 2822 794  L 3066 1811  C 3117 2035 3149 2182 3149 2298  C 3149 2682 2976 2810 2726 2810  C 2394 2810 2054 2675 1472 1990  L 1862 3731  C 1952 4141 2022 4403 2022 4403  C 2022 4448 2003 4467 1946 4467  C 1773 4403 1312 4320 1050 4301  L 1030 4147  C 1030 4128 1037 4115 1062 4115  L 1261 4102  C 1344 4102 1395 4064 1395 3923  C 1395 3853 1376 3738 1350 3603  L 646 461  C 621 333 570 173 570 109  C 570 0 627 -64 832 -64  C 1075 -64 1069 218 1120 461  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#balance-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#balance-LinLibertineO-74" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#balance-LinLibertineO-65" transform="translate(80.099976 0.203125)" />
+      <use xlink:href="#balance-LinLibertineO-70" transform="translate(124.799973 0.203125)" />
+      <use xlink:href="#balance-LinLibertineO-20" transform="translate(176.699966 0.203125)" />
+      <use xlink:href="#balance-LinLibertineO-20" transform="translate(201.699951 0.203125)" />
+      <use xlink:href="#balance-LinLibertineOI-68" transform="translate(226.699936 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="balance-matplotlib.axis_2">
+    <g id="balance-ytick_1">
+     <g id="balance-line2d_32">
+      <defs>
+       <path id="balance-m4dfe4a9485" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#balance-m4dfe4a9485" x="44.326328" y="161.784423" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="balance-text_6">
+      
+      <g transform="translate(18.826328 165.099775) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="balance-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#balance-LinLibertineO-31" transform="translate(0 0.06875)" />
+       <use xlink:href="#balance-LinLibertineO-30" transform="translate(46.499985 0.06875)" />
+       <use xlink:href="#balance-LinLibertineO-2212" transform="translate(93.75411 30.234375) scale(0.7)" />
+       <use xlink:href="#balance-LinLibertineO-31" transform="translate(132.254099 30.234375) scale(0.7)" />
+       <use xlink:href="#balance-LinLibertineO-36" transform="translate(164.804089 30.234375) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-ytick_2">
+     <g id="balance-line2d_33">
+      <g>
+       <use xlink:href="#balance-m4dfe4a9485" x="44.326328" y="131.236175" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="balance-text_7">
+      
+      <g transform="translate(18.826328 134.551527) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#balance-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#balance-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#balance-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#balance-LinLibertineO-31" transform="translate(132.254099 30.3) scale(0.7)" />
+       <use xlink:href="#balance-LinLibertineO-32" transform="translate(164.804089 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-ytick_3">
+     <g id="balance-line2d_34">
+      <g>
+       <use xlink:href="#balance-m4dfe4a9485" x="44.326328" y="100.687928" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="balance-text_8">
+      
+      <g transform="translate(21.961328 104.003279) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="balance-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#balance-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#balance-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#balance-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#balance-LinLibertineO-38" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-ytick_4">
+     <g id="balance-line2d_35">
+      <g>
+       <use xlink:href="#balance-m4dfe4a9485" x="44.326328" y="70.13968" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="balance-text_9">
+      
+      <g transform="translate(21.961328 73.455031) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#balance-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#balance-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#balance-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#balance-LinLibertineO-34" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-ytick_5">
+     <g id="balance-line2d_36">
+      <g>
+       <use xlink:href="#balance-m4dfe4a9485" x="44.326328" y="39.591432" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="balance-text_10">
+      
+      <g transform="translate(25.571328 42.906784) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#balance-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#balance-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#balance-LinLibertineO-30" transform="translate(93.75411 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="balance-text_11">
+     
+     <g transform="translate(12.368672 124.846515) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="balance-LinLibertineO-41" d="M 1683 1811  C 1542 1811 1498 1830 1517 1894  L 2176 3552  L 2214 3552  L 2816 1811  L 1683 1811  z M 992 506  L 1344 1434  C 1376 1517 1414 1542 1568 1542  L 2918 1542  L 3290 461  C 3360 237 3117 218 2816 198  C 2778 160 2778 26 2816 -13  C 3053 -6 3405 0 3654 0  C 3917 0 4160 -6 4384 -13  C 4422 26 4422 160 4384 198  C 4134 218 3917 237 3808 550  L 2490 4211  C 2394 4154 2221 4083 2138 4083  L 685 653  C 518 256 320 218 45 198  C 6 160 6 26 45 -13  C 211 -6 416 0 614 0  C 877 0 1197 -6 1434 -13  C 1472 26 1472 160 1434 198  C 1190 211 890 237 992 506  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#balance-LinLibertineO-41" />
+      <use xlink:href="#balance-LinLibertineO-62" transform="translate(69.499985 0)" />
+      <use xlink:href="#balance-LinLibertineO-73" transform="translate(118.799973 0)" />
+      <use xlink:href="#balance-LinLibertineO-6f" transform="translate(157.799957 0)" />
+      <use xlink:href="#balance-LinLibertineO-6c" transform="translate(208.199951 0)" />
+      <use xlink:href="#balance-LinLibertineO-75" transform="translate(234.599945 0)" />
+      <use xlink:href="#balance-LinLibertineO-74" transform="translate(287.699936 0)" />
+      <use xlink:href="#balance-LinLibertineO-65" transform="translate(319.299927 0)" />
+      <use xlink:href="#balance-LinLibertineO-20" transform="translate(363.999924 0)" />
+      <use xlink:href="#balance-LinLibertineO-65" transform="translate(388.999908 0)" />
+      <use xlink:href="#balance-LinLibertineO-72" transform="translate(433.699905 0)" />
+      <use xlink:href="#balance-LinLibertineO-72" transform="translate(470.899902 0)" />
+      <use xlink:href="#balance-LinLibertineO-6f" transform="translate(508.099899 0)" />
+      <use xlink:href="#balance-LinLibertineO-72" transform="translate(558.499893 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="balance-line2d_37">
+    <path d="M 416.898011 29.348743  L 384.640723 31.73044  L 352.383434 34.201307  L 320.126146 36.87333  L 287.868857 40.065375  L 255.611568 44.619685  L 223.35428 51.288376  L 191.096991 59.552432  L 158.839703 68.481133  L 126.582414 77.607625  L 94.325125 86.786027  L 62.067837 95.977571  " clip-path="url(#balance-p4c924c6edb)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+    <defs>
+     <path id="balance-m9df0341714" d="M 0 2  C 0.530406 2 1.03916 1.789267 1.414214 1.414214  C 1.789267 1.03916 2 0.530406 2 0  C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214  C 1.03916 -1.789267 0.530406 -2 0 -2  C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214  C -1.789267 -1.03916 -2 -0.530406 -2 0  C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214  C -1.03916 1.789267 -0.530406 2 0 2  z " />
+    </defs>
+    <g clip-path="url(#balance-p4c924c6edb)">
+     <use xlink:href="#balance-m9df0341714" x="416.898011" y="29.348743" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#balance-m9df0341714" x="384.640723" y="31.73044" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#balance-m9df0341714" x="352.383434" y="34.201307" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#balance-m9df0341714" x="320.126146" y="36.87333" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#balance-m9df0341714" x="287.868857" y="40.065375" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#balance-m9df0341714" x="255.611568" y="44.619685" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#balance-m9df0341714" x="223.35428" y="51.288376" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#balance-m9df0341714" x="191.096991" y="59.552432" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#balance-m9df0341714" x="158.839703" y="68.481133" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#balance-m9df0341714" x="126.582414" y="77.607625" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#balance-m9df0341714" x="94.325125" y="86.786027" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#balance-m9df0341714" x="62.067837" y="95.977571" fill="#ffffff" stroke="#17365d" />
+    </g>
+   </g>
+   <g id="balance-line2d_38">
+    <path d="M 416.898011 43.715903  L 384.640723 52.281956  L 352.383434 61.425333  L 320.126146 71.194561  L 287.868857 82.59982  L 255.611568 96.411236  L 223.35428 112.401153  L 191.096991 130.092704  L 158.839703 150.761468  L 126.582414 157.793818  M 62.067837 157.793818  " clip-path="url(#balance-p4c924c6edb)" fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+    <defs>
+     <path id="balance-m22af56656d" d="M -2 2  L 2 2  L 2 -2  L -2 -2  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#balance-p4c924c6edb)">
+     <use xlink:href="#balance-m22af56656d" x="416.898011" y="43.715903" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m22af56656d" x="384.640723" y="52.281956" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m22af56656d" x="352.383434" y="61.425333" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m22af56656d" x="320.126146" y="71.194561" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m22af56656d" x="287.868857" y="82.59982" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m22af56656d" x="255.611568" y="96.411236" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m22af56656d" x="223.35428" y="112.401153" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m22af56656d" x="191.096991" y="130.092704" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m22af56656d" x="158.839703" y="150.761468" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m22af56656d" x="126.582414" y="157.793818" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m22af56656d" x="62.067837" y="157.793818" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="balance-line2d_39">
+    <path d="M 416.898011 80.816071  L 384.640723 85.376005  L 352.383434 90.082495  L 320.126146 94.987892  L 287.868857 100.268315  L 255.611568 106.322172  L 223.35428 113.6565  L 191.096991 122.124924  L 158.839703 131.107326  L 126.582414 140.248464  L 94.325125 149.372717  L 62.067837 157.793818  " clip-path="url(#balance-p4c924c6edb)" fill="none" stroke-dasharray="2.16,2.16" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.35" />
+    <defs>
+     <path id="balance-m3aaaec4c3a" d="M -0 2.828427  L 2.828427 0  L 0 -2.828427  L -2.828427 -0  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#balance-p4c924c6edb)">
+     <use xlink:href="#balance-m3aaaec4c3a" x="416.898011" y="80.816071" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m3aaaec4c3a" x="384.640723" y="85.376005" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m3aaaec4c3a" x="352.383434" y="90.082495" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m3aaaec4c3a" x="320.126146" y="94.987892" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m3aaaec4c3a" x="287.868857" y="100.268315" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m3aaaec4c3a" x="255.611568" y="106.322172" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m3aaaec4c3a" x="223.35428" y="113.6565" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m3aaaec4c3a" x="191.096991" y="122.124924" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m3aaaec4c3a" x="158.839703" y="131.107326" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m3aaaec4c3a" x="126.582414" y="140.248464" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m3aaaec4c3a" x="94.325125" y="149.372717" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#balance-m3aaaec4c3a" x="62.067837" y="157.793818" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="balance-patch_3">
+    <path d="M 44.326328 164.216071  L 44.326328 22.92649  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="balance-patch_4">
+    <path d="M 44.326328 164.216071  L 434.63952 164.216071  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="balance-legend_1">
+    <g id="balance-line2d_40">
+     <path d="M 88.744643 12.165  L 100.144643 12.165  L 111.544643 12.165  " fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+     <g>
+      <use xlink:href="#balance-m9df0341714" x="100.144643" y="12.165" fill="#ffffff" stroke="#17365d" />
+     </g>
+    </g>
+    <g id="balance-text_12">
+     
+     <g transform="translate(117.244643 15.49) scale(0.095 -0.095)" fill="#1c1c1c">
+      <defs>
+       <path id="balance-LinLibertineO-4c" d="M 954 0  L 2310 0  C 2490 0 3078 -13 3078 -13  C 3142 307 3206 723 3245 1056  C 3181 1082 3110 1094 3034 1088  C 2906 627 2669 250 1990 250  L 1587 250  C 1338 250 1222 371 1222 698  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1491 4134 1190 4128 947 4128  C 710 4128 416 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 736 0 954 0  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-4b" d="M 1222 781  L 1222 1971  C 1434 1965 1619 1894 1754 1734  L 2758 467  C 2886 301 2976 128 2989 26  C 2989 6 2995 -13 3021 -13  C 3149 -6 3226 0 3366 0  C 3584 0 3802 -6 4013 -13  C 4051 26 4051 160 4013 198  C 3827 211 3642 230 3450 467  L 2048 2131  C 1997 2189 1965 2240 1965 2291  C 1965 2336 1971 2381 2189 2605  L 3130 3571  C 3424 3885 3680 3910 3936 3930  C 3974 3968 3974 4102 3936 4141  C 3738 4134 3533 4128 3328 4128  C 3091 4128 2842 4134 2605 4141  C 2566 4102 2566 3968 2605 3930  C 2835 3904 3053 3878 2784 3597  L 1728 2470  C 1587 2323 1446 2240 1222 2221  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1485 4134 1178 4128 947 4128  C 698 4128 410 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 410 -6 704 0 954 0  C 1197 0 1491 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#balance-LinLibertineO-4c" />
+      <use xlink:href="#balance-LinLibertineO-61" transform="translate(52.799988 0)" />
+      <use xlink:href="#balance-LinLibertineO-77" transform="translate(98.499985 0)" />
+      <use xlink:href="#balance-LinLibertineO-73" transform="translate(173.199966 0)" />
+      <use xlink:href="#balance-LinLibertineO-6f" transform="translate(212.199951 0)" />
+      <use xlink:href="#balance-LinLibertineO-6e" transform="translate(262.599945 0)" />
+      <use xlink:href="#balance-LinLibertineO-52" transform="translate(316.799942 0)" />
+      <use xlink:href="#balance-LinLibertineO-4b" transform="translate(375.499939 0)" />
+      <use xlink:href="#balance-LinLibertineO-34" transform="translate(439.199936 0)" />
+     </g>
+    </g>
+    <g id="balance-line2d_41">
+     <path d="M 175.737924 12.165  L 187.137924 12.165  L 198.537924 12.165  " fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+     <g>
+      <use xlink:href="#balance-m22af56656d" x="187.137924" y="12.165" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="balance-text_13">
+     
+     <g transform="translate(204.237924 15.49) scale(0.095 -0.095)" fill="#1c1c1c">
+      <defs>
+       <path id="balance-LinLibertineO-47" d="M 2413 4211  C 1344 4211 237 3373 237 1965  C 237 813 1030 -64 2253 -64  C 3008 -64 3603 96 4038 467  C 3968 525 3936 576 3936 646  L 3936 1389  C 3936 1613 4045 1677 4230 1696  C 4269 1734 4269 1888 4230 1926  C 4077 1920 3917 1914 3661 1914  C 3443 1914 3149 1920 2867 1926  C 2829 1888 2829 1734 2867 1696  C 3213 1664 3392 1645 3392 1389  L 3392 410  C 3174 205 2746 166 2400 166  C 1389 166 851 1248 851 2093  C 851 3213 1574 3981 2323 3981  C 3251 3981 3514 3450 3680 2899  C 3750 2893 3814 2906 3891 2938  C 3872 3206 3846 3462 3744 3923  C 3360 3987 3123 4211 2413 4211  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-7a" d="M 454 2810  C 435 2810 416 2784 416 2771  C 410 2483 378 2259 320 1946  C 371 1920 454 1907 531 1926  C 659 2394 858 2502 1050 2509  L 1869 2528  C 1434 1798 794 877 294 205  C 237 128 237 109 237 77  C 237 32 288 0 384 0  L 2381 -19  C 2458 198 2541 531 2586 851  C 2541 870 2470 890 2394 890  L 2304 704  C 2138 365 2010 224 1677 218  L 826 218  C 1299 819 1965 1824 2362 2477  C 2458 2637 2477 2688 2477 2714  C 2477 2739 2445 2758 2400 2758  C 2368 2758 2189 2746 2003 2746  L 832 2746  C 621 2746 544 2771 454 2810  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-44" d="M 1222 538  L 1222 3610  C 1222 3834 1446 3923 1760 3923  C 3142 3923 3597 2803 3597 1818  C 3597 525 2822 205 1920 205  C 1293 205 1222 333 1222 538  z M 947 4128  C 717 4128 378 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1190 0 1459 -13 2118 -13  C 3021 -13 4211 397 4211 1971  C 4211 3162 3232 4141 2003 4141  C 1549 4141 1197 4128 947 4128  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-2c" d="M 666 608  C 467 608 326 474 326 294  C 326 90 493 32 608 13  C 730 0 838 -38 838 -186  C 838 -320 608 -614 275 -698  C 275 -762 288 -806 333 -851  C 717 -781 1088 -474 1088 -26  C 1088 358 922 608 666 608  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#balance-LinLibertineO-47" />
+      <use xlink:href="#balance-LinLibertineO-65" transform="translate(68.499985 0)" />
+      <use xlink:href="#balance-LinLibertineO-6e" transform="translate(113.199982 0)" />
+      <use xlink:href="#balance-LinLibertineO-65" transform="translate(167.399979 0)" />
+      <use xlink:href="#balance-LinLibertineO-72" transform="translate(212.099976 0)" />
+      <use xlink:href="#balance-LinLibertineO-61" transform="translate(249.299973 0)" />
+      <use xlink:href="#balance-LinLibertineO-6c" transform="translate(294.999969 0)" />
+      <use xlink:href="#balance-LinLibertineO-69" transform="translate(321.399963 0)" />
+      <use xlink:href="#balance-LinLibertineO-7a" transform="translate(348.499954 0)" />
+      <use xlink:href="#balance-LinLibertineO-65" transform="translate(390.899948 0)" />
+      <use xlink:href="#balance-LinLibertineO-64" transform="translate(435.599945 0)" />
+      <use xlink:href="#balance-LinLibertineO-4c" transform="translate(486.199936 0)" />
+      <use xlink:href="#balance-LinLibertineO-61" transform="translate(538.999924 0)" />
+      <use xlink:href="#balance-LinLibertineO-77" transform="translate(584.699921 0)" />
+      <use xlink:href="#balance-LinLibertineO-73" transform="translate(659.399902 0)" />
+      <use xlink:href="#balance-LinLibertineO-6f" transform="translate(698.399887 0)" />
+      <use xlink:href="#balance-LinLibertineO-6e" transform="translate(748.799881 0)" />
+      <use xlink:href="#balance-LinLibertineO-28" transform="translate(802.999878 0)" />
+      <use xlink:href="#balance-LinLibertineO-44" transform="translate(832.799866 0)" />
+      <use xlink:href="#balance-LinLibertineO-50" transform="translate(902.899857 0)" />
+      <use xlink:href="#balance-LinLibertineO-35" transform="translate(956.999847 0)" />
+      <use xlink:href="#balance-LinLibertineO-34" transform="translate(1003.499832 0)" />
+      <use xlink:href="#balance-LinLibertineO-2c" transform="translate(1049.999817 0)" />
+      <use xlink:href="#balance-LinLibertineO-20" transform="translate(1071.999802 0)" />
+      <use xlink:href="#balance-LinLibertineO-32" transform="translate(1096.999786 0)" />
+      <use xlink:href="#balance-LinLibertineO-29" transform="translate(1143.499771 0)" />
+     </g>
+    </g>
+    <g id="balance-line2d_42">
+     <path d="M 328.052612 12.165  L 339.452612 12.165  L 350.852612 12.165  " fill="none" stroke-dasharray="2.16,2.16" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.35" />
+     <g>
+      <use xlink:href="#balance-m3aaaec4c3a" x="339.452612" y="12.165" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="balance-text_14">
+     
+     <g transform="translate(356.552612 15.49) scale(0.095 -0.095)" fill="#1c1c1c">
+      <defs>
+       <path id="balance-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+       <path id="balance-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#balance-LinLibertineO-45" />
+      <use xlink:href="#balance-LinLibertineO-54" transform="translate(55.699997 0)" />
+      <use xlink:href="#balance-LinLibertineO-44" transform="translate(115.399994 0)" />
+      <use xlink:href="#balance-LinLibertineO-52" transform="translate(185.499985 0)" />
+      <use xlink:href="#balance-LinLibertineO-4b" transform="translate(244.199982 0)" />
+      <use xlink:href="#balance-LinLibertineO-34" transform="translate(307.899979 0)" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="balance-p4c924c6edb">
+   <rect x="44.326328" y="22.92649" width="390.313192" height="141.289582" />
+  </clipPath>
+ </defs>
+</svg>

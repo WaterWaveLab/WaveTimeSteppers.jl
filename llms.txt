@@ -1,0 +1,51 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# WaveTimeSteppers.jl
+
+> Advance a semilinear equation in time. A constant linear part can act on each Fourier mode by a scalar or a two-by-two matrix.
+
+Use Julia 1.10 or later with WaveTimeSteppers in the active environment.
+
+```julia
+using WaveTimeSteppers
+u = [1.0]
+p = SemilinearProblem((du, u, t) -> fill!(du, 0), DiagonalLinear([-1.0]))
+run = evolve!(u, p, 1.0; step = 0.25)
+@assert only(u) ≈ exp(-1) && run.accepted == 4
+```
+
+The call to `evolve!` uses `ETDRK43()` because a linear part is present. Without a linear part it uses `LawsonDP54()`. For adaptive steps the default controller is `SteadyController()` with a linear part and `PIController()` without one. The cost of a run, its number of calls to `N`, is `run.evaluations`.
+
+## Choose a method
+
+Two cases come first. Without a linear part keep the default. For a random forcing keep the default as well, take equal steps forward in time with `step = h`, save samples at the ends of steps only, and repeat the run with half the step. The methods `LawsonAdamsBashforth` and `Relaxation` refuse such a forcing.
+
+For the other problems compute `R = phase_ratio(u, p, t)` on a typical state `u` of the run at its time `t`, not on the start, for instance halfway through a short trial run.
+
+- If `R < 1`, take `LawsonDP54()`.
+- If `R ⩾ 1` and the wave is not of Korteweg–de Vries type, take `GeneralizedLawson(LawsonDP54(), 1)`. For a force that changes slowly try degree 2 as well.
+- If `R ⩾ 1`, the wave is of Korteweg–de Vries type (a derivative in `N`, a frequency that grows at least like `k²`, no strong damping of short waves) and it is a wave train nearly at rest on the grid, keep the default.
+- If `R ⩾ 1` and it is any other wave of this type, also a train that travels, run a short part with the default and with `LawsonDP54()` at `rtol = 1e-8`, on a grid as coarse as the wave allows. Compare `run.evaluations` at the same error and keep the cheaper method.
+- If `R` crosses one during the run, try the methods of both cases.
+
+The method `DingKang43()` saves one call in each adaptive step, 11 to 26 % of the calls on our sixteen waves at the error 10⁻⁶, but its estimate of the error can be blind, even for a force without explicit time dependence. Check it against another method before you rely on it. Two fifth-order exponential pairs are also available: `ETDRK54()` (seven calls per adaptive step, six per equal step, whose seventh stage at half the golden ratio sees every single turning force) and `ETDRK54FSAL()` (six calls per step by reusing the endpoint force, with blind spots at roots of `tan(θ/2) = θ/2` and at `θ = 8πm`, to be checked against `ETDRK54()` or `ETDRK43()`). An explicit Runge–Kutta formula of your own becomes a method with `LawsonRungeKutta`.
+
+## Check a run
+
+A tolerance limits the estimated error of each step, not the error of the result. Repeat an important run with a tolerance ten times smaller and on a finer grid. For long deterministic runs prefer a tolerance to equal steps, which can feed a tiny disturbance until the wave breaks up.
+
+In a run with a tolerance, a warning from `ETDRK43()` or `Krogstad43()` means that a force such as damping may turn too quickly with a wave for the step to resolve it. Move linear damping into the linear operator or compare with `LawsonDP54()`. The search looks at selected steps, so silence gives no guarantee.
+
+In the Julia REPL, open `?evolve!` for fixed and adaptive steps, sampling and restarts. Open `?WaveTimeSteppers` for an overview.
+
+## Documentation
+
+- [Getting started](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/README.md): Install the library and follow a focusing wave train.
+- [Agent skill](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/agent/SKILL.md): Concise conventions, method rules and call patterns.
+- [Tutorial 1: phase ratio](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/tutorial-phase.md): Choose among Lawson, generalized Lawson and exponential steppers.
+- [Tutorial 2: hidden fast damping](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/tutorial-hidden.md): Catch deceived error estimates and apply recovery guardrails.
+- [Tutorial 3: long conservative runs](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/tutorial-longrun.md): Keep dispersive runs grid-independent, relaxed and resumable.
+- [Tutorial 4: white noise and precision](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/tutorial-stochastic-precision.md): Validate stochastic statistics, escalate to Double64 and run zero-allocation loops.
+- [Interface and tests](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/AGENTS.md): Find the conventions and the test commands.
+- [Every method written out](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/formulas.md): Read the formula, the coefficients and the source of each method, the rules for the length of the step and the random increments.
+- [Module](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/src/WaveTimeSteppers.jl): Read the module help and see the public names.

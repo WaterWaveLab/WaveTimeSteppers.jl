@@ -1,0 +1,18 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+wave,points,time
+soliton,511,10.0
+bound_state,1023,1.5707963267948966
+breather,63,5.0
+turbulence,1023,5.0
+damped_turbulence,1023,5.0
+viscous_bore,577,5.0
+carried_bore,577,5.0
+falling_film,193,30.0
+cnoidal,65,5.0
+steady_train,65,5.0
+overtaking,513,4.0
+serre_solitary,341,10.0
+serre_cnoidal,65,10.0
+focusing_sea,511,2.0
+defocusing_sea,511,2.0
+disturbed_train,65,5.0

@@ -1,0 +1,606 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 245.279686" role="img" aria-label="Both estimates see over seventy per cent of the error up to one turn. At high frequencies the share decays. Beyond one turn the library checks for a missed change and may warn." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="estimate-figure_1">
+  <g id="estimate-patch_1">
+   <path d="M 0 245.279686  L 439.67952 245.279686  L 439.67952 0  L 0 0  L 0 245.279686  z " fill="none" />
+  </g>
+  <g id="estimate-axes_1">
+   <g id="estimate-patch_2">
+    <path d="M 36.251328 210.910389  L 430.22202 210.910389  L 430.22202 26.830796  L 36.251328 26.830796  L 36.251328 210.910389  z " fill="none" />
+   </g>
+   <g id="estimate-matplotlib.axis_1">
+    <g id="estimate-xtick_1">
+     <g id="estimate-line2d_1">
+      <defs>
+       <path id="estimate-m6a1d891369" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#estimate-m6a1d891369" x="36.251328" y="210.910389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_1">
+      
+      <g transform="translate(34.018828 224.041092) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="estimate-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#estimate-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-xtick_2">
+     <g id="estimate-line2d_2">
+      <g>
+       <use xlink:href="#estimate-m6a1d891369" x="69.082219" y="210.910389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_2">
+      
+      <g transform="translate(66.849719 224.041092) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="estimate-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#estimate-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-xtick_3">
+     <g id="estimate-line2d_3">
+      <g>
+       <use xlink:href="#estimate-m6a1d891369" x="101.91311" y="210.910389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_3">
+      
+      <g transform="translate(99.68061 224.041092) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="estimate-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#estimate-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-xtick_4">
+     <g id="estimate-line2d_4">
+      <g>
+       <use xlink:href="#estimate-m6a1d891369" x="134.744001" y="210.910389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_4">
+      
+      <g transform="translate(132.511501 224.041092) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="estimate-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#estimate-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-xtick_5">
+     <g id="estimate-line2d_5">
+      <g>
+       <use xlink:href="#estimate-m6a1d891369" x="167.574892" y="210.910389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_5">
+      
+      <g transform="translate(165.342392 224.041092) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="estimate-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#estimate-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-xtick_6">
+     <g id="estimate-line2d_6">
+      <g>
+       <use xlink:href="#estimate-m6a1d891369" x="200.405783" y="210.910389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_6">
+      
+      <g transform="translate(198.173283 224.041092) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="estimate-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#estimate-LinLibertineO-35" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-xtick_7">
+     <g id="estimate-line2d_7">
+      <g>
+       <use xlink:href="#estimate-m6a1d891369" x="233.236674" y="210.910389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_7">
+      
+      <g transform="translate(231.004174 224.041092) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="estimate-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#estimate-LinLibertineO-36" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-xtick_8">
+     <g id="estimate-line2d_8">
+      <g>
+       <use xlink:href="#estimate-m6a1d891369" x="266.067565" y="210.910389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_8">
+      
+      <g transform="translate(263.835065 224.041092) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="estimate-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#estimate-LinLibertineO-37" transform="translate(0 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-xtick_9">
+     <g id="estimate-line2d_9">
+      <g>
+       <use xlink:href="#estimate-m6a1d891369" x="298.898456" y="210.910389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_9">
+      
+      <g transform="translate(296.665956 224.041092) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="estimate-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#estimate-LinLibertineO-38" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-xtick_10">
+     <g id="estimate-line2d_10">
+      <g>
+       <use xlink:href="#estimate-m6a1d891369" x="331.729347" y="210.910389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_10">
+      
+      <g transform="translate(329.496847 224.041092) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="estimate-LinLibertineO-39" d="M 2144 1869  C 1939 1728 1728 1722 1619 1722  C 992 1722 851 2336 851 2656  C 851 3360 1120 3680 1434 3680  C 1837 3680 2202 3462 2202 2368  C 2202 2221 2182 2048 2144 1869  z M 2086 1632  C 1914 1050 1510 403 659 90  C 659 13 685 -45 736 -77  C 1382 115 1779 384 2138 800  C 2534 1261 2733 1843 2733 2349  C 2733 3648 1997 3904 1504 3904  C 666 3904 320 3091 320 2541  C 320 1990 614 1498 1485 1498  C 1651 1498 1894 1549 2086 1632  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#estimate-LinLibertineO-39" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-xtick_11">
+     <g id="estimate-line2d_11">
+      <g>
+       <use xlink:href="#estimate-m6a1d891369" x="364.560238" y="210.910389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_11">
+      
+      <g transform="translate(360.142738 224.041092) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#estimate-LinLibertineO-31" />
+       <use xlink:href="#estimate-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-xtick_12">
+     <g id="estimate-line2d_12">
+      <g>
+       <use xlink:href="#estimate-m6a1d891369" x="397.391129" y="210.910389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_12">
+      
+      <g transform="translate(392.973629 224.041092) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#estimate-LinLibertineO-31" transform="translate(0 0.203125)" />
+       <use xlink:href="#estimate-LinLibertineO-31" transform="translate(46.499985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-xtick_13">
+     <g id="estimate-line2d_13">
+      <g>
+       <use xlink:href="#estimate-m6a1d891369" x="430.22202" y="210.910389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_13">
+      
+      <g transform="translate(425.80452 224.041092) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#estimate-LinLibertineO-31" />
+       <use xlink:href="#estimate-LinLibertineO-32" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-text_14">
+     
+     <g transform="translate(183.361674 237.719686) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="estimate-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineOI-3c9" d="M 4173 1638  C 4173 2368 3571 2733 3392 2829  L 3277 2707  C 3635 2310 3725 1952 3725 1677  C 3725 1555 3706 1446 3686 1357  C 3546 736 3334 141 2778 141  C 2438 141 2330 390 2285 838  C 2419 1056 2618 1530 2618 1702  C 2618 1779 2586 1818 2470 1818  C 2253 1818 2106 1370 2106 966  C 2106 915 2106 870 2112 819  C 1830 365 1600 141 1344 141  C 1024 141 870 307 870 672  C 870 806 890 979 934 1178  C 1139 2042 1811 2592 2022 2701  L 1978 2829  C 1325 2483 410 1741 410 685  C 410 115 768 -77 1203 -77  C 1542 -77 1830 115 2138 595  C 2195 90 2496 -77 2803 -77  C 3795 -77 4173 1152 4173 1638  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineOI-68" d="M 1120 461  L 1370 1523  C 1773 2048 2189 2426 2419 2426  C 2554 2426 2643 2387 2643 2189  C 2643 2099 2630 1978 2579 1760  L 2336 736  C 2285 531 2227 269 2227 147  C 2227 26 2298 -64 2490 -64  C 2797 -64 3085 154 3379 531  C 3360 589 3322 640 3232 640  C 3066 448 2880 320 2816 320  C 2765 320 2752 352 2752 429  C 2752 486 2784 627 2822 794  L 3066 1811  C 3117 2035 3149 2182 3149 2298  C 3149 2682 2976 2810 2726 2810  C 2394 2810 2054 2675 1472 1990  L 1862 3731  C 1952 4141 2022 4403 2022 4403  C 2022 4448 2003 4467 1946 4467  C 1773 4403 1312 4320 1050 4301  L 1030 4147  C 1030 4128 1037 4115 1062 4115  L 1261 4102  C 1344 4102 1395 4064 1395 3923  C 1395 3853 1376 3738 1350 3603  L 646 461  C 621 333 570 173 570 109  C 570 0 627 -64 832 -64  C 1075 -64 1069 218 1120 461  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-2f" d="M 1875 4134  L 1613 4134  L 96 -378  L 358 -378  L 1875 4134  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineOI-3c0" d="M 3782 2746  L 1357 2746  C 1050 2746 704 2208 570 1824  L 678 1805  C 870 2170 1094 2310 1389 2310  L 1498 2310  C 1094 570 762 461 582 422  C 422 390 333 205 320 141  C 314 115 307 96 307 70  C 307 -45 397 -77 461 -77  C 1043 -77 1446 762 1805 2310  L 2541 2310  C 2355 1574 2208 960 2125 589  C 2093 454 2074 346 2074 256  C 2074 19 2195 -77 2490 -77  C 2765 -77 3110 250 3290 448  L 3206 550  C 2931 307 2682 262 2605 262  C 2515 262 2477 320 2477 435  C 2477 499 2490 582 2515 678  C 2714 1562 2842 2080 2912 2310  L 3328 2310  C 3546 2310 3680 2451 3834 2669  L 3782 2746  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#estimate-LinLibertineO-54" transform="translate(0 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-75" transform="translate(59.699997 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-72" transform="translate(112.799988 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-6e" transform="translate(149.999985 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-73" transform="translate(204.199982 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-20" transform="translate(243.199966 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-70" transform="translate(268.199951 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-65" transform="translate(320.099945 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-72" transform="translate(364.799942 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-20" transform="translate(401.999939 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-73" transform="translate(426.999924 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-74" transform="translate(465.999908 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-65" transform="translate(497.599899 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-70" transform="translate(542.299896 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-20" transform="translate(594.19989 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-20" transform="translate(619.199875 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineOI-3c9" transform="translate(644.19986 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineOI-68" transform="translate(707.199844 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-2f" transform="translate(759.099838 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-28" transform="translate(791.399826 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-32" transform="translate(821.199814 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineOI-3c0" transform="translate(867.699799 0.203125)" />
+      <use xlink:href="#estimate-LinLibertineO-29" transform="translate(920.199783 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="estimate-matplotlib.axis_2">
+    <g id="estimate-ytick_1">
+     <g id="estimate-line2d_14">
+      <defs>
+       <path id="estimate-m4dfe4a9485" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#estimate-m4dfe4a9485" x="36.251328" y="210.910389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_15">
+      
+      <g transform="translate(18.826328 214.225741) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="estimate-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#estimate-LinLibertineO-30" />
+       <use xlink:href="#estimate-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#estimate-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-ytick_2">
+     <g id="estimate-line2d_15">
+      <g>
+       <use xlink:href="#estimate-m4dfe4a9485" x="36.251328" y="184.613304" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_16">
+      
+      <g transform="translate(18.826328 187.928656) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#estimate-LinLibertineO-30" />
+       <use xlink:href="#estimate-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#estimate-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-ytick_3">
+     <g id="estimate-line2d_16">
+      <g>
+       <use xlink:href="#estimate-m4dfe4a9485" x="36.251328" y="158.31622" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_17">
+      
+      <g transform="translate(18.826328 161.631571) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#estimate-LinLibertineO-30" />
+       <use xlink:href="#estimate-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#estimate-LinLibertineO-34" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-ytick_4">
+     <g id="estimate-line2d_17">
+      <g>
+       <use xlink:href="#estimate-m4dfe4a9485" x="36.251328" y="132.019135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_18">
+      
+      <g transform="translate(18.826328 135.334487) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#estimate-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#estimate-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#estimate-LinLibertineO-36" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-ytick_5">
+     <g id="estimate-line2d_18">
+      <g>
+       <use xlink:href="#estimate-m4dfe4a9485" x="36.251328" y="105.72205" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_19">
+      
+      <g transform="translate(18.826328 109.037402) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#estimate-LinLibertineO-30" />
+       <use xlink:href="#estimate-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#estimate-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-ytick_6">
+     <g id="estimate-line2d_19">
+      <g>
+       <use xlink:href="#estimate-m4dfe4a9485" x="36.251328" y="79.424965" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_20">
+      
+      <g transform="translate(18.826328 82.740317) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#estimate-LinLibertineO-31" />
+       <use xlink:href="#estimate-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#estimate-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-ytick_7">
+     <g id="estimate-line2d_20">
+      <g>
+       <use xlink:href="#estimate-m4dfe4a9485" x="36.251328" y="53.127881" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_21">
+      
+      <g transform="translate(18.826328 56.443232) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#estimate-LinLibertineO-31" />
+       <use xlink:href="#estimate-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#estimate-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-ytick_8">
+     <g id="estimate-line2d_21">
+      <g>
+       <use xlink:href="#estimate-m4dfe4a9485" x="36.251328" y="26.830796" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="estimate-text_22">
+      
+      <g transform="translate(18.826328 30.146147) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#estimate-LinLibertineO-31" />
+       <use xlink:href="#estimate-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#estimate-LinLibertineO-34" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="estimate-text_23">
+     
+     <g transform="translate(12.368672 177.561491) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="estimate-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#estimate-LinLibertineO-45" />
+      <use xlink:href="#estimate-LinLibertineO-73" transform="translate(55.699997 0)" />
+      <use xlink:href="#estimate-LinLibertineO-74" transform="translate(94.699982 0)" />
+      <use xlink:href="#estimate-LinLibertineO-69" transform="translate(126.299973 0)" />
+      <use xlink:href="#estimate-LinLibertineO-6d" transform="translate(153.399963 0)" />
+      <use xlink:href="#estimate-LinLibertineO-61" transform="translate(232.399948 0)" />
+      <use xlink:href="#estimate-LinLibertineO-74" transform="translate(278.099945 0)" />
+      <use xlink:href="#estimate-LinLibertineO-65" transform="translate(309.699936 0)" />
+      <use xlink:href="#estimate-LinLibertineO-64" transform="translate(354.399933 0)" />
+      <use xlink:href="#estimate-LinLibertineO-20" transform="translate(404.999924 0)" />
+      <use xlink:href="#estimate-LinLibertineO-65" transform="translate(429.999908 0)" />
+      <use xlink:href="#estimate-LinLibertineO-72" transform="translate(474.699905 0)" />
+      <use xlink:href="#estimate-LinLibertineO-72" transform="translate(511.899902 0)" />
+      <use xlink:href="#estimate-LinLibertineO-6f" transform="translate(549.099899 0)" />
+      <use xlink:href="#estimate-LinLibertineO-72" transform="translate(599.499893 0)" />
+      <use xlink:href="#estimate-LinLibertineO-20" transform="translate(636.69989 0)" />
+      <use xlink:href="#estimate-LinLibertineO-2f" transform="translate(661.699875 0)" />
+      <use xlink:href="#estimate-LinLibertineO-20" transform="translate(693.999863 0)" />
+      <use xlink:href="#estimate-LinLibertineO-73" transform="translate(718.999847 0)" />
+      <use xlink:href="#estimate-LinLibertineO-74" transform="translate(757.999832 0)" />
+      <use xlink:href="#estimate-LinLibertineO-65" transform="translate(789.599823 0)" />
+      <use xlink:href="#estimate-LinLibertineO-70" transform="translate(834.29982 0)" />
+      <use xlink:href="#estimate-LinLibertineO-20" transform="translate(886.199814 0)" />
+      <use xlink:href="#estimate-LinLibertineO-65" transform="translate(911.199799 0)" />
+      <use xlink:href="#estimate-LinLibertineO-72" transform="translate(955.899796 0)" />
+      <use xlink:href="#estimate-LinLibertineO-72" transform="translate(993.099792 0)" />
+      <use xlink:href="#estimate-LinLibertineO-6f" transform="translate(1030.299789 0)" />
+      <use xlink:href="#estimate-LinLibertineO-72" transform="translate(1080.699783 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="estimate-patch_3">
+    <path d="M 69.082219 210.910389  L 430.22202 210.910389  L 430.22202 26.830796  L 69.082219 26.830796  z " clip-path="url(#estimate-p4455c038a9)" fill="#f1ebdd" opacity="0.68" />
+   </g>
+   <g id="estimate-line2d_22">
+    <path d="M 69.082219 210.910389  L 69.082219 26.830796  " clip-path="url(#estimate-p4455c038a9)" fill="none" stroke-dasharray="0.9,1.485" stroke-dashoffset="0" stroke="#5c6670" stroke-width="0.9" />
+   </g>
+   <g id="estimate-line2d_23">
+    <path d="M 51.03574 -1  L 52.420542 9.906872  L 53.897932 19.794235  L 55.539477 29.281245  L 57.427253 38.852116  L 59.643338 48.903826  L 62.516041 60.842746  L 67.358597 79.85771  L 77.864482 120.201992  L 80.573031 129.654571  L 82.624962 136.046949  L 84.348583 140.708104  L 85.825974 144.085365  L 87.139209 146.560936  L 88.370368 148.418112  L 89.519449 149.755696  L 90.586453 150.678407  L 91.653457 151.326815  L 92.802538 151.765983  L 94.115773 152.013109  L 95.757318 152.07474  L 100.599874 152.104647  L 102.159342 152.410979  L 103.636732 152.924316  L 105.114122 153.675845  L 106.673589 154.734693  L 108.315134 156.136712  L 110.120833 157.992271  L 112.172764 160.436778  L 114.881312 164.041811  L 121.611645 173.159196  L 124.566425 176.671476  L 133.184534 186.603367  L 136.385546 190.885268  L 143.033801 199.902444  L 145.331963 202.584413  L 147.383894 204.649096  L 149.27167 206.247482  L 151.159447 207.557137  L 153.047223 208.595093  L 155.017076 209.419125  L 157.069007 210.037089  L 159.367169 210.492111  L 161.993641 210.777665  L 165.358807 210.901987  L 171.596676 210.860898  L 174.797688 210.634143  L 177.506237 210.226189  L 180.132708 209.607909  L 182.759179 208.763884  L 185.549805 207.627252  L 188.422508 206.209499  L 191.377288 204.497538  L 194.5783 202.376956  L 199.256702 198.966597  L 203.360563 196.070745  L 205.904957 194.539611  L 208.121042 193.460541  L 210.172973 192.70396  L 212.224904 192.184063  L 214.358912 191.873699  L 216.821229 191.751669  L 220.104318 191.837262  L 229.461122 192.199214  L 238.489617 192.361432  L 241.608551 192.69113  L 244.481254 193.213629  L 247.436034 193.97642  L 250.801201 195.084066  L 254.987139 196.711237  L 259.99385 198.898243  L 264.836407 201.251547  L 277.640454 207.671175  L 280.595234 208.768299  L 283.467937 209.594635  L 286.34064 210.187656  L 289.459575 210.598185  L 292.988896 210.832466  L 297.831452 210.909924  L 305.382557 210.808952  L 309.240187 210.518571  L 312.68743 210.038585  L 316.134674 209.335075  L 319.746072 208.367418  L 323.603702 207.099951  L 328.282103 205.315209  L 336.736058 202.049541  L 339.93707 201.085786  L 342.89185 200.425943  L 345.84663 199.995839  L 349.129719 199.751186  L 353.397735 199.675314  L 370.798107 199.806376  L 375.066123 200.065107  L 378.923753 200.523187  L 382.86346 201.218579  L 387.29563 202.233903  L 392.302341 203.613023  L 398.293979 205.507029  L 407.486628 208.429236  L 411.426335 209.415277  L 415.037733 210.087768  L 418.649131 210.534487  L 422.670915 210.803171  L 427.84178 210.90696  L 430.22202 210.910389  L 430.22202 210.910389  " clip-path="url(#estimate-p4455c038a9)" fill="none" stroke="#17365d" stroke-width="1.4" stroke-linecap="square" />
+    <defs>
+     <path id="estimate-m604554b2d1" d="M 0 2  C 0.530406 2 1.03916 1.789267 1.414214 1.414214  C 1.789267 1.03916 2 0.530406 2 0  C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214  C 1.03916 -1.789267 0.530406 -2 0 -2  C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214  C -1.789267 -1.03916 -2 -0.530406 -2 0  C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214  C -1.03916 1.789267 -0.530406 2 0 2  z " stroke-width="0.9" />
+    </defs>
+    <g clip-path="url(#estimate-p4455c038a9)">
+     <use xlink:href="#estimate-m604554b2d1" x="69.082219" y="86.546425" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="101.91311" y="152.347368" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="134.744001" y="188.647785" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="167.574892" y="210.910389" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="200.405783" y="198.124183" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="233.236674" y="192.204594" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="266.067565" y="201.885972" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="298.898456" y="210.910389" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="331.729347" y="203.925794" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="364.560238" y="199.726966" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="397.391129" y="205.209902" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="430.22202" y="210.910389" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="estimate-line2d_24">
+    <g>
+     <use xlink:href="#estimate-m604554b2d1" x="69.082219" y="86.546425" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="101.91311" y="152.347368" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="134.744001" y="188.647785" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="167.574892" y="210.910389" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="200.405783" y="198.124183" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="233.236674" y="192.204594" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="266.067565" y="201.885972" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="298.898456" y="210.910389" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="331.729347" y="203.925794" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="364.560238" y="199.726966" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="397.391129" y="205.209902" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#estimate-m604554b2d1" x="430.22202" y="210.910389" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="estimate-line2d_25">
+    <path d="M 46.041079 -1  L 47.085522 13.776628  L 48.234603 26.846897  L 49.383685 37.502799  L 50.614843 46.972368  L 51.928079 55.451023  L 53.405469 63.54307  L 55.047013 71.260772  L 56.852712 78.684521  L 58.98672 86.514193  L 61.695269 95.57563  L 65.79913 108.443819  L 75.484243 137.905013  L 78.931486 147.767027  L 81.311726 153.945115  L 83.199502 158.277528  L 84.841047 161.525416  L 86.318437 163.974962  L 87.631673 165.751238  L 88.862831 167.072174  L 90.093989 168.075276  L 91.325148 168.790584  L 92.638383 169.283959  L 94.033696 169.570133  L 95.839395 169.70069  L 101.748956 169.946084  L 103.472577 170.330517  L 105.114122 170.917119  L 106.755667 171.738385  L 108.479288 172.858291  L 110.284987 174.302338  L 112.336918 176.238947  L 114.881312 178.967975  L 125.551352 190.803607  L 129.983522 195.118828  L 132.856225 197.653995  L 134.744001 199.034879  L 136.221391 199.847542  L 137.534627 200.31646  L 138.765785 200.520389  L 140.079021 200.498701  L 141.556411 200.233053  L 143.526264 199.62958  L 148.943361 197.858777  L 151.405678 197.349637  L 154.196304 197.007878  L 158.136011 196.774094  L 165.358807 196.596685  L 170.857981 196.66734  L 175.61846 196.94704  L 180.132708 197.43373  L 186.042268 198.322628  L 194.5783 199.573161  L 203.606795 200.882336  L 210.008819 202.078645  L 219.529777 203.868501  L 223.551561 204.371593  L 227.409191 204.627605  L 232.16967 204.701935  L 238.735848 204.817509  L 242.183092 205.119644  L 245.466181 205.630702  L 249.570042 206.5149  L 254.494676 207.555612  L 256.628684 207.769174  L 258.434383 207.726423  L 260.240082 207.452631  L 262.209935 206.923757  L 264.754329 205.998484  L 275.09606 201.977947  L 277.886686 201.281053  L 280.677312 200.818971  L 283.714169 200.546494  L 287.653876 200.433728  L 300.129614 200.456674  L 306.039175 200.586296  L 310.060959 200.898553  L 313.754434 201.408354  L 317.694141 202.183615  L 322.126311 203.291354  L 327.133022 204.779262  L 333.945432 207.068868  L 338.623834 208.540662  L 341.250305 209.139121  L 343.384313 209.397565  L 345.518321 209.425544  L 348.637256 209.21258  L 355.695897 208.701477  L 361.112994 208.574679  L 376.789745 208.35397  L 383.520078 207.948975  L 389.511715 207.369119  L 396.652434 206.429772  L 403.793153 205.54888  L 408.3074 205.226511  L 412.903725 205.130405  L 419.634058 205.247743  L 429.072939 205.366629  L 430.22202 205.366828  L 430.22202 205.366828  " clip-path="url(#estimate-p4455c038a9)" fill="none" stroke-dasharray="7,2.8" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.4" />
+    <defs>
+     <path id="estimate-maba5e07d55" d="M -2 2  L 2 2  L 2 -2  L -2 -2  z " stroke-width="0.9" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#estimate-p4455c038a9)">
+     <use xlink:href="#estimate-maba5e07d55" x="69.082219" y="118.506353" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="101.91311" y="169.973414" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="134.744001" y="199.034879" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="167.574892" y="196.596793" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="200.405783" y="200.373817" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="233.236674" y="204.70281" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="266.067565" y="205.459968" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="298.898456" y="200.454224" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="331.729347" y="206.310326" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="364.560238" y="208.566033" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="397.391129" y="206.32753" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="430.22202" y="205.366828" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="estimate-line2d_26">
+    <g>
+     <use xlink:href="#estimate-maba5e07d55" x="69.082219" y="118.506353" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="101.91311" y="169.973414" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="134.744001" y="199.034879" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="167.574892" y="196.596793" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="200.405783" y="200.373817" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="233.236674" y="204.70281" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="266.067565" y="205.459968" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="298.898456" y="200.454224" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="331.729347" y="206.310326" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="364.560238" y="208.566033" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="397.391129" y="206.32753" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#estimate-maba5e07d55" x="430.22202" y="205.366828" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="estimate-patch_4">
+    <path d="M 36.251328 210.910389  L 36.251328 26.830796  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="estimate-patch_5">
+    <path d="M 36.251328 210.910389  L 430.22202 210.910389  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="estimate-text_24">
+    
+    <g transform="translate(199.68462 61.017006) scale(0.11 -0.11)" fill="#1c1c1c">
+     <defs>
+      <path id="estimate-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+      <path id="estimate-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      <path id="estimate-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+      <path id="estimate-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+      <path id="estimate-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+      <path id="estimate-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#estimate-LinLibertineO-77" />
+     <use xlink:href="#estimate-LinLibertineO-61" transform="translate(74.699982 0)" />
+     <use xlink:href="#estimate-LinLibertineO-74" transform="translate(120.399979 0)" />
+     <use xlink:href="#estimate-LinLibertineO-63" transform="translate(151.999969 0)" />
+     <use xlink:href="#estimate-LinLibertineO-68" transform="translate(194.799957 0)" />
+     <use xlink:href="#estimate-LinLibertineO-65" transform="translate(248.599945 0)" />
+     <use xlink:href="#estimate-LinLibertineO-64" transform="translate(293.299942 0)" />
+     <use xlink:href="#estimate-LinLibertineO-20" transform="translate(343.899933 0)" />
+     <use xlink:href="#estimate-LinLibertineO-62" transform="translate(368.899918 0)" />
+     <use xlink:href="#estimate-LinLibertineO-79" transform="translate(418.199905 0)" />
+     <use xlink:href="#estimate-LinLibertineO-20" transform="translate(469.69989 0)" />
+     <use xlink:href="#estimate-LinLibertineO-61" transform="translate(494.699875 0)" />
+     <use xlink:href="#estimate-LinLibertineO-20" transform="translate(540.399872 0)" />
+     <use xlink:href="#estimate-LinLibertineO-77" transform="translate(565.399857 0)" />
+     <use xlink:href="#estimate-LinLibertineO-61" transform="translate(640.099838 0)" />
+     <use xlink:href="#estimate-LinLibertineO-72" transform="translate(685.799835 0)" />
+     <use xlink:href="#estimate-LinLibertineO-6e" transform="translate(722.999832 0)" />
+     <use xlink:href="#estimate-LinLibertineO-69" transform="translate(777.199829 0)" />
+     <use xlink:href="#estimate-LinLibertineO-6e" transform="translate(804.29982 0)" />
+     <use xlink:href="#estimate-LinLibertineO-67" transform="translate(858.499817 0)" />
+    </g>
+   </g>
+   <g id="estimate-legend_1">
+    <g id="estimate-line2d_27">
+     <path d="M 159.991674 15.395  L 171.391674 15.395  L 182.791674 15.395  " fill="none" stroke="#17365d" stroke-width="1.4" stroke-linecap="square" />
+     <g>
+      <use xlink:href="#estimate-m604554b2d1" x="171.391674" y="15.395" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     </g>
+    </g>
+    <g id="estimate-text_25">
+     
+     <g transform="translate(188.491674 18.72) scale(0.095 -0.095)" fill="#1c1c1c">
+      <defs>
+       <path id="estimate-LinLibertineOI-63" d="M 1338 -64  C 1798 -64 2214 262 2522 691  C 2502 755 2438 800 2381 800  C 2131 518 1875 314 1536 314  C 1427 314 1306 339 1216 461  C 1120 582 1056 704 1056 1094  C 1056 2048 1504 2611 1997 2611  C 2086 2611 2266 2579 2266 2368  C 2266 2330 2253 2278 2234 2246  C 2214 2214 2202 2150 2202 2112  C 2202 2010 2266 1907 2374 1907  C 2547 1907 2707 2035 2707 2195  C 2707 2445 2682 2810 1990 2810  C 1734 2810 1318 2637 1056 2355  C 742 2022 531 1523 531 954  C 531 736 570 448 723 243  C 851 58 1075 -64 1338 -64  z " transform="scale(0.015625)" />
+       <path id="estimate-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#estimate-LinLibertineOI-63" transform="translate(0 0.40625)" />
+      <use xlink:href="#estimate-LinLibertineO-3d" transform="translate(54.559991 0.40625)" />
+      <use xlink:href="#estimate-LinLibertineO-33" transform="translate(125.219974 0.40625)" />
+      <use xlink:href="#estimate-LinLibertineO-2f" transform="translate(171.719958 0.40625)" />
+      <use xlink:href="#estimate-LinLibertineO-34" transform="translate(204.019946 0.40625)" />
+     </g>
+    </g>
+    <g id="estimate-line2d_28">
+     <path d="M 224.686674 15.395  L 236.086674 15.395  L 247.486674 15.395  " fill="none" stroke-dasharray="7,2.8" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.4" />
+     <g>
+      <use xlink:href="#estimate-maba5e07d55" x="236.086674" y="15.395" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="estimate-text_26">
+     
+     <g transform="translate(253.186674 18.72) scale(0.095 -0.095)" fill="#1c1c1c">
+      <defs>
+       <path id="estimate-LinLibertineO-2b" d="M 1600 2784  L 1600 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 1600 1446  L 1600 358  C 1600 301 1651 262 1702 262  C 1798 262 1920 346 1920 422  L 1920 1446  L 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 1920 1766  L 1920 2867  C 1920 2931 1862 2957 1811 2957  C 1747 2957 1600 2867 1600 2784  z " transform="scale(0.015625)" />
+       <path id="estimate-STIXGeneral-Regular-221a" d="M 6163 6227  L 3104 -1658  L 2899 -1658  L 1606 1734  Q 1466 2112 1210 2112  Q 1011 2112 794 1914  L 717 2042  L 1715 2835  L 1837 2835  L 3142 -595  L 3168 -595  L 5818 6227  L 6163 6227  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#estimate-LinLibertineOI-63" transform="translate(0 0.703125)" />
+      <use xlink:href="#estimate-LinLibertineO-3d" transform="translate(54.559991 0.703125)" />
+      <use xlink:href="#estimate-LinLibertineO-28" transform="translate(125.219974 0.703125)" />
+      <use xlink:href="#estimate-LinLibertineO-31" transform="translate(155.019962 0.703125)" />
+      <use xlink:href="#estimate-LinLibertineO-2b" transform="translate(217.179944 0.703125)" />
+      <use xlink:href="#estimate-STIXGeneral-Regular-221a" transform="translate(287.839926 0.703125)" />
+      <use xlink:href="#estimate-LinLibertineO-35" transform="translate(393.139914 0.65625)" />
+      <use xlink:href="#estimate-LinLibertineO-29" transform="translate(452.139899 0.703125)" />
+      <use xlink:href="#estimate-LinLibertineO-2f" transform="translate(481.939886 0.703125)" />
+      <use xlink:href="#estimate-LinLibertineO-34" transform="translate(514.239874 0.703125)" />
+      <path d="M 380.639914 91.5  L 380.639914 97.75  L 452.139899 97.75  L 452.139899 91.5  L 380.639914 91.5  z " />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="estimate-p4455c038a9">
+   <rect x="36.251328" y="26.830796" width="393.970692" height="184.079593" />
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,7 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+GeneralizedLawson(LawsonDP54(), 2)
+ETDRK43()
+LawsonDP54()
+1.0e-6
+1.6944261695879583
+0.2486054932376843

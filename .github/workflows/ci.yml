@@ -1,0 +1,66 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+name: Tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    continue-on-error: ${{ matrix.julia == 'pre' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        julia: ['1.10', '1', 'pre']
+    env:
+      JULIA_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: WaveTimeSteppers
+          persist-credentials: false
+      - uses: julia-actions/setup-julia@da908477b5db94c10ffce8cfea9f2b3b9d5db687 # v3.0.3
+        with:
+          version: ${{ matrix.julia }}
+      - name: Check out WaterWaveBase for the test environment
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: WaterWaveLab/WaterWaveBase.jl
+          path: WaterWaveBase
+          persist-credentials: false
+      - name: Check out WaterWaveTestSuite for the test environment
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: WaterWaveLab/WaterWaveTestSuite.jl
+          path: WaterWaveTestSuite
+          persist-credentials: false
+      - name: Run all tests
+        working-directory: WaveTimeSteppers
+        shell: julia --startup-file=no --color=yes --project=test {0}
+        run: |
+          using Pkg
+          Pkg.develop([
+              Pkg.PackageSpec(path="."),
+              Pkg.PackageSpec(path="../WaterWaveBase"),
+              Pkg.PackageSpec(path="../WaterWaveTestSuite"),
+          ])
+          Pkg.instantiate()
+          include(joinpath(pwd(), "test", "runtests.jl"))
+      - name: Run each tutorial in a fresh Julia session
+        working-directory: WaveTimeSteppers
+        shell: julia --startup-file=no --color=yes --project=test {0}
+        run: |
+          dir = joinpath(pwd(), "docs", "examples")
+          scripts = sort(filter(f -> startswith(f, "tut_") && endswith(f, ".jl"), readdir(dir)))
+          @assert length(scripts) >= 4
+          for script in scripts
+              path = joinpath(dir, script)
+              run(`$(Base.julia_cmd()) --startup-file=no --project=test $path`)
+          end

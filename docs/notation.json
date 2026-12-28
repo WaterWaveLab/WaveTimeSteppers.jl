@@ -1,0 +1,134 @@
+{
+  "waves": [
+    [
+      "t",
+      "Time",
+      "s"
+    ],
+    [
+      "h",
+      "Length of a time step",
+      "s"
+    ],
+    [
+      "s",
+      "Fraction of the step",
+      "1"
+    ],
+    [
+      "x",
+      "Horizontal position",
+      "m"
+    ],
+    [
+      "k",
+      "Angular wavenumber",
+      "rad/m"
+    ],
+    [
+      "κ",
+      "Wavenumber of a train",
+      "rad/m"
+    ],
+    [
+      "V",
+      "Speed of a train or a current",
+      "m/s"
+    ],
+    [
+      "ω",
+      "Frequency of a free wave",
+      "rad/s"
+    ],
+    [
+      "ν",
+      "Frequency of a force",
+      "rad/s"
+    ],
+    [
+      "θ",
+      "Turn against the force per step",
+      "rad"
+    ],
+    [
+      "R",
+      "Phase ratio",
+      "1"
+    ],
+    [
+      "u",
+      "State of one field",
+      "U"
+    ],
+    [
+      "L",
+      "Linear operator on this field",
+      "s⁻¹"
+    ],
+    [
+      "λ",
+      "Eigenvalue of the linear part",
+      "s⁻¹"
+    ],
+    [
+      "μ",
+      "Damping rate left in the force",
+      "s⁻¹"
+    ],
+    [
+      "N",
+      "Remaining part, the force",
+      "U/s"
+    ],
+    [
+      "z",
+      "The product hλ",
+      "1"
+    ],
+    [
+      "φ_m",
+      "Exponential and its integrals",
+      "1"
+    ],
+    [
+      "c_j",
+      "Node of a stage",
+      "1"
+    ],
+    [
+      "a_jl",
+      "Coefficients of the stages",
+      "1"
+    ],
+    [
+      "b_j",
+      "Weights of the result",
+      "1"
+    ],
+    [
+      "P",
+      "Polynomial model of the force",
+      "U/s"
+    ],
+    [
+      "D",
+      "Growth function of a method",
+      "1"
+    ],
+    [
+      "Γ",
+      "Growth rate of a disturbance",
+      "s⁻¹"
+    ],
+    [
+      "σ",
+      "White noise amplitude",
+      "U/√s"
+    ],
+    [
+      "ℋ",
+      "Energy of a mechanical system",
+      "J"
+    ]
+  ]
+}

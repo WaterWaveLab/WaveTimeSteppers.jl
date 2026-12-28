@@ -1,0 +1,248 @@
+[
+  {
+    "key": "diagonal",
+    "name": "A rate for each mode",
+    "equation": "\\dot{a}_k = \\lambda_k a_k + N_k, \\quad \\lambda_k = -\\gamma_k - i\\omega_k",
+    "symbols": [
+      ["a_k", "Amplitude of mode ``k``", "U"],
+      ["λ_k", "Complex rate", "1/s"],
+      ["γ_k", "Damping rate", "1/s"],
+      ["ω_k", "Angular frequency", "rad/s"],
+      ["N_k", "Force on the mode", "U/s"]
+    ],
+    "describes": "A ripple can turn many times while it loses only a little height. Its frequency and damping set the two parts of one complex rate.",
+    "assumes": "Each mode has a fixed rate. Only the force can couple different modes. Negative damping gives growth.",
+    "suits": "Use a separate rate when each free Fourier mode evolves on its own.",
+    "conserves": "A free mode keeps its squared amplitude when the damping vanishes. Rotation changes only the phase.",
+    "solutions": "With zero force the exact answer is ``a_k(t)=a_k(0)e^{\\lambda_k t}``.",
+    "source": "See [Hochbruck2010](@cite), p. 213, Eq. (2.1). Take the negative of the matrix there as the linear part and use a basis in which it is diagonal.",
+    "use": "Give [`DiagonalLinear`](@ref) the rates in Fourier order. For one field use `SemilinearProblem(force!, DiagonalLinear(λ))`. Write only `N` into the output of `force!`.",
+    "covers": ["DiagonalLinear"]
+  },
+  {
+    "key": "pair",
+    "name": "Two fields that drive one another",
+    "equation": "\\begin{aligned}\\dot{x}_k &= a_k x_k + b_k y_k + R_k \\\\ \\dot{y}_k &= c_k x_k + d_k y_k + S_k\\end{aligned}",
+    "symbols": [
+      ["x_k", "First amplitude", "U"],
+      ["y_k", "Second amplitude", "V"],
+      ["a_k", "First diagonal rate", "1/s"],
+      ["d_k", "Second diagonal rate", "1/s"],
+      ["b_k", "Rate from the second field to the first", "U/(V s)"],
+      ["c_k", "Rate from the first field to the second", "V/(U s)"],
+      ["R_k", "First force", "U/s"],
+      ["S_k", "Second force", "V/s"]
+    ],
+    "describes": "On still water, gravity changes the surface potential when the surface rises. The potential in turn sets the vertical speed.",
+    "assumes": "The first two fields share a grid and number type. Each mode has a constant matrix. Any further fields receive only the force. The water example assumes small waves over a flat bed without surface tension.",
+    "suits": "Use a pair when two free amplitudes exchange energy, as elevation and surface potential do.",
+    "conserves": "No law holds for every matrix. For free gravity waves take ``x=\\eta`` and ``y=\\psi``, the elevation and the surface potential. Set ``b=K``, ``c=-g`` and both diagonal entries to zero. The exchange terms cancel in the rate of ``g\\lvert\\eta\\rvert^2+K\\lvert\\psi\\rvert^2``.",
+    "solutions": "With gravity ``g`` and depth ``d`` put ``K=\\lvert k\\rvert\\,\\tanh(\\lvert k\\rvert d)`` and ``\\omega=\\sqrt{g K}``. From rest at elevation ``A`` a nonzero mode has ``\\eta=A\\,\\cos(\\omega t)`` and ``\\psi=-g A\\,\\sin(\\omega t)/\\omega``.",
+    "source": "[Zakharov1968](@cite) wrote the full equations of waves on deep water for the elevation and the potential at the surface, see p. 190, Eqs. (1.5) and (1.6), and [Craig1993](@cite) over a flat bed, see p. 75, Eq. (2.5). For their linear part see [Ablowitz2011](@cite), p. 104, above Eq. (5.8), where the potential is taken at the bed.",
+    "use": "Use [`PairLinear`](@ref) as `PairLinear(a, b, c, d)`. For free gravity waves use `PairLinear(0, K, -g, 0)` on `(η, ψ)` and set both fields of the force to zero.",
+    "covers": ["PairLinear"]
+  },
+  {
+    "key": "no-linear",
+    "name": "A force without a separate linear part",
+    "equation": "\\dot{a}_k = N_k(a, t)",
+    "symbols": [
+      ["a_k", "One entry of the state", "U"],
+      ["t", "Time", "s"],
+      ["N_k", "Full rate of this entry", "U/s"]
+    ],
+    "describes": "An oscillator can turn faster as its amplitude grows. One force can describe its entire motion.",
+    "assumes": "The force supplies every term. The entries need not be Fourier coefficients.",
+    "suits": "Use this form for a small system or when no fixed linear part is worth solving separately.",
+    "conserves": "The force determines the law. For the scaled oscillator ``\\dot{a}=i\\lvert a\\rvert^2a`` the velocity is perpendicular to the radius, so the modulus stays fixed.",
+    "solutions": "The oscillator starting at ``A`` gives ``a(t)=A e^{i\\lvert A\\rvert^2t}``.",
+    "source": "Set the matrix in [Hochbruck2010](@cite), p. 213, Eq. (2.1), to zero. The oscillator is a test of that choice.",
+    "use": "Use `SemilinearProblem(force!, NoLinear())` or omit [`NoLinear`](@ref). For independent oscillators in Fourier space write `rate .= im .* abs2.(u) .* u`.",
+    "covers": ["NoLinear"]
+  },
+  {
+    "key": "noise",
+    "name": "Waves driven by white noise",
+    "equation": "\\mathrm{d}a = (L a + N)\\,\\mathrm{d}t + \\sigma\\,\\mathrm{d}W",
+    "symbols": [
+      ["a", "Amplitude", "U"],
+      ["L", "Linear rate for one mode", "1/s"],
+      ["N", "Deterministic force", "U/s"],
+      ["t", "Time", "s"],
+      ["σ", "Noise amplitude", "U/√s"],
+      ["W", "Brownian motion", "√s"]
+    ],
+    "describes": "A fluctuating pressure can keep a damped wave moving. The model replaces many short impulses by independent random increments.",
+    "assumes": "The noise adds to the state with fixed strength. A complex Brownian increment has mean square equal to its duration. Separate modes have independent increments. In a coupled pair the same increment drives both fields.",
+    "suits": "Use this form to measure mean energy or its spread under rapidly varying forcing.",
+    "conserves": "The mean square of one free mode gains ``\\lvert\\sigma\\rvert^2`` per unit time from the noise. The cross term has zero mean because the next increment is independent of the present state.",
+    "solutions": "For a free mode starting at zero with damping ``\\gamma>0``, the exact mean square is ``\\lvert\\sigma\\rvert^2(1-e^{-2\\gamma t})/(2\\gamma)``.",
+    "source": "See [Jentzen2009](@cite), p. 653, the modal increments above Theorem 3.1 for real rates. Rotation leaves their mean square unchanged.",
+    "use": "For fixed forward steps pass [`WhiteNoise`](@ref) as `SemilinearProblem(force!, L; noise=WhiteNoise(σ))`. Keep noise out of `force!`. For pressure on the second field use `WhiteNoise(0, σ)`.",
+    "covers": ["WhiteNoise"]
+  },
+  {
+    "key": "mkdv",
+    "name": "Modified Korteweg–de Vries waves",
+    "equation": "u_t + 2(u^3)_x + u_{xxx} = 0",
+    "symbols": [
+      ["u", "Signed disturbance", "1"],
+      ["x", "Position", "1"],
+      ["t", "Time", "1"]
+    ],
+    "describes": "In a plasma with positive and negative ions the usual quadratic steepening can vanish at a critical concentration. The next term lets both signs of pulse travel.",
+    "assumes": "The disturbance is weak and long, travels in one direction and has a cubic term of the focusing sign. The frame moves with the small waves.",
+    "suits": "Use this equation when the first change of speed is proportional to the square of the amplitude.",
+    "conserves": "The mean and the integral of ``u^2`` stay fixed. The rate is a spatial derivative, and multiplication by ``u`` again gives a derivative.",
+    "solutions": "On the line a pulse of signed height ``a`` is ``a/\\cosh(a(x-a^2 t))``.",
+    "source": "[Miura1968a](@cite) wrote it for ``v=\\sqrt{6}\\,u`` and refers to Zabusky for lattices, see p. 1202, Eq. (2). See [Ruderman2008](@cite), p. 639, for the cancellation in a plasma and [Ablowitz2011](@cite), p. 14, exercise 1.2, for this sign and scale.",
+    "use": "Use `DiagonalLinear(im .* k.^3)` and `N = -2im .* k .* F(u.^3)`.",
+    "covers": ["mkdv"]
+  },
+  {
+    "key": "bo",
+    "name": "Benjamin–Ono waves",
+    "equation": "u_t + (u^2)_x = \\lvert\\partial_x\\rvert u_x",
+    "symbols": [
+      ["u", "Displacement of the interface", "1"],
+      ["x", "Position", "1"],
+      ["t", "Time", "1"],
+      ["|∂ₓ|", "Operator that multiplies mode ``k`` by ``|k|``", "1"]
+    ],
+    "describes": "An internal wave moves along a density change with deep fluid beneath it. The motion at depth couples distant points on the interface.",
+    "assumes": "The wave is weak, travels one way and is long compared with the upper depth. The lower layer acts as if it were infinitely deep.",
+    "suits": "Use this equation for internal waves whose linear frequency in the moving frame grows like the square of the wavenumber.",
+    "conserves": "The mean and the integral of ``u^2`` stay fixed. The multiplier ``i k\\lvert k\\rvert`` only rotates each mode and the nonlinear flux contributes a boundary term.",
+    "solutions": "On a period of ``2\\pi`` the train ``12/(13-5\\cos(x-13t/12))`` travels at speed ``13/12``.",
+    "source": "[Benjamin1967b](@cite) derived the equation of the steady waves, see p. 573, Eq. (3.51), and p. 560, Fig. 1(c), for the two layers. For the evolution see [Ablowitz1981](@cite), p. 204, Eqs. (3.5.1) and (3.5.2), who credit Ono with its derivation in 1975. Their Hilbert transform multiplies positive modes by ``i``.",
+    "use": "Use `DiagonalLinear(im .* k .* abs.(k))` and `N = -im .* k .* F(u.^2)`.",
+    "covers": ["bo"]
+  },
+  {
+    "key": "kawahara",
+    "name": "Kawahara waves",
+    "equation": "u_t + 3(u^2)_x + u_{xxx} = \\frac{1}{10}u_{xxxxx}",
+    "symbols": [
+      ["u", "Surface displacement", "1"],
+      ["x", "Position", "1"],
+      ["t", "Time", "1"]
+    ],
+    "describes": "Surface tension can nearly cancel the leading effect of depth on the speed of a long water wave. The next correction then matters.",
+    "assumes": "The waves are weak, long and travel one way. The third and fifth derivatives both contribute in the moving frame.",
+    "suits": "Use this equation for a solitary pulse where surface tension nearly cancels the effect of depth on the speed. With this sign of the fifth derivative the pulse is smooth, and its short waves turn very rapidly.",
+    "conserves": "The mean and the integral of ``u^2`` stay fixed. Odd derivatives contribute nothing to the integral of the product with ``u``.",
+    "solutions": "On the line set ``z=x-360t/169``. The pulse is ``u=(175/169)/\\cosh^4(\\sqrt{5/26}\\,z)``.",
+    "source": "[Kakutani1969](@cite) found the fifth derivative in a plasma, see p. 1309, Eq. (3.10). [Kawahara1972](@cite) credits Hasimoto in 1970 for shallow water with surface tension and writes this form, see p. 260, Eq. (1). Set ``f=4u``, ``\\alpha=1`` and ``\\beta=1/10`` there.",
+    "use": "Use `DiagonalLinear(im .* (k.^3 .+ k.^5 ./ 10))` and `N = -3im .* k .* F(u.^2)`.",
+    "covers": ["kawahara"]
+  },
+  {
+    "key": "rlw",
+    "name": "Regularised long waves",
+    "equation": "u_t + u_x + u u_x = u_{xxt}",
+    "symbols": [
+      ["u", "Scaled mean horizontal velocity", "1"],
+      ["x", "Position", "1"],
+      ["t", "Time", "1"]
+    ],
+    "describes": "A long wave in shallow water travels faster where it is higher. A mixed derivative keeps the frequency of short modes bounded.",
+    "assumes": "The motion is weakly nonlinear, weakly dispersive and mainly in one direction. The small long waves travel at unit speed.",
+    "suits": "Use this equation to follow broad rightward pulses without very fast modes on a fine grid.",
+    "conserves": "The mean and the integral of ``u^2+u_x^2`` stay fixed. The mixed derivative supplies the second square after integration by parts.",
+    "solutions": "On the line the wave ``3/\\cosh^2((x-2t)/\\sqrt{8})`` travels at twice the small long-wave speed.",
+    "source": "See [Peregrine1966](@cite), p. 322, Eq. (3). The position, time and velocity there are ``x/\\sqrt{6}``, ``t/\\sqrt{6}`` and ``2u/3``. The equation here has the scale of [Benjamin1972a](@cite), p. 48, Eq. (1.2).",
+    "use": "Set `B = -im .* k ./ (1 .+ k.^2)`. Use `DiagonalLinear(B)` and `N = B .* F(u.^2) ./ 2`.",
+    "covers": ["rlw"]
+  },
+  {
+    "key": "derivative",
+    "name": "Derivative Schrödinger waves",
+    "equation": "\\psi_t = i\\psi_{xx} - (\\lvert\\psi\\rvert^2\\psi)_x",
+    "symbols": [
+      ["ψ", "Complex transverse disturbance", "1"],
+      ["x", "Position", "1"],
+      ["t", "Time", "1"]
+    ],
+    "describes": "An Alfvén wave bends the magnetic field in a plasma. The two transverse components give the real and imaginary parts of one amplitude.",
+    "assumes": "The wave travels nearly along the magnetic field. Weak dispersion competes with a change in speed that depends on the intensity.",
+    "suits": "Use this equation for a pulse whose steepening depends on both its size and its phase. The derivative acts on the whole cubic product.",
+    "conserves": "The mean and the integral of the intensity ``\\lvert\\psi\\rvert^2`` stay fixed. Both rates are spatial derivatives.",
+    "solutions": "The wave ``\\psi=e^{i(2x-9t/2)}/2`` has constant intensity.",
+    "source": "[Rogister1971](@cite) derived it for waves along the magnetic field of a plasma, see p. 2737, Eq. (26). The sign and scale are those of [Colin2006](@cite), p. 753, Eq. (1.1). See p. 754 there, Eq. (1.6), for the mass.",
+    "use": "Use `DiagonalLinear(-im .* k.^2)` and `N = -im .* k .* F(abs2.(ψ) .* ψ)`.",
+    "covers": ["derivative"]
+  },
+  {
+    "key": "quintic",
+    "name": "Quintic Schrödinger waves",
+    "equation": "i\\psi_t + \\frac{1}{2}\\psi_{xx} + \\lvert\\psi\\rvert^4\\psi = 0",
+    "symbols": [
+      ["ψ", "Complex wave amplitude", "1"],
+      ["x", "Position", "1"],
+      ["t", "Time", "1"]
+    ],
+    "describes": "In a narrow cloud of cold atoms one can tune the cubic interaction to zero. An attractive quintic term can then focus the wave.",
+    "assumes": "The motion is one dimensional. The interaction acts locally and there are no losses or external forces.",
+    "suits": "Use this equation for a packet that narrows as it grows. On the line a localised packet of negative energy grows without limit in a finite time, see [Chung2011](@cite), p. 036602-1, Eq. (3). A short ripple on the packet tests how well a method follows a weak fast mode.",
+    "conserves": "The integral of ``\\lvert\\psi\\rvert^2`` and the energy ``\\int(\\lvert\\psi_x\\rvert^2/2-\\lvert\\psi\\rvert^6/3)\\,\\mathrm{d}x`` stay fixed. The phase rotation preserves mass and the rate is perpendicular to the energy gradient.",
+    "solutions": "The plane wave ``\\psi=e^{i(2x-31t/16)}/2`` turns more slowly than the free wave.",
+    "source": "See [Chung2011](@cite), p. 036602-1, Eq. (2). Use one space dimension, set ``\\beta=1`` and evaluate their wave at ``\\sqrt{2}\\,x``.",
+    "use": "Use `DiagonalLinear(-im .* k.^2 ./ 2)` and `N = im .* F(abs2.(ψ).^2 .* ψ)`.",
+    "covers": ["quintic", "tail"]
+  },
+  {
+    "key": "cgl",
+    "name": "Complex Ginzburg–Landau waves",
+    "equation": "\\begin{aligned}\\psi_t + 2\\psi_x &= (0.01 + 0.015i)\\psi_{xx} \\\\ &\\quad + 0.2\\psi - (0.4 + 0.7i)\\lvert\\psi\\rvert^2\\psi\\end{aligned}",
+    "symbols": [
+      ["ψ", "Complex envelope", "1"],
+      ["x", "Position", "1"],
+      ["t", "Time", "1"]
+    ],
+    "describes": "A bath feeds an oscillation just above the threshold for growth. Diffusion smooths it and the cubic loss limits its size.",
+    "assumes": "The envelope changes slowly in a frame moving at speed two. The gain and loss rates are uniform.",
+    "suits": "Use this equation to see which waves survive the competition between gain, diffusion and saturation.",
+    "conserves": "The squared norm is not conserved. The bath feeds it at twice the growth rate. Diffusion removes it in proportion to ``\\lvert\\psi_x\\rvert^2`` and the cubic term in proportion to ``\\lvert\\psi\\rvert^4``.",
+    "solutions": "The wave ``\\psi=\\sqrt{11/40}\\,e^{i(3x-6.3275t)}`` has just enough gain to balance both losses.",
+    "source": "[Stewartson1971](@cite) derived it for travelling waves in a shear flow, see p. 542, Eq. (4.10). For this form see [Aranson2002](@cite), p. 100, Eq. (1). Take ``b=1.5`` and ``c=1.75``, evaluate their amplitude at ``X=\\sqrt{20}(x-2t)`` and ``T=t/5`` and divide it by ``\\sqrt{2}``.",
+    "use": "Use `DiagonalLinear(-(0.01+0.015im) .* k.^2 .- 2im .* k)`. Leave the gain in the force, where it nearly cancels the cubic loss of a saturated wave. With the transform `q` that `force!` receives, `N = 0.2 .* q .- (0.4+0.7im) .* F(abs2.(ψ) .* ψ)`.",
+    "covers": ["cgl"]
+  },
+  {
+    "key": "allen",
+    "name": "Allen–Cahn fronts",
+    "equation": "u_t = 0.15 u_{xx} + u - u^3",
+    "symbols": [
+      ["u", "Local state of the material", "1"],
+      ["x", "Position", "1"],
+      ["t", "Time", "1"]
+    ],
+    "describes": "Two regions of a solid can have different arrangements of the atoms. The values minus one and one represent the two arrangements. A narrow transition joins them.",
+    "assumes": "The local state can change without transport. Diffusion spreads the transition while the reaction favours either of the two stable states.",
+    "suits": "Use this equation for the growth of domains separated by smooth fronts.",
+    "conserves": "The mean can change. The energy ``\\int(0.075u_x^2+(1-u^2)^2/4)\\,\\mathrm{d}x`` falls at the rate ``\\int u_t^2\\,\\mathrm{d}x`` because the field follows the negative energy gradient.",
+    "solutions": "A uniform start at one half grows as ``u=1/\\sqrt{1+3e^{-2t}}``.",
+    "source": "Allen and Cahn introduced it in 1979 for boundaries inside a crystal, see [Shen2011](@cite), p. 43, Eq. (2.73). For the test in one dimension see [Kassam2005](@cite), p. 1222, Eq. (3.4). We use periodic boundaries in place of fixed ends and raise the diffusion coefficient from 0.001 to 0.15.",
+    "use": "Use `DiagonalLinear(-0.15 .* k.^2)`. Leave the growth in the force, where it cancels the cubic term in the regions with ``u=\\pm1``. With the transform `q` that `force!` receives, `N = q .- F(u.^3)`.",
+    "covers": ["allen", "allen12"]
+  },
+  {
+    "key": "kg",
+    "name": "Cubic Klein–Gordon waves",
+    "equation": "\\varphi_{tt} = \\varphi_{xx} - \\varphi - \\varphi^3",
+    "symbols": [
+      ["φ", "Displacement", "1"],
+      ["x", "Position", "1"],
+      ["t", "Time", "1"],
+      ["v", "Velocity", "1"]
+    ],
+    "describes": "Imagine a string tied to a row of springs. Tension carries a disturbance along the string. Each spring pulls the string back harder than a linear spring would.",
+    "assumes": "Small slopes give a linear force from tension. The springs have a cubic correction. There is neither damping nor drive.",
+    "suits": "Use this pair to follow the exchange between kinetic and potential energy, from rest or with an initial velocity.",
+    "conserves": "With ``v=\\varphi_t`` the energy ``\\int((v^2+\\varphi_x^2+\\varphi^2)/2+\\varphi^4/4)\\,\\mathrm{d}x`` stays fixed. Work done by tension and the springs balances the change of kinetic energy.",
+    "solutions": "Release the whole string from rest at height ``A``. Then ``\\varphi=A\\,\\cos y``, where the phase starts at zero and grows at the rate ``\\sqrt{1+A^2(1+\\cos^2 y)/2}``.",
+    "source": "[Whitham1974](@cite) names Schiff in 1951 for the cubic force, see pp. 486 to 487, Eq. (14.1), with ``V=\\varphi^2/2+\\varphi^4/4``. See also [Sedletsky2020](@cite), p. 022202-1, Eq. (1), with the wave speed and both restoring coefficients equal to one.",
+    "use": "Put velocity first. Use `PairLinear(0, -(1 .+ k.^2), 1, 0)` on `(F(v), F(φ))`. Write `-F(φ.^3)` into the first field of `N` and fill the second with zeros.",
+    "covers": ["kg", "kg_rest"]
+  }
+]

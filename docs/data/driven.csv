@@ -1,0 +1,6 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+method,rtol,error,steps,rejected
+ETDRK43(),1.0e-6,4.434243851804998e-7,107,0
+ETDRK43(),1.0e-9,4.0665463029715883e-10,591,0
+DingKang43(),1.0e-6,0.11273711681501347,6,0
+DingKang43(),1.0e-9,0.4996634173560831,7,0

@@ -1,0 +1,32 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+from style import *
+
+t, v, exact, se = values('noise')
+h, moment, after, split = values('weak')
+fig = plt.figure(figsize=(hs.WIDTH,3.1))
+grid = fig.add_gridspec(2,2,height_ratios=[2,1],hspace=.027,wspace=.04)
+a = fig.add_subplot(grid[0,0])
+b = fig.add_subplot(grid[1,0],sharex=a)
+c = fig.add_subplot(grid[:,1])
+s = np.linspace(0,5,501)
+a.plot(s,-np.expm1(-s),color=hs.NAVY,label='Exact')
+a.plot(t,v,'o',mec=hs.WINE,mfc='none',ms=3.8,label='Ensemble')
+legend(a)
+a.tick_params(labelbottom=False)
+a.set_ylabel('Mean square')
+b.axhline(0,color=hs.SLATE,lw=.6)
+b.plot(t[1:],(v[1:]-exact[1:])/se[1:],'o',color=hs.WINE,ms=3)
+b.set(xlabel='Time  $t$', ylabel='Residual / SE', yticks=[-2,0,2])
+c.set(xscale='log',yscale='log',xlabel='Step  $h$',ylabel='Relative error (%)',
+      xlim=(.010,.127),ylim=(.004,40))
+curve(c,1,h,100*abs(after),'After')
+curve(c,0,h,100*abs(split),'Split')
+c.minorticks_off()
+c.set_xticks(h,labels=[f'{x:g}' for x in h])
+for power, factor, label, offset in [(1,280,'$h$',6),(2,28,'$h^2$',-14)]:
+    x = np.array([.022,.077])
+    c.plot(x,factor*x**power,color=hs.SLATE,lw=.8)
+    c.annotate(label,(.04,factor*.04**power),xytext=(0,offset),textcoords='offset points',
+               ha='center',color=hs.SLATE)
+legend(c)
+save(fig,'noise','Mean square of a linear mode and residuals in standard errors. For nonlinear damping, splitting the kick reduces the stationary mean square error quadratically with the step.')

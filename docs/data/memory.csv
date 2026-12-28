@@ -1,0 +1,26 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+method,steps,modes,bytes,calls
+ETDRK43(),adaptive,1024,578056,40
+ETDRK43(),adaptive,2048,1151496,40
+ETDRK43(),equal,1024,578080,32
+ETDRK43(),equal,2048,1151520,32
+Krogstad43(),adaptive,1024,613416,40
+Krogstad43(),adaptive,2048,1219624,40
+Krogstad43(),equal,1024,613440,32
+Krogstad43(),equal,2048,1219648,32
+ETDRK54(),adaptive,1024,845696,56
+ETDRK54(),adaptive,2048,1681280,56
+ETDRK54(),equal,1024,845720,48
+ETDRK54(),equal,2048,1681304,48
+ETDRK54FSAL(),adaptive,1024,795672,49
+ETDRK54FSAL(),adaptive,2048,1582104,49
+ETDRK54FSAL(),equal,1024,779264,48
+ETDRK54FSAL(),equal,2048,1549312,48
+ETDHeun21(),adaptive,1024,363416,16
+ETDHeun21(),adaptive,2048,723864,16
+ETDHeun21(),equal,1024,363440,16
+ETDHeun21(),equal,2048,723888,16
+LawsonDP54(),adaptive,1024,429111,49
+LawsonDP54(),adaptive,2048,855095,49
+LawsonDP54(),equal,1024,429135,49
+LawsonDP54(),equal,2048,855119,49

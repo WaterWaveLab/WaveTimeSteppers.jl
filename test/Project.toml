@@ -1,0 +1,37 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+[deps]
+Aqua = "4c88cf16-eb10-579e-8560-4a9242c79595"
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+DoubleFloats = "497a8b3b-efae-58df-a0af-a86822472b78"
+FFTW = "7a1cc6ca-52ef-59f5-83cd-3a7055c09341"
+JLArrays = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+Serialization = "9e88b42a-f829-5b0c-bbe9-9e923198166b"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+WaterWaveBase = "afd7bf03-9ec5-4f70-bbf0-93a12d007ba5"
+WaterWaveTestSuite = "a9ddfc89-8379-4b0a-b837-3f8d1184d7ea"
+WaveTimeSteppers = "e71bfc26-e85f-4b0d-938c-f5d036c101d7"
+
+[sources]
+WaveTimeSteppers = {path = ".."}
+
+[compat]
+Aqua = "0.8.19"
+Documenter = "1.20"
+DoubleFloats = "1.12, 2"
+FFTW = "1.10"
+JLArrays = "0.5.1"
+LinearAlgebra = "1.10"
+Random = "1.10"
+Serialization = "1.10"
+Statistics = "1.10"
+TOML = "1.0.3"
+Test = "1.10"
+WaterWaveBase = "0.1"
+WaterWaveTestSuite = "0.1"
+WaveTimeSteppers = "0.1"
+julia = "1.10"
