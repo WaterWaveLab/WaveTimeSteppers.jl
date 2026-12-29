@@ -15,9 +15,9 @@ Let the rotation `Q ∈ SO(3)` take space coordinates to body coordinates, so th
 
 The generator is skew, so differentiating `QᵀQ` gives zero. Starting from the identity predicts `det Q = 1` and the Casimir `‖L‖² = 6`. Give the generator to [`LieGroupProblem`](@ref) and the full matrix derivative to [`ClassicalRK4`](@ref). With `h = 1/16`, both [`RKMK4`](@ref) updates keep the spectral norm of `QᵀQ − I` below `10⁻¹⁴`. The classical Runge–Kutta defect reaches `1.76 × 10⁻⁸`. The two group updates use exponential and Cayley coordinates [Iserles2000](@cite). See [lie-algebra-maps](@manual) and [rkmk-methods](@manual).
 
-[At left, classical RK4 loses orthogonality over sixteen steps. The defects of both RKMK4 rotations and both Lagrangian frames stay below `10⁻¹⁴`. The frame updates are StiefelRKMK4 and second-order StiefelCayley. At right, the largest Parareal update across twelve intervals falls below the dotted tolerance of `10⁻¹⁴` after three iterations for `ω = 1` and five for `ω = 3`.](@drawing:tut_lie_highorder)
-
 [tut_lie_highorder-1](@example)
+
+[The body rotates under a fixed angular momentum in space. Its three components in the moving axes change, yet their squared sum stays at six to roundoff with the exponential RKMK4 update.](@drawing:body_axes)
 
 ## Step 2: Check the wave itself and follow a growing frame
 
@@ -30,6 +30,8 @@ Now suppose only the expanding subspace and its growth matter. The first column 
 The first three rows are positions and the last three are their conjugate momenta. For a Lagrangian frame, the columns must also have zero symplectic pairings [Chardard2011a](@cite) [Chardard2015](@cite). The diagnostic [`symplectic_frame_error`](@ref) takes the larger of the spectral norms of `QᵀQ − I` and `QᵀJQ`, with `J(q,p) = (p,−q)`. See [stiefel-methods](@manual).
 
 [tut_lie_highorder-2](@example)
+
+[The exact squared amplitudes cross near time 0.79. Symbols mark the sixteen Magnus2 steps and the initial state. Both modes together carry unit norm, even when their phases are inaccurate.](@animation:mode_transfer)
 
 ## Step 3: Try two requests that cannot work
 
@@ -52,6 +54,8 @@ Return to `Float64` and split the same interval into twelve parts with [`Pararea
 Finally remove the cubic interaction by setting `γ = 0`. Multiplying the equation by `exp(−it)` gives `(exp(−it)u)′ = 1`, hence `u(t) = t exp(it)`. The superposition in [`paraexp!`](@ref) now applies and gives an error of `1.15 × 10⁻¹¹` at time one.
 
 [tut_lie_highorder-4](@example)
+
+[At left, classical RK4 loses orthogonality over sixteen steps. The defects of both RKMK4 rotations and both Lagrangian frames stay below `10⁻¹⁴`. The frame updates are StiefelRKMK4 and second-order StiefelCayley. At right, the largest Parareal update across twelve intervals falls below the dotted tolerance of `10⁻¹⁴` after three iterations for `ω = 1` and five for `ω = 3`.](@drawing:tut_lie_highorder)
 
 ## Step 5: Reverse the body and check the parallel run
 

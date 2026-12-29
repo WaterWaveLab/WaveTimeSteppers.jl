@@ -1,6 +1,6 @@
 // Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
 == Tutorial 6: Which law should a geometric time step respect? <tutorial-geometric>
-#import "/WaterWaveDocs/manual.typ": name, example, drawing
+#import "/WaterWaveDocs/manual.typ": name, example, drawing, animation
 #let gm-source = cite.with(form: "normal")
 
 Classical Runge–Kutta gives a smaller peak energy error than Verlet in the first orbit. Yet it loses over a fifth of the initial energy magnitude in a hundred orbits. In a dissipative flow a stable method can even report a decrease while the energy of the field rises. We shall use the physical law to decide what to measure. Run the five parts in one Julia session with `WaveTimeSteppers`, `LinearAlgebra` and `Printf`. All variables are dimensionless.
@@ -11,9 +11,9 @@ A drift adds a multiple of $p$ to $q$ and a central kick adds a multiple of $q$ 
 
 Use #name("PartitionedProblem") with the default `mixed = false` in the example helper. Take $64$ equal steps per exact period $2π$. The peak relative energy errors over $100$ periods are $7.543 × 10^(-2)$ for #name("StormerVerlet") #gm-source(<Hairer2003>, supplement:[p. 401]), $6.795 × 10^(-3)$ for #name("Yoshida4") #gm-source(<Yoshida1990>, supplement:[p. 265]) and $1.359 × 10^(-6)$ for #name("BlanesMoan6") #gm-source(<Blanes2002>, supplement:[p. 318]). All return below a tenth of their first peak in the second half. The errors in $L$ stay below $10^(-12)$.
 
-#drawing("tut_geometric", placement:none, width:98%, caption:[The left panel shows the peak relative energy error in each exact Kepler period. The RK4 error grows past the Verlet band while the Yoshida, Blanes–Moan (BM) and two-stage Gauss bands stay lower. The right panel shows the original Allen–Cahn energy at every step of length $0.4$. All four curves descend, even though the methods control different energies.]) <fig-tut_geometric>
-
 #example("tut_geometric-1")
+
+#drawing("orbit_speed", placement:none, width:98%, caption:[The first classical RK4 orbit starts at closest approach to the force centre marked by a cross. Circles mark every fourth step. Their spacing shrinks as the body slows near the far end of the ellipse.]) <fig-orbit_speed>
 
 *Step 2. Test the step when position and momentum couple.* Give Kutta’s #name("ClassicalRK4") #gm-source(<Hairer1993a>, supplement:[p. 138]) the same rates through #name("SemilinearProblem"). Its first peak is $1.982 × 10^(-3)$, yet the final signed change is $(H-H_0)\/abs(H_0)=-0.20724$. The peaks for #name("GaussLegendreRK") with two and three stages are $1.079 × 10^(-4)$ and $2.151 × 10^(-6)$.
 
@@ -22,6 +22,8 @@ Now set `mixed = true` for $H=(abs(p)^2+abs(q)^2)\/2+q_1 p_2\/2+q_1^4\/4$. With 
 Let $D$ denote the step Jacobian and $J$ the canonical matrix. Estimate $D$ by centred differences of increment $10^(-5)$ at $(0.7,0.3,0.2,-0.4)$ for one step of length $0.25$. The largest absolute entry of $D^⊤ J D-J$ exceeds $0.01$ for each splitting. Both Gauss defects are below $10^(-9)$. This check illustrates the exact result for solved Gauss stages in @gauss-legendre-rk and #gm-source(<Hairer2002>, supplement:[Theorem VI.4.2]).
 
 #example("tut_geometric-2")
+
+#animation("orbit_drift", placement:none, width:98%, caption:[Each dashed path covers the latest 64 classical RK4 steps, one exact period. The square marks the endpoint. The orbit contracts as the energy falls by more than a fifth of its initial magnitude. (Animated on the online tutorial page.)]) <fig-orbit_drift>
 
 *Step 3. Expose two ways to lose the energy law.* Consider the Allen–Cahn equation #gm-source(<Celledoni2012>, supplement:[preprint, p. 22]), here on a periodic ring of $16$ sites at unit spacing. With $(L u)_j=4(2u_j-u_(j-1)-u_(j+1))$ and $F(x)=(x^2-1)^2\/4$, the field obeys
 $ u'=-L u+u-u^3, quad E(u)=u^⊤ L u\/2+sum_j F(u_j). $
@@ -33,11 +35,13 @@ Switch to $q'=p$, $p'=-q$ from $(1,0)$. Two unit steps of `SAVCN` and the averag
 
 #example("tut_geometric-3")
 
+#drawing("tut_geometric", placement:none, width:98%, caption:[The left panel shows the peak relative energy error in each exact Kepler period. The RK4 error grows past the Verlet band while the Yoshida, Blanes–Moan (BM) and two-stage Gauss bands stay lower. The right panel shows the original Allen–Cahn energy at every step of length $0.4$. All four curves descend, even though the methods control different energies.]) <fig-tut_geometric>
+
 *Step 4. Check local transport and recover the physical energy.* For the sine-Gordon equation $u_(t t)-u_(x x)=-sin u$ use $z=(u,u_t,u_x)$ in #name("MultiSymplecticProblem") with the spatial sign convention of @multisymplectic-box (compare #gm-source(<Moore2003a>, supplement:[p. 400])). Set the slope of the initial cosine using the box wavenumber $2 tan(Δ x\/2)\/(Δ x)$ #gm-source(<Frank2006>, supplement:[preprint, p. 6]). Its edge average then equals the difference quotient of the displacement.
 
-Advance #name("PreissmannBox") on nine periodic nodes. Advance two variations, a uniform displacement and a cosine velocity, replacing the sine by its derivative at the cell centre times the displacement variation. The function #name("multisymplectic_residual") adds the time change of oriented area to its outward flux per unit length. The law of Bridges and Reich #gm-source(<Bridges2001>, supplement:[p. 190]) predicts zero. The largest measured cell defect is $1.51 × 10^(-15)$.
+Advance #name("PreissmannBox") on nine periodic nodes. Advance two variations, a uniform displacement and a cosine velocity, replacing the sine by its derivative at the cell centre times the displacement variation. The function #name("multisymplectic_residual") adds the time change of oriented area to its outward flux per unit length. The law of Bridges and Reich #gm-source(<Bridges2001>, supplement:[p. 190]) predicts zero. The largest measured cell defect stays below $10^(-13)$.
 
-For Allen–Cahn, relaxation reduces the largest gap $abs(Q-E)$ from $1.600$ to below $10^(-13)$. A skew mobility may leave no freedom to correct the scalar. On the oscillator with $E=(q^2+p^2)\/2+(q^4+p^4)\/4$, both scalar methods keep $Q$ near $0.75$ yet reach a gap of $1.536 × 10^(-2)$. The average vector field method (AVF) integrates the cubic gradient exactly along each chord #gm-source(<Celledoni2012>, supplement:[preprint, p. 5]). Its maximum physical energy error over $100$ steps of length $0.1$ is $1.44 × 10^(-15)$.
+For Allen–Cahn, relaxation reduces the largest gap $abs(Q-E)$ from $1.600$ to below $10^(-13)$. A skew mobility may leave no freedom to correct the scalar. On the oscillator with $E=(q^2+p^2)\/2+(q^4+p^4)\/4$, both scalar methods keep $Q$ near $0.75$ yet reach a gap of $1.536 × 10^(-2)$. The average vector field method (AVF) integrates the cubic gradient exactly along each chord #gm-source(<Celledoni2012>, supplement:[preprint, p. 5]). Its maximum physical energy error over $100$ steps of length $0.1$ stays below $10^(-13)$.
 
 #example("tut_geometric-4")
 

@@ -15,11 +15,15 @@ Build the dealiased periodic Korteweg–de Vries problem on `n = 129` points ove
 
 [tut_longrun-1](@example)
 
+[The pulse starts halfway along the periodic interval. Its Fourier coefficients decay rapidly even though the shortest waves turn fastest. Circles mark a subset of the samples.](@drawing:soliton_modes)
+
 ## Step 2: Grid scaling and energy relaxation
 
 Confront both hand predictions quantitatively. First, advance the smooth periodic wave `u(x, 0) = 0.5 + 0.5 cos(x)` over period `2π` to `T = 1.0` at `rtol = 1e-7` across odd grids `n = 65, 129, 257`. Both [`ETDRK43`](@ref) (`2,981` calls) and [`ETDRK54`](@ref) (`4,123` calls) stay strictly grid-independent across all three meshes, whereas [`LawsonDP54`](@ref) starts cheapest on the coarse grid (`1,580` calls) and then jumps to `6,188` (`3.92×`) and `25,670` (`4.15×`) as predicted by [growth-theorem](@manual). Second, advance the solitary wave to `T = 10.0` at moderate tolerance `rtol = 1e-4` with plain [`ETDRK43`](@ref) and with [`Relaxation`](@ref)`(ETDRK43())`: energy drift drops by ten orders of magnitude from `1.11 × 10⁻⁶` down to double-precision roundoff (below `10⁻¹⁵`), while eliminating the secular amplitude–speed error cuts the final maximum field error by more than half, from `7.12 × 10⁻⁶` to `3.17 × 10⁻⁶`, at under `0.3` per cent extra force calls. See [relaxation-search](@manual) for how the chord root finder maintains `E(u)` and lands on target times.
 
 [tut_longrun-2](@example)
+
+[The unrelaxed ETDRK43 solution travels twenty units by time ten. The two half crests at the ends then form a single crest across the periodic boundary. The energy comparison reveals changes too small to see here.](@animation:soliton_travel)
 
 [Left: evaluations of N on the dealiased periodic Korteweg–de Vries wave at rtol = 10⁻⁷ across odd grids n = 65, 129 and 257, showing flat cost for ETDRK43 and ETDRK54 against the n² climb of LawsonDP54. Right: relative L² energy drift of the solitary wave over ten time units at rtol = 10⁻⁴ (with exact zero drifts plotted at the 10⁻¹⁶ logarithmic floor), where Relaxation(ETDRK43) lowers drift by ten orders of magnitude to double-precision roundoff.](@drawing:tut_longrun)
 

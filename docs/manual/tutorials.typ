@@ -10,6 +10,8 @@ Given a semilinear wave equation $dif u \/ dif t = L u + N(u, t)$ #cite(<Hochbru
 
 #example("tut_phase-1")
 
+#drawing("triad_actions", placement:none, width:98%, caption:[The third mode gains exactly what each of the first two loses in squared amplitude. The two sums therefore stay constant even during the fastest exchange.]) <fig-triad_actions>
+
 Step 2 confronts the resonant triad against a bound stiff-frequency mode $u' = (-100 - 100 i) u + e^(-i t) + 0.1 |u|^2 u$ whose phase ratio is $R approx 140.7 gt.eq.slant 1$. At `rtol = 1e-9`, #name("LawsonDP54") wins by more than elevenfold on the triad ($950$ against $10 thin 526$ evaluations), whereas #name("ETDRK54") wins by more than elevenfold on the bound mode ($3053$ against $34 thin 304$ evaluations; see @exponential-methods and @exponential-fifth).
 
 #example("tut_phase-2")
@@ -28,15 +30,23 @@ Step 5 checks free-wave zero force (`phase_ratio == 0.0`) and the default method
 
 #example("tut_phase-5")
 
+Try the same decision on the breather of @Akhmediev1986 from @first. Measure the phase ratio both as the crest grows and near its peak. Count force evaluations at equal error in the complex envelope, since taking the modulus discards the phase.
+
+#animation("breather_focus", placement:none, width:98%, caption:[The breather grows from a small ripple, peaks at the centre and subsides. Shading measures the departure of the envelope modulus from the unit background. Matching the peak alone leaves the phase untested. (Animated on the online tutorial page.)]) <fig-breather_focus>
+
 == Tutorial 2: Catching deceived error estimates and hidden fast damping <tutorial-hidden>
 
 Adaptive error estimators compare only a few evaluations of $N$ per step and can turn blind to fast weak damping or resonant forcing #cite(<Lyness1983>, form: "normal") #cite(<Berntsen1991>, form: "normal") #cite(<Zoto2023>, form: "normal"). Step 1 places both frequency and damping of $u' = (200 i - 0.01) u$ inside #name("DiagonalLinear") and reaches $T = 20$ in one step to machine accuracy (@tolerance and @faith).
 
 #example("tut_hidden-1")
 
+#drawing("fast_turn", placement:none, width:98%, caption:[The first turn takes only about 0.0314 time units. The two components look almost undamped on this scale, yet the mode loses more than eighteen per cent of its amplitude by time twenty.]) <fig-fast_turn>
+
 Step 2 leaves $-0.01 u$ inside $N$ and compares four exponential pairs at `rtol = 1e-6`. Endpoint-reusing #name("DingKang43") #cite(<Ding2017a>, supplement: [Table 4], form: "normal") (compare @Whalen2015) misses nearly the entire $18.13$ per cent decay ($2.21 × 10^(-1)$ error in $35$ evaluations; see @estimate and @blind-end), whereas the half-golden-ratio stage of #name("ETDRK43") #cite(<Cox2002>, form: "normal") and #name("ETDRK54") detects the damping (@golden, @hidden and @fade), with the parabola watch guarding very fast turns (@trace, @whole-turns and @warning).
 
 #example("tut_hidden-2")
+
+#animation("missed_decay", placement:none, width:98%, caption:[Each point ends a fresh run from the same initial state. The solid curve includes damping in the linear part. The shaded gap shows how much decay DingKang43 misses when the force carries the damping. (Animated on the online tutorial page.)]) <fig-missed_decay>
 
 Step 3 triggers three concrete failure modes: the explicit-time `ArgumentError` guardrail on #name("DingKang43"), the autonomous driven harmonic where #name("DingKang43") finishes with $0$ rejected steps and $50$ per cent error, and the exact blind spots of #name("ETDRK54FSAL") (whose classical limit belongs to @Balac2013a) at $θ_1 approx 8.9868$ and $8 π$ on $u' = i θ u + e^(i θ t)$ (@etd5-obstruction), where #name("ETDRK54") stays alert (@etd5-clear).
 
@@ -58,9 +68,13 @@ Long dispersive wave runs require mesh-independent cost, zero secular energy dri
 
 #example("tut_longrun-1")
 
+#drawing("soliton_modes", placement:none, width:98%, caption:[The pulse starts halfway along the periodic interval. Its Fourier coefficients decay rapidly even though the shortest waves turn fastest. Circles mark a subset of the samples.]) <fig-soliton_modes>
+
 Step 2 confirms both theoretical predictions: refining $n = 65, 129, 257$ keeps #name("ETDRK43") ($2981$ calls) and #name("ETDRK54") ($4123$ calls) strictly flat while #name("LawsonDP54") climbs fourfold per doubling (@growth-theorem, @growth, @pays and @long; compare @Whalen2015 and @Ranocha2020b), and wrapping #name("ETDRK43") in #name("Relaxation") #cite(<Ketcheson2019>, form: "normal") #cite(<Ranocha2020>, form: "normal") #cite(<Ranocha2020a>, form: "normal") drops relative energy drift by ten orders of magnitude to roundoff while halving the secular field error #cite(<Hairer2002>, form: "normal") (@conservation, @relaxed and @relaxation-search).
 
 #example("tut_longrun-2")
+
+#animation("soliton_travel", placement:none, width:98%, caption:[The unrelaxed ETDRK43 solution travels twenty units by time ten. The two half crests at the ends then form a single crest across the periodic boundary. The energy comparison reveals changes too small to see here. (Animated on the online tutorial page.)]) <fig-soliton_travel>
 
 #drawing("tut_longrun",placement:none,width:98%,caption:[Left: evaluations of $N$ on the dealiased periodic Korteweg–de Vries wave at `rtol = 1e-7` across odd grids $n = 65, 129$ and $257$, showing flat cost for `ETDRK43` and `ETDRK54` against the $n^2$ climb of `LawsonDP54`. Right: relative $L^2$ energy drift of the solitary wave over ten time units at `rtol = 1e-4` (with exact zero drifts plotted at the $10^(-16)$ logarithmic floor), where `Relaxation(ETDRK43)` lowers drift by ten orders of magnitude to double-precision roundoff.]) <fig-tut_longrun>
 
@@ -82,6 +96,8 @@ Advanced wave studies combine white-noise forcing, precision escalation past dou
 
 #example("tut_stochastic_precision-1")
 
+#drawing("noisy_paths", placement:none, width:98%, caption:[The first three realisations start at zero and receive independent kicks. The symbols mark quarter-unit steps. A single path gives little indication of the mean square.]) <fig-noisy_paths>
+
 Step 2 sweeps #name("ETDRK54") across `Float32`, `Float64` and `Double64` on $u' = 3 i u + u^2 cos t$ down to $h = 1\/1024$, revealing the single- and double-precision roundoff ceilings while `Double64` maintains exact fifth-order convergence to $1.14 × 10^(-17)$ (and @fig-tut_stochastic_precision continues the same sweep down to $h = 1\/16384$ past $10^(-24)$), and verifies that the factored fifth-order defect vanishes bit for bit on a constant force in `Float32` (@digits, @accuracy, @functions and @exponential-fifth; compare @Kassam2005 on small-argument cancellation).
 
 #example("tut_stochastic_precision-2")
@@ -99,6 +115,8 @@ Step 4 verifies zero heap allocations per #name("step!") across #name("ETDRK43")
 Step 5 verifies deterministic time reversal to $1.27 × 10^(-13)$ and coupled two-field stochastic forcing with #name("PairLinear") and #name("WhiteNoise")`(0, 1.0)` (@pair-kicks). In production runs, silence noise on undamped mean modes, check weak observables by halving `step`, type problem constants in the state's floating-point type and verify zero allocations before moving to a graphics card.
 
 #example("tut_stochastic_precision-5")
+
+#animation("ensemble_law", placement:none, width:98%, caption:[Return to the single noisy mode in Step 1. The bars use the first n realisations at time four. Circles show the exact exponential probabilities for bins of width 0.25. The last bin includes every squared amplitude of four or more. (Animated on the online tutorial page.)]) <fig-ensemble_law>
 
 #include "tut_imex_ssp.typ"
 

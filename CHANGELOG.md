@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 0.3.1
+
+- Add seven new static SVG illustrations (`soliton_modes`, `fast_turn`, `noisy_paths`, `pulse_cells`, `orbit_speed`, `triad_actions`, and `body_axes`) and seven synchronized animations (`soliton_travel`, `missed_decay`, `breather_focus`, `ensemble_law`, `pulse_sign`, `orbit_drift`, and `mode_transfer`) as looping GIFs for the online documentation paired with multi-panel static key-frame SVG montages in the Typst manual across all seven tutorials.
+
 ## 0.3.0
 
 - Extend `WaveTimeSteppers.jl` with all five planned post-opening integrator families (78 new exported names, zero new package dependencies, full generic floating-point precision from `Float32` to arbitrary-precision `BigFloat` on Julia 1.10 and later) under `AGPL-3.0-only` with an optional commercial licence through Eudaemonic Enterprises Inc.:

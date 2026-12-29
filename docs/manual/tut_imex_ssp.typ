@@ -1,12 +1,14 @@
 // Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
 == Tutorial 5: Choosing a step for a front, a stiff balance and a wave <tutorial-imex-ssp>
-#import "/WaterWaveDocs/manual.typ": name, example, drawing
+#import "/WaterWaveDocs/manual.typ": name, example, drawing, animation
 
 What must a step preserve? A front should leave no negative mass behind. A rapidly damped mode must still follow a moving equilibrium. A wave should arrive with the right amplitude and phase. We shall test each property separately. All quantities are dimensionless.
 
 *Step 1. Predict what survives a step.* Put one unit of mass in the first of eight cells on a ring. With unit speed and cell width, the upwind rate is $u'_j=u_(j-1)-u_j$. Forward Euler gives $(1-h)u_j+h u_(j-1)$. At $h=1$ the pulse moves one cell. A longer Euler step leaves a negative value behind.
 
 A strong-stability-preserving (SSP) method combines forward Euler updates with nonnegative weights summing to one #cite(<Gottlieb2001>, form:"normal", supplement:[Lemma~2.1]). If the Euler limit is $h_"FE"$, the guarantee holds for $0 ⩽ h ⩽ C h_"FE"$ (@ssp-methods). The method #name("SSPRK33") of #cite(<Shu1988a>, supplement:[Eq.~(2.18)]) has $C=1$. The ten stages of #name("SSPRK104") give $C=6$ #cite(<Ketcheson2008>, form:"normal", supplement:[Pseudocode~3]) #cite(<Ketcheson2009>, form:"normal", supplement:[Section~6.4]). At $h=1$ even #name("ClassicalRK4") #cite(<Hairer1993a>, form:"normal", supplement:[Table~1.2]) leaves every cell nonnegative. All three methods conserve mass.
+
+#drawing("pulse_cells", placement:none, width:98%, caption:[A unit pulse spreads to the right in one SSPRK104 step of length one. Adding the eight cell masses still gives one.]) <fig-pulse_cells>
 
 Now let two cells exchange mass at rate $500$ in each direction. Their sum stays at one while their difference decays as $e^(-1000t)$. The shifted solve $(I-α A)u=b$ thus keeps the sum of $b$ and divides its difference by $1+1000α$. Use this formula in #name("OperatorLinear") to check #name("MatrixLinear") (@matrix-operator-linear). After eight steps of length $1\/16$ the two answers agree within $10^(-12)$ for both implicit–explicit methods, #name("IMEXARS443") of #cite(<Ascher1997>) and #name("IMEXSBDF")`(4)` of #cite(<Ascher1995>).
 
@@ -33,6 +35,8 @@ Now take a free wave $u'=i ω u$. Its exact gain is one. Let $x_1$ be the smalle
 Finally, #name("ETDRK43") needs exponential and $φ$ functions #cite(<Cox2002>, form:"normal"). A shifted matrix solve alone cannot supply them. The constructor raises `ArgumentError` and lists methods that accept the matrix.
 
 #example("tut_imex_ssp-3")
+
+#animation("pulse_sign", placement:none, width:98%, caption:[Each trial starts with the same unit pulse and takes one step. As the step grows past one, classical RK4 drives the fourth cell below zero while conserving total mass. All eight SSPRK104 values remain nonnegative. (Animated on the online tutorial page.)]) <fig-pulse_sign>
 
 *Step 4. Recover stability and check the phase.* Both defaults use the second smallest zero for $1\/γ$ #cite(<Deeb2026Laguerre>, form:"normal", supplement:[Remark~5.2 for $L_3$]). At $ω h=1\/5$ the gains are $0.99995928$ for $L_3$ and $0.99999741$ for $L_4$ (@fig-tut_imex_ssp). The proof in @laguerre-filters covers every frequency.
 

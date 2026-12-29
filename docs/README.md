@@ -33,8 +33,10 @@ Six large curve tables (`breather.csv`, `energy.csv`, `estimate.csv`, `etd_growt
 BENCHMARKS=/path/to/WaterWaveBenchmarks make measure
 ```
 
-To regenerate only the seven tutorial CSV datasets and their figures without rerunning the full benchmark sweep:
+To regenerate the seven tutorial tables, use the following command.
 
 ```sh
 make tut-measure
 ```
+
+Run `make figures` with `BENCHMARKS` set as above to reproduce the drawings and animations. The [trajectory program](plots/trajectories.jl) runs the relevant example blocks and writes intermediate tables in `docs/data/frames/`. The [tutorial plots](plots/tutorials.py) use those tables and the measured breather in `docs/data/breather.csv`. Each printed sequence samples the same states as the corresponding animation. The renderer also needs Pillow and uses gifsicle for compression when available.

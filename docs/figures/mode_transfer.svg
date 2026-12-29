@@ -1,0 +1,581 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 416.885854 178.434" role="img" aria-label="The second mode gains the squared amplitude lost by the first. The exact curves cross near time 0.79." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="mode_transfer-figure_1">
+  <g id="mode_transfer-patch_1">
+   <path d="M 0 178.434  L 416.885854 178.434  L 416.885854 -0  L 0 -0  L 0 178.434  z " fill="none" />
+  </g>
+  <g id="mode_transfer-axes_1">
+   <g id="mode_transfer-patch_2">
+    <path d="M 35.210313 136.17  L 146.70317 136.17  L 146.70317 53.262  L 35.210313 53.262  L 35.210313 136.17  z " fill="none" />
+   </g>
+   <g id="mode_transfer-matplotlib.axis_1">
+    <g id="mode_transfer-xtick_1">
+     <g id="mode_transfer-line2d_1">
+      <defs>
+       <path id="mode_transfer-m6a1d891369" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#mode_transfer-m6a1d891369" x="38.365771" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="mode_transfer-text_1">
+      
+      <g transform="translate(33.190771 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="mode_transfer-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+        <path id="mode_transfer-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#mode_transfer-LinLibertineO-30" />
+       <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="mode_transfer-xtick_2">
+     <g id="mode_transfer-line2d_2">
+      <g>
+       <use xlink:href="#mode_transfer-m6a1d891369" x="90.956741" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="mode_transfer-text_2">
+      
+      <g transform="translate(85.781741 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="mode_transfer-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="mode_transfer-xtick_3">
+     <g id="mode_transfer-line2d_3">
+      <g>
+       <use xlink:href="#mode_transfer-m6a1d891369" x="143.547711" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="mode_transfer-text_3">
+      
+      <g transform="translate(138.372711 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="mode_transfer-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#mode_transfer-LinLibertineO-31" />
+       <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="mode_transfer-matplotlib.axis_2">
+    <g id="mode_transfer-ytick_1">
+     <g id="mode_transfer-line2d_4">
+      <defs>
+       <path id="mode_transfer-m4dfe4a9485" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#mode_transfer-m4dfe4a9485" x="35.210313" y="132.061946" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="mode_transfer-text_4">
+      
+      <g transform="translate(18.360312 135.202805) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#mode_transfer-LinLibertineO-30" />
+       <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="mode_transfer-ytick_2">
+     <g id="mode_transfer-line2d_5">
+      <g>
+       <use xlink:href="#mode_transfer-m4dfe4a9485" x="35.210313" y="94.716" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="mode_transfer-text_5">
+      
+      <g transform="translate(18.360312 97.856859) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="mode_transfer-ytick_3">
+     <g id="mode_transfer-line2d_6">
+      <g>
+       <use xlink:href="#mode_transfer-m4dfe4a9485" x="35.210313" y="57.370054" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="mode_transfer-text_6">
+      
+      <g transform="translate(18.360312 60.510913) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#mode_transfer-LinLibertineO-31" />
+       <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="mode_transfer-text_7">
+     
+     <g transform="translate(12.019687 132.975375) rotate(-90) scale(0.1 -0.1)" fill="#1c1c1c">
+      <defs>
+       <path id="mode_transfer-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+       <path id="mode_transfer-LinLibertineO-71" d="M 2061 2355  C 2189 2214 2214 2118 2214 1965  L 2214 493  C 2214 378 2208 346 2125 301  C 1971 224 1798 218 1702 218  C 1331 218 774 486 774 1453  C 774 2118 1043 2592 1555 2592  C 1747 2592 1920 2509 2061 2355  z M 2214 -710  C 2214 -1242 2144 -1267 1754 -1286  C 1715 -1325 1715 -1459 1754 -1498  C 1978 -1491 2214 -1485 2470 -1485  C 2726 -1485 2970 -1491 3181 -1498  C 3219 -1459 3219 -1325 3181 -1286  C 2790 -1267 2720 -1242 2720 -710  L 2720 2669  C 2720 2758 2694 2829 2624 2829  C 2579 2829 2541 2778 2490 2707  C 2406 2592 2381 2573 2304 2618  C 2099 2752 1850 2810 1581 2810  C 800 2810 224 2170 224 1325  C 224 730 627 -64 1549 -64  C 1722 -64 1926 -32 2042 32  C 2189 122 2214 134 2214 0  L 2214 -710  z " transform="scale(0.015625)" />
+       <path id="mode_transfer-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+       <path id="mode_transfer-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="mode_transfer-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="mode_transfer-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="mode_transfer-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       <path id="mode_transfer-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="mode_transfer-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="mode_transfer-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="mode_transfer-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="mode_transfer-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="mode_transfer-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#mode_transfer-LinLibertineO-53" />
+      <use xlink:href="#mode_transfer-LinLibertineO-71" transform="translate(48.499985 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-75" transform="translate(98.799973 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-61" transform="translate(151.899963 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-72" transform="translate(197.59996 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-65" transform="translate(234.799957 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-64" transform="translate(279.499954 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-20" transform="translate(330.099945 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-61" transform="translate(355.09993 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-6d" transform="translate(400.799927 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-70" transform="translate(479.799911 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-6c" transform="translate(531.699905 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-69" transform="translate(558.099899 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-74" transform="translate(585.19989 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-75" transform="translate(616.799881 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-64" transform="translate(669.899872 0)" />
+      <use xlink:href="#mode_transfer-LinLibertineO-65" transform="translate(720.499863 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="mode_transfer-LineCollection_1">
+    <path d="M 64.661256 132.061946  L 64.661256 57.370054  " clip-path="url(#mode_transfer-p355bfa8a47)" fill="none" stroke-dasharray="0.9,1.485" stroke-dashoffset="0" stroke="#5c6670" stroke-width="0.9" />
+   </g>
+   <g id="mode_transfer-LineCollection_2">
+    <path d="M 64.661256 61.941849  L 143.547711 61.941849  " clip-path="url(#mode_transfer-p355bfa8a47)" fill="none" stroke-dasharray="0.9,1.485" stroke-dashoffset="0" stroke="#17365d" stroke-width="0.9" />
+   </g>
+   <g id="mode_transfer-line2d_7">
+    <path d="M 38.365771 57.370054  L 40.557061 57.402468  L 42.748352 57.499652  L 44.939642 57.66144  L 47.130932 57.887548  L 49.322223 58.177586  L 51.513513 58.531049  L 53.704804 58.947324  L 55.896094 59.425689  L 58.087385 59.965313  L 60.278675 60.565259  L 62.469965 61.224486  L 64.661256 61.941849  " clip-path="url(#mode_transfer-p355bfa8a47)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="mode_transfer-line2d_8">
+    <defs>
+     <path id="mode_transfer-m22313dd223" d="M 0 1.7  C 0.450845 1.7 0.883286 1.520877 1.202082 1.202082  C 1.520877 0.883286 1.7 0.450845 1.7 0  C 1.7 -0.450845 1.520877 -0.883286 1.202082 -1.202082  C 0.883286 -1.520877 0.450845 -1.7 0 -1.7  C -0.450845 -1.7 -0.883286 -1.520877 -1.202082 -1.202082  C -1.520877 -0.883286 -1.7 -0.450845 -1.7 0  C -1.7 0.450845 -1.520877 0.883286 -1.202082 1.202082  C -0.883286 1.520877 -0.450845 1.7 0 1.7  z " stroke-width="0.9" />
+    </defs>
+    <g clip-path="url(#mode_transfer-p355bfa8a47)">
+     <use xlink:href="#mode_transfer-m22313dd223" x="38.365771" y="57.370054" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="44.939642" y="57.66106" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="51.513513" y="58.529544" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="58.087385" y="59.96197" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="64.661256" y="61.936014" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="mode_transfer-LineCollection_3">
+    <path d="M 64.661256 127.490151  L 143.547711 127.490151  " clip-path="url(#mode_transfer-p355bfa8a47)" fill="none" stroke-dasharray="0.9,1.485" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="0.9" />
+   </g>
+   <g id="mode_transfer-line2d_9">
+    <path d="M 38.365771 132.061946  L 40.557061 132.029532  L 42.748352 131.932348  L 44.939642 131.77056  L 47.130932 131.544452  L 49.322223 131.254414  L 51.513513 130.900951  L 53.704804 130.484676  L 55.896094 130.006311  L 58.087385 129.466687  L 60.278675 128.866741  L 62.469965 128.207514  L 64.661256 127.490151  " clip-path="url(#mode_transfer-p355bfa8a47)" fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+   </g>
+   <g id="mode_transfer-line2d_10">
+    <defs>
+     <path id="mode_transfer-m2aaa3b9fa6" d="M -1.7 1.7  L 1.7 1.7  L 1.7 -1.7  L -1.7 -1.7  z " stroke-width="0.9" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#mode_transfer-p355bfa8a47)">
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="38.365771" y="132.061946" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="44.939642" y="131.77094" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="51.513513" y="130.902456" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="58.087385" y="129.47003" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="64.661256" y="127.495986" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="mode_transfer-patch_3">
+    <path d="M 35.210313 136.17  L 35.210313 53.262  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="mode_transfer-patch_4">
+    <path d="M 35.210313 136.17  L 146.70317 136.17  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="mode_transfer-text_8">
+    
+    <g transform="translate(72.865569 48.262) scale(0.105 -0.105)" fill="#1c1c1c">
+     <defs>
+      <path id="mode_transfer-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+      <path id="mode_transfer-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#mode_transfer-LinLibertineO-74" />
+     <use xlink:href="#mode_transfer-LinLibertineO-20" transform="translate(31.599991 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-3d" transform="translate(56.599976 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-20" transform="translate(111.59996 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(136.599945 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(183.09993 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-32" transform="translate(205.099915 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-35" transform="translate(251.599899 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(298.099884 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="mode_transfer-axes_2">
+   <g id="mode_transfer-patch_5">
+    <path d="M 166.771884 136.17  L 278.264741 136.17  L 278.264741 53.262  L 166.771884 53.262  L 166.771884 136.17  z " fill="none" />
+   </g>
+   <g id="mode_transfer-matplotlib.axis_3">
+    <g id="mode_transfer-xtick_4">
+     <g id="mode_transfer-line2d_11">
+      <g>
+       <use xlink:href="#mode_transfer-m6a1d891369" x="169.927342" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="mode_transfer-text_9">
+      
+      <g transform="translate(164.752342 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#mode_transfer-LinLibertineO-30" />
+       <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="mode_transfer-xtick_5">
+     <g id="mode_transfer-line2d_12">
+      <g>
+       <use xlink:href="#mode_transfer-m6a1d891369" x="222.518312" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="mode_transfer-text_10">
+      
+      <g transform="translate(217.343312 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="mode_transfer-xtick_6">
+     <g id="mode_transfer-line2d_13">
+      <g>
+       <use xlink:href="#mode_transfer-m6a1d891369" x="275.109283" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="mode_transfer-text_11">
+      
+      <g transform="translate(269.934283 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#mode_transfer-LinLibertineO-31" />
+       <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="mode_transfer-matplotlib.axis_4">
+    <g id="mode_transfer-ytick_4">
+     <g id="mode_transfer-line2d_14">
+      <g>
+       <use xlink:href="#mode_transfer-m4dfe4a9485" x="166.771884" y="132.061946" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="mode_transfer-ytick_5">
+     <g id="mode_transfer-line2d_15">
+      <g>
+       <use xlink:href="#mode_transfer-m4dfe4a9485" x="166.771884" y="94.716" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="mode_transfer-ytick_6">
+     <g id="mode_transfer-line2d_16">
+      <g>
+       <use xlink:href="#mode_transfer-m4dfe4a9485" x="166.771884" y="57.370054" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="mode_transfer-LineCollection_4">
+    <path d="M 248.813798 132.061946  L 248.813798 57.370054  " clip-path="url(#mode_transfer-p9cf5294010)" fill="none" stroke-dasharray="0.9,1.485" stroke-dashoffset="0" stroke="#5c6670" stroke-width="0.9" />
+   </g>
+   <g id="mode_transfer-LineCollection_5">
+    <path d="M 248.813798 92.074252  L 275.109283 92.074252  " clip-path="url(#mode_transfer-p9cf5294010)" fill="none" stroke-dasharray="0.9,1.485" stroke-dashoffset="0" stroke="#17365d" stroke-width="0.9" />
+   </g>
+   <g id="mode_transfer-line2d_17">
+    <path d="M 169.927342 57.370054  L 172.118633 57.402468  L 174.309923 57.499652  L 176.501213 57.66144  L 178.692504 57.887548  L 180.883794 58.177586  L 183.075085 58.531049  L 185.266375 58.947324  L 187.457666 59.425689  L 189.648956 59.965313  L 191.840246 60.565259  L 194.031537 61.224486  L 196.222827 61.941849  L 198.414118 62.716104  L 200.605408 63.545906  L 202.796699 64.429815  L 204.987989 65.366297  L 207.179279 66.353725  L 209.37057 67.390387  L 211.56186 68.474482  L 213.753151 69.604129  L 215.944441 70.777366  L 218.135732 71.992157  L 220.327022 73.246394  L 222.518312 74.537899  L 224.709603 75.864431  L 226.900893 77.223686  L 229.092184 78.613305  L 231.283474 80.030876  L 233.474765 81.473939  L 235.666055 82.939988  L 237.857346 84.426479  L 240.048636 85.93083  L 242.239926 87.450432  L 244.431217 88.982645  L 246.622507 90.524811  L 248.813798 92.074252  " clip-path="url(#mode_transfer-p9cf5294010)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="mode_transfer-line2d_18">
+    <g clip-path="url(#mode_transfer-p9cf5294010)">
+     <use xlink:href="#mode_transfer-m22313dd223" x="169.927342" y="57.370054" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="176.501213" y="57.66106" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="183.075085" y="58.529544" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="189.648956" y="59.96197" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="196.222827" y="61.936014" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="202.796699" y="64.420914" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="209.37057" y="67.377943" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="215.944441" y="70.761017" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="222.518312" y="74.517414" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="229.092184" y="78.588592" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="235.666055" y="82.911105" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="242.239926" y="87.417589" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="248.813798" y="92.037813" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="mode_transfer-LineCollection_6">
+    <path d="M 248.813798 97.357748  L 275.109283 97.357748  " clip-path="url(#mode_transfer-p9cf5294010)" fill="none" stroke-dasharray="0.9,1.485" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="0.9" />
+   </g>
+   <g id="mode_transfer-line2d_19">
+    <path d="M 169.927342 132.061946  L 172.118633 132.029532  L 174.309923 131.932348  L 176.501213 131.77056  L 178.692504 131.544452  L 180.883794 131.254414  L 183.075085 130.900951  L 185.266375 130.484676  L 187.457666 130.006311  L 189.648956 129.466687  L 191.840246 128.866741  L 194.031537 128.207514  L 196.222827 127.490151  L 198.414118 126.715896  L 200.605408 125.886094  L 202.796699 125.002185  L 204.987989 124.065703  L 207.179279 123.078275  L 209.37057 122.041613  L 211.56186 120.957518  L 213.753151 119.827871  L 215.944441 118.654634  L 218.135732 117.439843  L 220.327022 116.185606  L 222.518312 114.894101  L 224.709603 113.567569  L 226.900893 112.208314  L 229.092184 110.818695  L 231.283474 109.401124  L 233.474765 107.958061  L 235.666055 106.492012  L 237.857346 105.005521  L 240.048636 103.50117  L 242.239926 101.981568  L 244.431217 100.449355  L 246.622507 98.907189  L 248.813798 97.357748  " clip-path="url(#mode_transfer-p9cf5294010)" fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+   </g>
+   <g id="mode_transfer-line2d_20">
+    <g clip-path="url(#mode_transfer-p9cf5294010)">
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="169.927342" y="132.061946" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="176.501213" y="131.77094" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="183.075085" y="130.902456" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="189.648956" y="129.47003" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="196.222827" y="127.495986" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="202.796699" y="125.011086" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="209.37057" y="122.054057" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="215.944441" y="118.670983" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="222.518312" y="114.914586" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="229.092184" y="110.843408" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="235.666055" y="106.520895" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="242.239926" y="102.014411" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="248.813798" y="97.394187" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="mode_transfer-patch_6">
+    <path d="M 166.771884 136.17  L 166.771884 53.262  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="mode_transfer-patch_7">
+    <path d="M 166.771884 136.17  L 278.264741 136.17  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="mode_transfer-text_12">
+    
+    <g transform="translate(204.427141 48.262) scale(0.105 -0.105)" fill="#1c1c1c">
+     <defs>
+      <path id="mode_transfer-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#mode_transfer-LinLibertineO-74" />
+     <use xlink:href="#mode_transfer-LinLibertineO-20" transform="translate(31.599991 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-3d" transform="translate(56.599976 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-20" transform="translate(111.59996 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(136.599945 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(183.09993 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-37" transform="translate(205.099915 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-35" transform="translate(251.599899 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(298.099884 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="mode_transfer-axes_3">
+   <g id="mode_transfer-patch_8">
+    <path d="M 298.333455 136.17  L 409.826312 136.17  L 409.826312 53.262  L 298.333455 53.262  L 298.333455 136.17  z " fill="none" />
+   </g>
+   <g id="mode_transfer-matplotlib.axis_5">
+    <g id="mode_transfer-xtick_7">
+     <g id="mode_transfer-line2d_21">
+      <g>
+       <use xlink:href="#mode_transfer-m6a1d891369" x="301.488914" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="mode_transfer-text_13">
+      
+      <g transform="translate(296.313914 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#mode_transfer-LinLibertineO-30" />
+       <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="mode_transfer-xtick_8">
+     <g id="mode_transfer-line2d_22">
+      <g>
+       <use xlink:href="#mode_transfer-m6a1d891369" x="354.079884" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="mode_transfer-text_14">
+      
+      <g transform="translate(348.904884 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="mode_transfer-xtick_9">
+     <g id="mode_transfer-line2d_23">
+      <g>
+       <use xlink:href="#mode_transfer-m6a1d891369" x="406.670854" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="mode_transfer-text_15">
+      
+      <g transform="translate(401.495854 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#mode_transfer-LinLibertineO-31" />
+       <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="mode_transfer-matplotlib.axis_6">
+    <g id="mode_transfer-ytick_7">
+     <g id="mode_transfer-line2d_24">
+      <g>
+       <use xlink:href="#mode_transfer-m4dfe4a9485" x="298.333455" y="132.061946" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="mode_transfer-ytick_8">
+     <g id="mode_transfer-line2d_25">
+      <g>
+       <use xlink:href="#mode_transfer-m4dfe4a9485" x="298.333455" y="94.716" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="mode_transfer-ytick_9">
+     <g id="mode_transfer-line2d_26">
+      <g>
+       <use xlink:href="#mode_transfer-m4dfe4a9485" x="298.333455" y="57.370054" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="mode_transfer-LineCollection_7">
+    <path d="M 406.670854 132.061946  L 406.670854 57.370054  " clip-path="url(#mode_transfer-p4106b33590)" fill="none" stroke-dasharray="0.9,1.485" stroke-dashoffset="0" stroke="#5c6670" stroke-width="0.9" />
+   </g>
+   <g id="mode_transfer-LineCollection_8">
+    <path d="M 406.670854 110.257397  L 406.670854 110.257397  " clip-path="url(#mode_transfer-p4106b33590)" fill="none" stroke-dasharray="0.9,1.485" stroke-dashoffset="0" stroke="#17365d" stroke-width="0.9" />
+   </g>
+   <g id="mode_transfer-line2d_27">
+    <path d="M 301.488914 57.370054  L 303.680204 57.402468  L 305.871494 57.499652  L 308.062785 57.66144  L 310.254075 57.887548  L 312.445366 58.177586  L 314.636656 58.531049  L 316.827947 58.947324  L 319.019237 59.425689  L 321.210527 59.965313  L 323.401818 60.565259  L 325.593108 61.224486  L 327.784399 61.941849  L 329.975689 62.716104  L 332.16698 63.545906  L 334.35827 64.429815  L 336.54956 65.366297  L 338.740851 66.353725  L 340.932141 67.390387  L 343.123432 68.474482  L 345.314722 69.604129  L 347.506013 70.777366  L 349.697303 71.992157  L 351.888593 73.246394  L 354.079884 74.537899  L 356.271174 75.864431  L 358.462465 77.223686  L 360.653755 78.613305  L 362.845046 80.030876  L 365.036336 81.473939  L 367.227627 82.939988  L 369.418917 84.426479  L 371.610207 85.93083  L 373.801498 87.450432  L 375.992788 88.982645  L 378.184079 90.524811  L 380.375369 92.074252  L 382.56666 93.628279  L 384.75795 95.184194  L 386.94924 96.739296  L 389.140531 98.290886  L 391.331821 99.836271  L 393.523112 101.372768  L 395.714402 102.897709  L 397.905693 104.408448  L 400.096983 105.902362  L 402.288273 107.376858  L 404.479564 108.829377  L 406.670854 110.257397  " clip-path="url(#mode_transfer-p4106b33590)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="mode_transfer-line2d_28">
+    <g clip-path="url(#mode_transfer-p4106b33590)">
+     <use xlink:href="#mode_transfer-m22313dd223" x="301.488914" y="57.370054" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="308.062785" y="57.66106" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="314.636656" y="58.529544" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="321.210527" y="59.96197" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="327.784399" y="61.936014" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="334.35827" y="64.420914" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="340.932141" y="67.377943" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="347.506013" y="70.761017" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="354.079884" y="74.517414" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="360.653755" y="78.588592" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="367.227627" y="82.911105" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="373.801498" y="87.417589" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="380.375369" y="92.037813" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="386.94924" y="96.699774" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="393.523112" y="101.330818" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="400.096983" y="105.858774" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#mode_transfer-m22313dd223" x="406.670854" y="110.213075" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="mode_transfer-LineCollection_9">
+    <path d="M 406.670854 79.174603  L 406.670854 79.174603  " clip-path="url(#mode_transfer-p4106b33590)" fill="none" stroke-dasharray="0.9,1.485" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="0.9" />
+   </g>
+   <g id="mode_transfer-line2d_29">
+    <path d="M 301.488914 132.061946  L 303.680204 132.029532  L 305.871494 131.932348  L 308.062785 131.77056  L 310.254075 131.544452  L 312.445366 131.254414  L 314.636656 130.900951  L 316.827947 130.484676  L 319.019237 130.006311  L 321.210527 129.466687  L 323.401818 128.866741  L 325.593108 128.207514  L 327.784399 127.490151  L 329.975689 126.715896  L 332.16698 125.886094  L 334.35827 125.002185  L 336.54956 124.065703  L 338.740851 123.078275  L 340.932141 122.041613  L 343.123432 120.957518  L 345.314722 119.827871  L 347.506013 118.654634  L 349.697303 117.439843  L 351.888593 116.185606  L 354.079884 114.894101  L 356.271174 113.567569  L 358.462465 112.208314  L 360.653755 110.818695  L 362.845046 109.401124  L 365.036336 107.958061  L 367.227627 106.492012  L 369.418917 105.005521  L 371.610207 103.50117  L 373.801498 101.981568  L 375.992788 100.449355  L 378.184079 98.907189  L 380.375369 97.357748  L 382.56666 95.803721  L 384.75795 94.247806  L 386.94924 92.692704  L 389.140531 91.141114  L 391.331821 89.595729  L 393.523112 88.059232  L 395.714402 86.534291  L 397.905693 85.023552  L 400.096983 83.529638  L 402.288273 82.055142  L 404.479564 80.602623  L 406.670854 79.174603  " clip-path="url(#mode_transfer-p4106b33590)" fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+   </g>
+   <g id="mode_transfer-line2d_30">
+    <g clip-path="url(#mode_transfer-p4106b33590)">
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="301.488914" y="132.061946" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="308.062785" y="131.77094" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="314.636656" y="130.902456" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="321.210527" y="129.47003" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="327.784399" y="127.495986" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="334.35827" y="125.011086" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="340.932141" y="122.054057" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="347.506013" y="118.670983" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="354.079884" y="114.914586" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="360.653755" y="110.843408" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="367.227627" y="106.520895" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="373.801498" y="102.014411" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="380.375369" y="97.394187" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="386.94924" y="92.732226" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="393.523112" y="88.101182" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="400.096983" y="83.573226" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#mode_transfer-m2aaa3b9fa6" x="406.670854" y="79.218925" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="mode_transfer-patch_9">
+    <path d="M 298.333455 136.17  L 298.333455 53.262  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="mode_transfer-patch_10">
+    <path d="M 298.333455 136.17  L 409.826312 136.17  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="mode_transfer-text_16">
+    
+    <g transform="translate(335.988712 48.262) scale(0.105 -0.105)" fill="#1c1c1c">
+     <use xlink:href="#mode_transfer-LinLibertineO-74" />
+     <use xlink:href="#mode_transfer-LinLibertineO-20" transform="translate(31.599991 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-3d" transform="translate(56.599976 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-20" transform="translate(111.59996 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-31" transform="translate(136.599945 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-2e" transform="translate(183.09993 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(205.099915 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(251.599899 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-30" transform="translate(298.099884 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="mode_transfer-text_17">
+   
+   <g transform="translate(192.391312 171.053375) scale(0.1 -0.1)" fill="#1c1c1c">
+    <defs>
+     <path id="mode_transfer-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#mode_transfer-LinLibertineO-54" />
+    <use xlink:href="#mode_transfer-LinLibertineO-69" transform="translate(59.699997 0)" />
+    <use xlink:href="#mode_transfer-LinLibertineO-6d" transform="translate(86.799988 0)" />
+    <use xlink:href="#mode_transfer-LinLibertineO-65" transform="translate(165.799973 0)" />
+   </g>
+  </g>
+  <g id="mode_transfer-legend_1">
+   <g id="mode_transfer-line2d_31">
+    <path d="M 148.043083 6.75  L 158.843083 6.75  L 169.643083 6.75  " fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="mode_transfer-text_18">
+    
+    <g transform="translate(175.043083 9.9) scale(0.09 -0.09)" fill="#1c1c1c">
+     <defs>
+      <path id="mode_transfer-LinLibertineO-4d" d="M 4237 742  C 4269 224 4250 218 3834 198  C 3795 160 3795 26 3834 -13  C 4070 -6 4326 0 4518 0  C 4710 0 4998 -6 5216 -13  C 5254 26 5254 160 5216 198  C 4781 218 4755 243 4723 774  L 4531 3469  C 4506 3814 4538 3904 4973 3930  C 5011 3968 5011 4102 4973 4141  L 4134 4128  L 2778 883  C 2752 819 2733 794 2720 794  C 2707 794 2688 826 2669 877  L 1357 4128  L 429 4141  C 390 4102 390 3968 429 3930  C 870 3904 909 3891 864 3411  L 602 774  C 570 390 493 230 128 198  C 90 160 90 26 128 -13  C 320 -6 525 0 678 0  C 832 0 1088 -6 1280 -13  C 1318 26 1318 160 1280 198  C 858 230 819 422 858 787  L 1101 3354  L 1114 3354  L 2438 32  C 2451 -19 2496 -64 2534 -64  C 2573 -64 2598 -19 2624 32  L 4064 3418  L 4077 3418  L 4237 742  z " transform="scale(0.015625)" />
+      <path id="mode_transfer-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#mode_transfer-LinLibertineO-4d" />
+     <use xlink:href="#mode_transfer-LinLibertineO-6f" transform="translate(83.899994 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-64" transform="translate(134.299988 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-65" transform="translate(184.899979 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-20" transform="translate(229.599976 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-31" transform="translate(254.59996 0)" />
+    </g>
+   </g>
+   <g id="mode_transfer-line2d_32">
+    <path d="M 214.742927 6.75  L 225.542927 6.75  L 236.342927 6.75  " fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+   </g>
+   <g id="mode_transfer-text_19">
+    
+    <g transform="translate(241.742927 9.9) scale(0.09 -0.09)" fill="#1c1c1c">
+     <use xlink:href="#mode_transfer-LinLibertineO-4d" />
+     <use xlink:href="#mode_transfer-LinLibertineO-6f" transform="translate(83.899994 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-64" transform="translate(134.299988 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-65" transform="translate(184.899979 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-20" transform="translate(229.599976 0)" />
+     <use xlink:href="#mode_transfer-LinLibertineO-32" transform="translate(254.59996 0)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="mode_transfer-p355bfa8a47">
+   <rect x="35.210313" y="53.262" width="111.492857" height="82.908" />
+  </clipPath>
+  <clipPath id="mode_transfer-p9cf5294010">
+   <rect x="166.771884" y="53.262" width="111.492857" height="82.908" />
+  </clipPath>
+  <clipPath id="mode_transfer-p4106b33590">
+   <rect x="298.333455" y="53.262" width="111.492857" height="82.908" />
+  </clipPath>
+ </defs>
+</svg>

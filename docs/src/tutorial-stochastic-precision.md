@@ -15,6 +15,8 @@ Construct the damped oscillating mode with [`SemilinearProblem`](@ref), [`Diagon
 
 [tut_stochastic_precision-1](@example)
 
+[The first three realisations start at zero and receive independent kicks. The symbols mark quarter-unit steps. A single path gives little indication of the mean square.](@drawing:noisy_paths)
+
 ## Step 2: Confront the precision ladder and the factored defect
 
 Define the forced mode `u' = 3i u + u² cos(t)` once using an exact integer linear rate `DiagonalLinear(3im)`, then sweep [`ETDRK54`](@ref) over `h = 1/16, 1/32, 1/64, 1/128, 1/256, 1/512, 1/1024` across `Float32`, `Float64` and `Double64` by changing only the state element type (evaluating the `φ` functions of [Hochbruck2010](@cite) without small-argument cancellation, compare [Kassam2005](@cite); see [accuracy](@manual) and [functions](@manual)). Single precision stalls immediately around `3.07 × 10⁻⁷` to `2.97 × 10⁻⁶`, double precision tracks fifth order down to `h = 1/128` (`3.70 × 10⁻¹³`) before flattening near `2.14 × 10⁻¹⁴` and `2.37 × 10⁻¹⁵`, and `Double64` sustains an exact order of `5.00` straight down to `1.14 × 10⁻¹⁷` at `h = 1/1024`. Next, run one [`adaptive_step!`](@ref) of [`ETDRK54`](@ref) on a constant complex force in `Float32` and inspect `stepper.estimate`: because the fifth-order defect is evaluated in factored difference form, the estimate vanishes bit for bit (`0.0f0`) even in single precision (see [exponential-fifth](@manual)).
@@ -42,3 +44,5 @@ Deterministic equations remain freely reversible: advancing `u' = −2i u + i|u|
 Before launching production stochastic, extended-precision or custom-loop simulations, verify four safeguards in order: set the noise amplitude to zero on every undamped `k = 0` mode so the spatial mean does not undergo unbounded Brownian drift; check both linear action balance (`2 Σ γ_k ⟨|u_k|²⟩ = Σ σ_k²`) and nonlinear transfer observables while halving `step` until neither shifts beyond sampling error; build all problem constants and linear rates in the state's floating-point type `T` (or exact integers) so precision escalation requires changing only the state array; and verify zero heap allocations and zero scalar indexing inside `nonlinear!` before transferring state arrays to a graphics card. Download the precision-ladder and ensemble-variance datasets in [Stochastic and precision CSV](@data:tut_stochastic_precision).
 
 [tut_stochastic_precision-5](@example)
+
+[Return to the single noisy mode in Step 1. The bars use the first n realisations at time four. Circles show the exact exponential probabilities for bins of width 0.25. The last bin includes every squared amplitude of four or more.](@animation:ensemble_law)

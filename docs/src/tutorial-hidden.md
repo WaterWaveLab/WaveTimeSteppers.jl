@@ -15,11 +15,15 @@ Place both frequency and damping inside `DiagonalLinear([-0.01 + 200.0im])` and 
 
 [tut_hidden-1](@example)
 
+[The first turn takes only about 0.0314 time units. The two components look almost undamped on this scale, yet the mode loses more than eighteen per cent of its amplitude by time twenty.](@drawing:fast_turn)
+
 ## Step 2: Confront four exponential pairs on hidden fast damping
 
 Leave `−0.01u` inside `N` while keeping `200i` in `L`, and run [`DingKang43`](@ref), [`ETDRK43`](@ref), [`ETDRK54FSAL`](@ref), and [`ETDRK54`](@ref) at `rtol = 1e-6`. Because `DingKang43()` ([Ding2017a](@cite), Table 4, p. 8) compares two forces evaluated at the same endpoint `t + h`, its error estimate is `O((hμ)²)` and misses almost the entire `18.13%` damping (`|u(20)| = 0.999861`, relative error `2.21 × 10⁻¹` in just `35` evaluations; see [estimate](@manual) and [blind-end](@manual)). Placing an interior stage at half the golden ratio `(1 + √5)/4` allows `ETDRK43()` ([Cox2002](@cite)) to see the damping (`9.18 × 10⁻⁴` error in `13,624` evaluations; see [golden](@manual) and [hidden](@manual)), while `ETDRK54FSAL()` reaches `3.98 × 10⁻³` and `ETDRK54()` reaches `4.25 × 10⁻⁷`. At still faster oscillation (`ω = 10⁴`, one step `h = 1`), any pair built solely from `φ_m(z)` fades like `O(1/|ωh|)` ([fade](@manual)), dropping `ETDRK43()` to `|est| = 8.22 × 10⁻⁷` (where the library relies on the parabola-residual watch of [trace](@manual), [whole-turns](@manual), and [warning](@manual)), whereas `ETDRK54()` remains directly sensitive at `|est| = 2.03 × 10⁻²` because its leading multiplier satisfies `H(iy) → 6` ([exponential-fifth](@manual)).
 
 [tut_hidden-2](@example)
+
+[Each point ends a fresh run from the same initial state. The solid curve includes damping in the linear part. The shaded gap shows how much decay DingKang43 misses when the force carries the damping.](@animation:missed_decay)
 
 ## Step 3: Controlled breakdown on three exact blind spots
 

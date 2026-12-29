@@ -1,0 +1,451 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 409.122129 178.434" role="img" aria-label="The RK4 orbit contracts over a hundred periods. The square marks the end of the latest period." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="orbit_drift-figure_1">
+  <g id="orbit_drift-patch_1">
+   <path d="M 0 178.434  L 409.122129 178.434  L 409.122129 -0  L 0 -0  L 0 178.434  z " fill="none" />
+  </g>
+  <g id="orbit_drift-axes_1">
+   <g id="orbit_drift-patch_2">
+    <path d="M 40.160312 136.17  L 140.958986 136.17  L 140.958986 53.262  L 40.160312 53.262  L 40.160312 136.17  z " fill="none" />
+   </g>
+   <g id="orbit_drift-matplotlib.axis_1">
+    <g id="orbit_drift-xtick_1">
+     <g id="orbit_drift-line2d_1">
+      <defs>
+       <path id="orbit_drift-m6a1d891369" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#orbit_drift-m6a1d891369" x="51.06926" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="orbit_drift-text_1">
+      
+      <g transform="translate(43.41926 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="orbit_drift-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="orbit_drift-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="orbit_drift-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+        <path id="orbit_drift-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#orbit_drift-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="orbit_drift-xtick_2">
+     <g id="orbit_drift-line2d_2">
+      <g>
+       <use xlink:href="#orbit_drift-m6a1d891369" x="116.522944" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="orbit_drift-text_2">
+      
+      <g transform="translate(111.347944 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="orbit_drift-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#orbit_drift-LinLibertineO-30" />
+       <use xlink:href="#orbit_drift-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="orbit_drift-matplotlib.axis_2">
+    <g id="orbit_drift-ytick_1">
+     <g id="orbit_drift-line2d_3">
+      <defs>
+       <path id="orbit_drift-m4dfe4a9485" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#orbit_drift-m4dfe4a9485" x="40.160312" y="129.624632" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="orbit_drift-text_3">
+      
+      <g transform="translate(18.360312 132.765491) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="orbit_drift-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#orbit_drift-LinLibertineO-2212" />
+       <use xlink:href="#orbit_drift-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-38" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="orbit_drift-ytick_2">
+     <g id="orbit_drift-line2d_4">
+      <g>
+       <use xlink:href="#orbit_drift-m4dfe4a9485" x="40.160312" y="94.716" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="orbit_drift-text_4">
+      
+      <g transform="translate(23.310312 97.856859) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#orbit_drift-LinLibertineO-30" />
+       <use xlink:href="#orbit_drift-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="orbit_drift-ytick_3">
+     <g id="orbit_drift-line2d_5">
+      <g>
+       <use xlink:href="#orbit_drift-m4dfe4a9485" x="40.160312" y="59.807368" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="orbit_drift-text_5">
+      
+      <g transform="translate(23.310312 62.948228) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#orbit_drift-LinLibertineO-30" />
+       <use xlink:href="#orbit_drift-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="orbit_drift-text_6">
+     
+     <g transform="translate(11.960312 98.916) rotate(-90) scale(0.1 -0.1)" fill="#1c1c1c">
+      <defs>
+       <path id="orbit_drift-LinLibertineOI-71" d="M 2592 2112  C 2592 2010 2470 1510 2349 1152  C 2202 736 1638 205 1402 205  C 1146 205 1056 653 1056 1011  C 1056 1779 1549 2579 2202 2579  C 2432 2579 2592 2374 2592 2112  z M 1888 -1030  C 1843 -1210 1754 -1286 1549 -1318  L 1427 -1338  C 1395 -1344 1363 -1350 1363 -1389  L 1363 -1510  L 1376 -1523  C 1376 -1523 1818 -1491 2048 -1491  C 2298 -1491 2733 -1504 2733 -1504  L 2746 -1491  L 2746 -1363  C 2746 -1331 2733 -1318 2707 -1312  L 2586 -1293  C 2483 -1280 2323 -1248 2374 -1030  L 3232 2694  C 3238 2720 3245 2758 3245 2790  C 3245 2842 3194 2854 3174 2854  C 3130 2854 3046 2829 2976 2733  L 2790 2470  C 2643 2675 2438 2810 2176 2810  C 1498 2810 518 2042 518 941  C 518 461 666 -64 1267 -64  C 1581 -64 1894 90 2291 640  L 2310 634  L 1888 -1030  z " transform="scale(0.015625)" />
+       <path id="orbit_drift-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#orbit_drift-LinLibertineOI-71" transform="translate(0 0.40625)" />
+      <use xlink:href="#orbit_drift-LinLibertineO-32" transform="translate(49.099991 -12.765625) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="orbit_drift-line2d_6">
+    <path d="M 133.97726 94.716  L 132.707484 86.35639  L 129.327693 79.039971  L 124.690382 73.195083  L 119.491184 68.752242  L 114.142726 65.475857  L 108.861159 63.13094  L 103.753875 61.526535  L 98.871692 60.516069  L 94.236289 59.988187  L 89.854292 59.85769  L 85.724594 60.058519  L 81.842211 60.538666  L 78.200358 61.256547  L 74.791579 62.178418  L 71.608354 63.276515  L 68.643432 64.527692  L 65.889991 65.912418  L 63.341721 67.414024  L 60.992847 69.018124  L 58.838131 70.712179  L 56.872852 72.485147  L 55.092786 74.327211  L 53.494179 76.229557  L 52.073716 78.1842  L 50.828506 80.183834  L 49.75605 82.221714  L 48.854225 84.29155  L 48.121268 86.387419  L 47.555759 88.503692  L 47.15661 90.634962  L 46.923057 92.775981  L 46.854652 94.921606  L 46.95126 97.066744  L 47.213061 99.206297  L 47.640545 101.335108  L 48.234521 103.447909  L 48.996123 105.53926  L 49.926818 107.603488  L 51.028419 109.634617  L 52.303099 111.626289  L 53.753409 113.571676  L 55.3823 115.46337  L 57.193143 117.293263  L 59.189755 119.052392  L 61.376427 120.730759  L 63.757947 122.317101  L 66.339624 123.798608  L 69.127299 125.160563  L 72.12735 126.385882  L 75.346649 127.454513  L 78.79248 128.342652  L 82.47235 129.021689  L 86.393622 129.456778  L 90.562845 129.604887  L 94.984505 129.412065  L 99.658743 128.80963  L 104.577079 127.708804  L 109.71431 125.993371  L 115.012858 123.510396  L 120.35233 120.061609  L 125.49219 115.407406  L 129.979248 109.323233  L 133.074529 101.794564  L 133.944494 93.356084  " clip-path="url(#orbit_drift-p82fb17dd93)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="orbit_drift-line2d_7">
+    <path d="M 133.944494 93.356084  L 132.286481 85.107234  L 128.644178 78.016197  L 123.872956 72.410892  L 118.622986 68.176652  L 113.269225 65.071032  L 108.005932 62.864541  L 102.928942 61.373371  L 98.083078 60.456936  L 93.486887 60.008395  L 89.145352 59.945853  L 85.056498 60.205667  L 81.214902 60.73761  L 77.61357 61.501425  L 74.244965 62.464376  L 71.10156 63.599466  L 68.176134 64.884146  L 65.461918 66.299352  L 62.952667 67.828783  L 60.642675 69.458349  L 58.526775 71.175744  L 56.600316 72.970114  L 54.859143 74.83179  L 53.29957 76.75208  L 51.918349 78.72309  L 50.712652 80.737589  L 49.680045 82.788882  L 48.81847 84.870717  L 48.126225 86.977195  L 47.601955 89.102692  L 47.244635 91.241797  L 47.053567 93.389245  L 47.028371 95.539864  L 47.168983 97.688516  L 47.475652 99.830045  L 47.948946 101.959225  L 48.589755 104.070698  L 49.399297 106.158919  L 50.379129 108.218087  L 51.53116 110.242076  L 52.857668 112.22435  L 54.361313 114.157867  L 56.045167 116.034972  L 57.912726 117.847256  L 59.967947 119.585402  L 62.215263 121.238982  L 64.659617 122.796216  L 67.306476 124.243663  L 70.161839 125.565833  L 73.23223 126.744678  L 76.524648 127.758944  L 80.046444 128.583297  L 83.805089 129.18716  L 87.807716 129.533129  L 92.060292 129.57479  L 96.566085 129.253664  L 101.322831 128.494929  L 106.317441 127.201443  L 111.51588 125.245699  L 116.843565 122.460272  L 122.147419 118.631338  L 127.126647 113.51381  L 131.234088 106.923181  L 133.654155 98.993279  L 133.653392 90.486135  " clip-path="url(#orbit_drift-p82fb17dd93)" fill="none" stroke-dasharray="7.5,3" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.5" />
+    <defs>
+     <path id="orbit_drift-mf735fc58cf" d="M -1.8 1.8  L 1.8 1.8  L 1.8 -1.8  L -1.8 -1.8  z " stroke-width="0.9" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#orbit_drift-p82fb17dd93)">
+     <use xlink:href="#orbit_drift-mf735fc58cf" x="133.653392" y="90.486135" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="orbit_drift-line2d_8">
+    <defs>
+     <path id="orbit_drift-m9d8b18602e" d="M -4 0  L 4 0  M 0 4  L 0 -4  " stroke-width="1.5" />
+    </defs>
+    <g clip-path="url(#orbit_drift-p82fb17dd93)">
+     <use xlink:href="#orbit_drift-m9d8b18602e" x="116.522944" y="94.716" fill="#b66a19" stroke="#b66a19" stroke-width="1.5" />
+    </g>
+   </g>
+   <g id="orbit_drift-patch_3">
+    <path d="M 40.160312 136.17  L 40.160312 53.262  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="orbit_drift-patch_4">
+    <path d="M 40.160312 136.17  L 140.958986 136.17  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="orbit_drift-text_7">
+    
+    <g transform="translate(72.940977 48.262) scale(0.105 -0.105)" fill="#1c1c1c">
+     <defs>
+      <path id="orbit_drift-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+      <path id="orbit_drift-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+      <path id="orbit_drift-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+      <path id="orbit_drift-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+      <path id="orbit_drift-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+      <path id="orbit_drift-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+      <path id="orbit_drift-LinLibertineO-20" transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#orbit_drift-LinLibertineO-50" />
+     <use xlink:href="#orbit_drift-LinLibertineO-65" transform="translate(54.099991 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-72" transform="translate(98.799988 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-69" transform="translate(135.999985 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-6f" transform="translate(163.099976 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-64" transform="translate(213.499969 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-20" transform="translate(264.09996 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-32" transform="translate(289.099945 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="orbit_drift-axes_2">
+   <g id="orbit_drift-patch_5">
+    <path d="M 171.721884 136.17  L 272.520558 136.17  L 272.520558 53.262  L 171.721884 53.262  L 171.721884 136.17  z " fill="none" />
+   </g>
+   <g id="orbit_drift-matplotlib.axis_3">
+    <g id="orbit_drift-xtick_3">
+     <g id="orbit_drift-line2d_9">
+      <g>
+       <use xlink:href="#orbit_drift-m6a1d891369" x="182.630831" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="orbit_drift-text_8">
+      
+      <g transform="translate(174.980831 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#orbit_drift-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="orbit_drift-xtick_4">
+     <g id="orbit_drift-line2d_10">
+      <g>
+       <use xlink:href="#orbit_drift-m6a1d891369" x="248.084516" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="orbit_drift-text_9">
+      
+      <g transform="translate(242.909516 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#orbit_drift-LinLibertineO-30" />
+       <use xlink:href="#orbit_drift-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="orbit_drift-matplotlib.axis_4">
+    <g id="orbit_drift-ytick_4">
+     <g id="orbit_drift-line2d_11">
+      <g>
+       <use xlink:href="#orbit_drift-m4dfe4a9485" x="171.721884" y="129.624632" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="orbit_drift-ytick_5">
+     <g id="orbit_drift-line2d_12">
+      <g>
+       <use xlink:href="#orbit_drift-m4dfe4a9485" x="171.721884" y="94.716" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="orbit_drift-ytick_6">
+     <g id="orbit_drift-line2d_13">
+      <g>
+       <use xlink:href="#orbit_drift-m4dfe4a9485" x="171.721884" y="59.807368" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="orbit_drift-line2d_14">
+    <path d="M 265.538831 94.716  L 264.269056 86.35639  L 260.889264 79.039971  L 256.251954 73.195083  L 251.052755 68.752242  L 245.704297 65.475857  L 240.42273 63.13094  L 235.315446 61.526535  L 230.433264 60.516069  L 225.79786 59.988187  L 221.415864 59.85769  L 217.286166 60.058519  L 213.403782 60.538666  L 209.761929 61.256547  L 206.35315 62.178418  L 203.169926 63.276515  L 200.205004 64.527692  L 197.451563 65.912418  L 194.903292 67.414024  L 192.554418 69.018124  L 190.399702 70.712179  L 188.434423 72.485147  L 186.654358 74.327211  L 185.05575 76.229557  L 183.635288 78.1842  L 182.390078 80.183834  L 181.317621 82.221714  L 180.415797 84.29155  L 179.68284 86.387419  L 179.117331 88.503692  L 178.718182 90.634962  L 178.484628 92.775981  L 178.416223 94.921606  L 178.512832 97.066744  L 178.774632 99.206297  L 179.202116 101.335108  L 179.796093 103.447909  L 180.557695 105.53926  L 181.48839 107.603488  L 182.589991 109.634617  L 183.86467 111.626289  L 185.314981 113.571676  L 186.943872 115.46337  L 188.754714 117.293263  L 190.751327 119.052392  L 192.937999 120.730759  L 195.319519 122.317101  L 197.901195 123.798608  L 200.688871 125.160563  L 203.688921 126.385882  L 206.90822 127.454513  L 210.354052 128.342652  L 214.033922 129.021689  L 217.955194 129.456778  L 222.124416 129.604887  L 226.546077 129.412065  L 231.220315 128.80963  L 236.138651 127.708804  L 241.275882 125.993371  L 246.574429 123.510396  L 251.913901 120.061609  L 257.053761 115.407406  L 261.54082 109.323233  L 264.636101 101.794564  L 265.506065 93.356084  " clip-path="url(#orbit_drift-p4ff156ebd3)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="orbit_drift-line2d_15">
+    <path d="M 190.651584 112.268675  L 192.134311 114.38864  L 193.831856 116.433005  L 195.747146 118.390119  L 197.883602 120.247083  L 200.24513 121.98944  L 202.83611 123.600808  L 205.661352 125.062402  L 208.726014 126.352433  L 212.035447 127.445314  L 215.594927 128.310624  L 219.409184 128.911713  L 223.48158 129.203826  L 227.812688 129.131524  L 232.397777 128.625154  L 237.222307 127.596018  L 242.253699 125.929988  L 247.426035 123.479899  L 252.611438 120.059517  L 257.568311 115.450092  L 261.86063 109.453361  L 264.793138 102.062081  L 265.561882 93.76291  L 263.80427 85.603719  L 259.98082 78.598537  L 254.951851 73.156773  L 249.422241 69.194102  L 243.811904 66.457319  L 238.339226 64.694274  L 233.110146 63.699809  L 228.172249 63.316427  L 223.543407 63.424564  L 219.226485 63.932851  L 215.216918 64.770523  L 211.506668 65.881913  L 208.086302 67.222521  L 204.946104 68.75621  L 202.076643 70.453195  L 199.469066 72.28857  L 197.115233 74.241218  L 195.007758 76.293  L 193.140015 78.428126  L 191.506111 80.632678  L 190.100857 82.894229  L 188.919725 85.201543  L 187.958819 87.544324  L 187.214832 89.913022  L 186.685022 92.29865  L 186.367184 94.692646  L 186.259627 97.086735  L 186.361157 99.472814  L 186.671066 101.842831  L 187.189122 104.188685  L 187.915562 106.502106  L 188.851093 108.774543  L 189.996893 110.997038  L 191.354617 113.160088  L 192.926396 115.253483  L 194.714854 117.266124  L 196.723102 119.185801  L 198.954748 120.998923  L 201.413878 122.690193  L 204.105038 124.242187  L 207.033168 125.634828  L 210.203497 126.84471  " clip-path="url(#orbit_drift-p4ff156ebd3)" fill="none" stroke-dasharray="7.5,3" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.5" />
+    <g clip-path="url(#orbit_drift-p4ff156ebd3)">
+     <use xlink:href="#orbit_drift-mf735fc58cf" x="210.203497" y="126.84471" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="orbit_drift-line2d_16">
+    <g clip-path="url(#orbit_drift-p4ff156ebd3)">
+     <use xlink:href="#orbit_drift-m9d8b18602e" x="248.084516" y="94.716" fill="#b66a19" stroke="#b66a19" stroke-width="1.5" />
+    </g>
+   </g>
+   <g id="orbit_drift-patch_6">
+    <path d="M 171.721884 136.17  L 171.721884 53.262  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="orbit_drift-patch_7">
+    <path d="M 171.721884 136.17  L 272.520558 136.17  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="orbit_drift-text_10">
+    
+    <g transform="translate(202.061299 48.262) scale(0.105 -0.105)" fill="#1c1c1c">
+     <use xlink:href="#orbit_drift-LinLibertineO-50" />
+     <use xlink:href="#orbit_drift-LinLibertineO-65" transform="translate(54.099991 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-72" transform="translate(98.799988 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-69" transform="translate(135.999985 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-6f" transform="translate(163.099976 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-64" transform="translate(213.499969 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-20" transform="translate(264.09996 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-35" transform="translate(289.099945 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-30" transform="translate(335.59993 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="orbit_drift-axes_3">
+   <g id="orbit_drift-patch_8">
+    <path d="M 303.283455 136.17  L 404.082129 136.17  L 404.082129 53.262  L 303.283455 53.262  L 303.283455 136.17  z " fill="none" />
+   </g>
+   <g id="orbit_drift-matplotlib.axis_5">
+    <g id="orbit_drift-xtick_5">
+     <g id="orbit_drift-line2d_17">
+      <g>
+       <use xlink:href="#orbit_drift-m6a1d891369" x="314.192403" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="orbit_drift-text_11">
+      
+      <g transform="translate(306.542403 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#orbit_drift-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="orbit_drift-xtick_6">
+     <g id="orbit_drift-line2d_18">
+      <g>
+       <use xlink:href="#orbit_drift-m6a1d891369" x="379.646087" y="136.17" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="orbit_drift-text_12">
+      
+      <g transform="translate(374.471087 148.951719) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#orbit_drift-LinLibertineO-30" />
+       <use xlink:href="#orbit_drift-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#orbit_drift-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="orbit_drift-matplotlib.axis_6">
+    <g id="orbit_drift-ytick_7">
+     <g id="orbit_drift-line2d_19">
+      <g>
+       <use xlink:href="#orbit_drift-m4dfe4a9485" x="303.283455" y="129.624632" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="orbit_drift-ytick_8">
+     <g id="orbit_drift-line2d_20">
+      <g>
+       <use xlink:href="#orbit_drift-m4dfe4a9485" x="303.283455" y="94.716" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="orbit_drift-ytick_9">
+     <g id="orbit_drift-line2d_21">
+      <g>
+       <use xlink:href="#orbit_drift-m4dfe4a9485" x="303.283455" y="59.807368" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="orbit_drift-line2d_22">
+    <path d="M 397.100403 94.716  L 395.830627 86.35639  L 392.450836 79.039971  L 387.813525 73.195083  L 382.614327 68.752242  L 377.265869 65.475857  L 371.984302 63.13094  L 366.877017 61.526535  L 361.994835 60.516069  L 357.359431 59.988187  L 352.977435 59.85769  L 348.847737 60.058519  L 344.965353 60.538666  L 341.323501 61.256547  L 337.914721 62.178418  L 334.731497 63.276515  L 331.766575 64.527692  L 329.013134 65.912418  L 326.464863 67.414024  L 324.11599 69.018124  L 321.961273 70.712179  L 319.995995 72.485147  L 318.215929 74.327211  L 316.617321 76.229557  L 315.196859 78.1842  L 313.951649 80.183834  L 312.879193 82.221714  L 311.977368 84.29155  L 311.244411 86.387419  L 310.678902 88.503692  L 310.279753 90.634962  L 310.0462 92.775981  L 309.977795 94.921606  L 310.074403 97.066744  L 310.336204 99.206297  L 310.763688 101.335108  L 311.357664 103.447909  L 312.119266 105.53926  L 313.049961 107.603488  L 314.151562 109.634617  L 315.426242 111.626289  L 316.876552 113.571676  L 318.505443 115.46337  L 320.316286 117.293263  L 322.312898 119.052392  L 324.49957 120.730759  L 326.88109 122.317101  L 329.462766 123.798608  L 332.250442 125.160563  L 335.250492 126.385882  L 338.469792 127.454513  L 341.915623 128.342652  L 345.595493 129.021689  L 349.516765 129.456778  L 353.685988 129.604887  L 358.107648 129.412065  L 362.781886 128.80963  L 367.700222 127.708804  L 372.837453 125.993371  L 378.136001 123.510396  L 383.475473 120.061609  L 388.615333 115.407406  L 393.102391 109.323233  L 396.197672 101.794564  L 397.067636 93.356084  " clip-path="url(#orbit_drift-pd048f2d517)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="orbit_drift-line2d_23">
+    <path d="M 332.657901 79.664121  L 330.710289 82.142643  L 329.066596 84.699457  L 327.718463 87.314961  L 326.65857 89.971668  L 325.88058 92.653708  L 325.379077 95.346424  L 325.149517 98.036029  L 325.188169 100.709326  L 325.492077 103.353445  L 326.059009 105.95561  L 326.887431 108.50291  L 327.976464 110.98207  L 329.325863 113.379209  L 330.935972 115.679573  L 332.807695 117.867237  L 334.942439 119.924752  L 337.342045 121.832721  L 340.008676 123.569278  L 342.94466 125.109435  L 346.152219 126.424242  L 349.633063 127.479713  L 353.387716 128.235392  L 357.414425 128.642471  L 361.707339 128.641261  L 366.253435 128.157814  L 371.02721 127.099506  L 375.981331 125.349574  L 381.029946 122.761493  L 386.018918 119.157043  L 390.675249 114.340563  L 394.535965 108.162985  L 396.909984 100.695103  L 397.05698 92.494807  L 394.703791 84.616611  L 390.357403 78.034719  L 384.889755 73.125942  L 379.013066 69.782216  L 373.152031 67.727053  L 367.524903 66.686989  L 362.233927 66.439506  L 357.321379 66.813804  L 352.799486 67.68031  L 348.665761 68.940088  L 344.910839 70.516555  L 341.522499 72.349437  L 338.487732 74.390474  L 335.793791 76.600344  L 333.42871 78.946455  L 331.381538 81.401329  L 329.642415 83.941407  L 328.202579 86.546147  L 327.054328 89.197328  L 326.190969 91.878507  L 325.606755 94.57458  L 325.296835 97.271427  L 325.25719 99.955602  L 325.484595 102.614071  L 325.976567 105.233963  L 326.731332 107.802339  L 327.747789 110.305966  L 329.025477 112.731068  L 330.564541 115.063078  L 332.365697 117.286337  L 334.430178 119.383757  " clip-path="url(#orbit_drift-pd048f2d517)" fill="none" stroke-dasharray="7.5,3" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.5" />
+    <g clip-path="url(#orbit_drift-pd048f2d517)">
+     <use xlink:href="#orbit_drift-mf735fc58cf" x="334.430178" y="119.383757" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="orbit_drift-line2d_24">
+    <g clip-path="url(#orbit_drift-pd048f2d517)">
+     <use xlink:href="#orbit_drift-m9d8b18602e" x="379.646087" y="94.716" fill="#b66a19" stroke="#b66a19" stroke-width="1.5" />
+    </g>
+   </g>
+   <g id="orbit_drift-patch_9">
+    <path d="M 303.283455 136.17  L 303.283455 53.262  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="orbit_drift-patch_10">
+    <path d="M 303.283455 136.17  L 404.082129 136.17  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="orbit_drift-text_13">
+    
+    <g transform="translate(331.18162 48.262) scale(0.105 -0.105)" fill="#1c1c1c">
+     <use xlink:href="#orbit_drift-LinLibertineO-50" />
+     <use xlink:href="#orbit_drift-LinLibertineO-65" transform="translate(54.099991 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-72" transform="translate(98.799988 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-69" transform="translate(135.999985 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-6f" transform="translate(163.099976 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-64" transform="translate(213.499969 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-20" transform="translate(264.09996 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-31" transform="translate(289.099945 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-30" transform="translate(335.59993 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-30" transform="translate(382.099915 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="orbit_drift-text_14">
+   
+   <g transform="translate(179.119221 170.994) scale(0.1 -0.1)" fill="#1c1c1c">
+    <defs>
+     <path id="orbit_drift-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+     <path id="orbit_drift-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+     <path id="orbit_drift-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#orbit_drift-LinLibertineO-50" transform="translate(0 0.796875)" />
+    <use xlink:href="#orbit_drift-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+    <use xlink:href="#orbit_drift-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+    <use xlink:href="#orbit_drift-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+    <use xlink:href="#orbit_drift-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+    <use xlink:href="#orbit_drift-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+    <use xlink:href="#orbit_drift-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+    <use xlink:href="#orbit_drift-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+    <use xlink:href="#orbit_drift-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+    <use xlink:href="#orbit_drift-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+    <use xlink:href="#orbit_drift-LinLibertineOI-71" transform="translate(383.899902 0.796875)" />
+    <use xlink:href="#orbit_drift-LinLibertineO-31" transform="translate(432.999893 -12.375) scale(0.7)" />
+   </g>
+  </g>
+  <g id="orbit_drift-legend_1">
+   <g id="orbit_drift-line2d_25">
+    <path d="M 126.144346 6.75  L 136.944346 6.75  L 147.744346 6.75  " fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="orbit_drift-text_15">
+    
+    <g transform="translate(153.144346 9.9) scale(0.09 -0.09)" fill="#1c1c1c">
+     <defs>
+      <path id="orbit_drift-LinLibertineO-46" d="M 1811 2067  C 2355 2067 2374 1920 2394 1632  C 2432 1594 2566 1594 2605 1632  C 2598 1792 2592 1971 2592 2195  C 2592 2406 2598 2579 2605 2746  C 2566 2784 2432 2784 2394 2746  C 2374 2394 2355 2310 1811 2310  L 1216 2310  L 1216 3462  C 1216 3808 1293 3872 1574 3872  L 1862 3872  C 2541 3872 2701 3616 2842 3174  C 2918 3174 2989 3187 3040 3206  C 3002 3469 2906 4083 2899 4134  C 2893 4147 2886 4154 2874 4154  C 2758 4128 2733 4128 2573 4128  L 941 4128  C 736 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 339 -6 659 0 947 0  C 1235 0 1549 -6 1773 -13  C 1811 26 1811 160 1773 198  C 1325 218 1216 250 1216 781  L 1216 2067  L 1811 2067  z " transform="scale(0.015625)" />
+      <path id="orbit_drift-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#orbit_drift-LinLibertineO-46" />
+     <use xlink:href="#orbit_drift-LinLibertineO-69" transform="translate(48.499985 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-72" transform="translate(75.599976 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-73" transform="translate(112.799973 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-74" transform="translate(151.799957 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-20" transform="translate(183.399948 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-70" transform="translate(208.399933 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-65" transform="translate(260.299927 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-72" transform="translate(304.999924 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-69" transform="translate(342.199921 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-6f" transform="translate(369.299911 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-64" transform="translate(419.699905 0)" />
+    </g>
+   </g>
+   <g id="orbit_drift-line2d_26">
+    <path d="M 208.071065 6.75  L 218.871065 6.75  L 229.671065 6.75  " fill="none" stroke-dasharray="7.5,3" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.5" />
+    <g>
+     <use xlink:href="#orbit_drift-mf735fc58cf" x="218.871065" y="6.75" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="orbit_drift-text_16">
+    
+    <g transform="translate(235.071065 9.9) scale(0.09 -0.09)" fill="#1c1c1c">
+     <defs>
+      <path id="orbit_drift-LinLibertineO-4c" d="M 954 0  L 2310 0  C 2490 0 3078 -13 3078 -13  C 3142 307 3206 723 3245 1056  C 3181 1082 3110 1094 3034 1088  C 2906 627 2669 250 1990 250  L 1587 250  C 1338 250 1222 371 1222 698  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1491 4134 1190 4128 947 4128  C 710 4128 416 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 736 0 954 0  z " transform="scale(0.015625)" />
+      <path id="orbit_drift-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#orbit_drift-LinLibertineO-4c" />
+     <use xlink:href="#orbit_drift-LinLibertineO-61" transform="translate(52.799988 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-74" transform="translate(98.499985 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-65" transform="translate(130.099976 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-73" transform="translate(174.799973 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-74" transform="translate(213.799957 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-20" transform="translate(245.399948 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-70" transform="translate(270.399933 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-65" transform="translate(322.299927 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-72" transform="translate(366.999924 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-69" transform="translate(404.199921 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-6f" transform="translate(431.299911 0)" />
+     <use xlink:href="#orbit_drift-LinLibertineO-64" transform="translate(481.699905 0)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="orbit_drift-p82fb17dd93">
+   <rect x="40.160312" y="53.262" width="100.798674" height="82.908" />
+  </clipPath>
+  <clipPath id="orbit_drift-p4ff156ebd3">
+   <rect x="171.721884" y="53.262" width="100.798674" height="82.908" />
+  </clipPath>
+  <clipPath id="orbit_drift-pd048f2d517">
+   <rect x="303.283455" y="53.262" width="100.798674" height="82.908" />
+  </clipPath>
+ </defs>
+</svg>

@@ -13,9 +13,9 @@ Start the Kepler problem at closest approach with eccentricity `e = 0.6` and uni
 
 The example helper builds a [`PartitionedProblem`](@ref) with its default setting `mixed = false`. Take 64 equal steps per exact period `2π`. The largest relative energy errors over 100 periods are `7.543 × 10⁻²` for [`StormerVerlet`](@ref) ([Hairer2003](@cite), p. 401), `6.795 × 10⁻³` for [`Yoshida4`](@ref) ([Yoshida1990](@cite), Eq. (4.6)) and `1.359 × 10⁻⁶` for [`BlanesMoan6`](@ref) ([Blanes2002](@cite), Table 2). All three return below a tenth of their first peak in the second half of the run. The angular momentum errors stay below `10⁻¹²`. See [symplectic-splittings](@manual) and [Hairer2002](@cite), Theorem IX.8.1, for the role of small fixed steps.
 
-[The left panel shows the peak relative energy error in each exact Kepler period. The RK4 error grows past the Verlet band while the Yoshida, Blanes–Moan (BM) and two-stage Gauss bands stay lower. The right panel shows the original Allen–Cahn energy at every step of length 0.4. All four curves descend, even though the methods control different energies.](@drawing:tut_geometric)
-
 [tut_geometric-1](@example)
+
+[The first classical RK4 orbit starts at closest approach to the force centre marked by a cross. Circles mark every fourth step. Their spacing shrinks as the body slows near the far end of the ellipse.](@drawing:orbit_speed)
 
 ## Step 2: Test the step when position and momentum couple
 
@@ -27,6 +27,8 @@ Measure the largest entry in absolute value of `DᵀJD − J`, where `D` is the 
 
 [tut_geometric-2](@example)
 
+[Each dashed path covers the latest 64 classical RK4 steps, one exact period. The square marks the endpoint. The orbit contracts as the energy falls by more than a fifth of its initial magnitude.](@animation:orbit_drift)
+
 ## Step 3: Expose two ways to lose the energy law
 
 Consider the Allen–Cahn equation of [Celledoni2012](@cite), Example 8, here on a periodic ring of 16 sites with unit spacing. Set `(Lu)ⱼ = 4(2uⱼ − uⱼ₋₁ − uⱼ₊₁)` and `F(x) = (x² − 1)²/4`. The field follows `u′ = −Lu + u − u³` and dissipates `E(u) = uᵀLu/2 + ∑ⱼ F(uⱼ)`. The alternating part of the initial data sees a diffusion rate of `−16`. At `h = 0.4` the largest absolute field value under RK4 jumps to `92.68` and then `6.394 × 10¹³¹`.
@@ -37,13 +39,15 @@ Switch to the unit oscillator `q′ = p`, `p′ = −q` from `(1, 0)`. With two 
 
 [tut_geometric-3](@example)
 
+[The left panel shows the peak relative energy error in each exact Kepler period. The RK4 error grows past the Verlet band while the Yoshida, Blanes–Moan (BM) and two-stage Gauss bands stay lower. The right panel shows the original Allen–Cahn energy at every step of length 0.4. All four curves descend, even though the methods control different energies.](@drawing:tut_geometric)
+
 ## Step 4: Check local transport and recover the physical energy
 
 For the sine-Gordon equation `uₜₜ − uₓₓ = −sin(u)`, use `z = (u, uₜ, uₓ)` in [`MultiSymplecticProblem`](@ref), with the spatial sign convention explained in [multisymplectic-box](@manual) and [Moore2003a](@cite), p. 400. Set the initial slope of the cosine with the box wavenumber `2 tan(Δx/2)/Δx` ([Frank2006](@cite), Eq. (3.6)). This makes its edge average equal the difference quotient of the displacement.
 
-Advance [`PreissmannBox`](@ref) on nine periodic nodes. Then advance two variations, a uniform displacement and a cosine velocity, replacing the sine by its derivative at each cell centre times the displacement variation. The diagnostic [`multisymplectic_residual`](@ref) adds the time change of oriented area to its outward spatial flux per unit length. The law of Bridges and Reich ([Bridges2001](@cite), Theorem 1) predicts zero. The largest measured cell defect is `1.51 × 10⁻¹⁵`.
+Advance [`PreissmannBox`](@ref) on nine periodic nodes. Then advance two variations, a uniform displacement and a cosine velocity, replacing the sine by its derivative at each cell centre times the displacement variation. The diagnostic [`multisymplectic_residual`](@ref) adds the time change of oriented area to its outward spatial flux per unit length. The law of Bridges and Reich ([Bridges2001](@cite), Theorem 1) predicts zero. The largest measured cell defect stays below `10⁻¹³`.
 
-Return to Allen–Cahn. The largest gap `|Q − E|` falls from `1.600` to below `10⁻¹³` with relaxation. For a skew mobility there may be no freedom to correct the scalar. On the oscillator with `E = (q² + p²)/2 + (q⁴ + p⁴)/4` both scalar methods keep `Q` near `0.75` yet reach the same gap of `1.536 × 10⁻²`. The average vector field method (AVF) integrates the cubic gradient exactly along each chord ([Celledoni2012](@cite), Theorem 1). Its maximum physical energy error over 100 steps of length `0.1` is `1.44 × 10⁻¹⁵`.
+Return to Allen–Cahn. The largest gap `|Q − E|` falls from `1.600` to below `10⁻¹³` with relaxation. For a skew mobility there may be no freedom to correct the scalar. On the oscillator with `E = (q² + p²)/2 + (q⁴ + p⁴)/4` both scalar methods keep `Q` near `0.75` yet reach the same gap of `1.536 × 10⁻²`. The average vector field method (AVF) integrates the cubic gradient exactly along each chord ([Celledoni2012](@cite), Theorem 1). Its maximum physical energy error over 100 steps of length `0.1` stays below `10⁻¹³`.
 
 [tut_geometric-4](@example)
 

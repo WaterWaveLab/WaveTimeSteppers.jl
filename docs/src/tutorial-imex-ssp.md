@@ -13,6 +13,8 @@ Run the five blocks in order in one Julia session. From the package root, the co
 
 A strong-stability-preserving (SSP) method builds stages from convex combinations of forward Euler updates ([Gottlieb2001](@cite), Lemma 2.1). If the Euler limit is `h_FE`, the guarantee extends to `0 ⩽ h ⩽ C h_FE`. The method [`SSPRK33`](@ref) of [Shu1988a](@cite) has `C = 1`. The ten stages of [`SSPRK104`](@ref) give `C = 6` ([Ketcheson2008](@cite), Pseudocode 3, and [Ketcheson2009](@cite), Section 6.4). At `h = 1` even [`ClassicalRK4`](@ref) ([Hairer1993a](@cite), Table 1.2) keeps every cell nonnegative. All three conserve mass. See [ssp-methods](@manual).
 
+[A unit pulse spreads to the right in one SSPRK104 step of length one. Adding the eight cell masses still gives one.](@drawing:pulse_cells)
+
 Now exchange mass between two cells at rate `500` in each direction. Their sum stays at one and their difference decays as `exp(−1000t)`. A shifted solve `(I − αA)u = b` keeps the sum of `b` and divides its difference by `1 + 1000α`. This gives an independent way to check [`MatrixLinear`](@ref) against [`OperatorLinear`](@ref). After eight steps of length `1/16`, both representations agree within `10⁻¹²` for the implicit–explicit (IMEX) methods [`IMEXARS443`](@ref) of [Ascher1997](@cite) and [`IMEXSBDF`](@ref)`(4)` of [Ascher1995](@cite). See [matrix-operator-linear](@manual).
 
 [tut_imex_ssp-1](@example)
@@ -38,6 +40,8 @@ Next take a free wave `u′ = iωu`. Its exact gain is one. Let `x₁` be the sm
 Finally, [`ETDRK43`](@ref) needs exponential and `φ` functions ([Cox2002](@cite)). A shifted matrix solve alone cannot supply them. The constructor raises `ArgumentError` and lists methods that accept the matrix.
 
 [tut_imex_ssp-3](@example)
+
+[Each trial starts with the same unit pulse and takes one step. As the step grows past one, classical RK4 drives the fourth cell below zero while conserving total mass. All eight SSPRK104 values remain nonnegative.](@animation:pulse_sign)
 
 ## Step 4: Recover stability and check the phase
 

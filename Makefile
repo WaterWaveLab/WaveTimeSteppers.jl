@@ -5,6 +5,7 @@ PYTHON ?= python3
 export JULIA_LOAD_PATH := @:$(CURDIR)/test:@stdlib
 export OMP_NUM_THREADS = 1
 export OPENBLAS_NUM_THREADS = 1
+export MKL_NUM_THREADS = 1
 export JULIA_NUM_THREADS = 1
 export RAYON_NUM_THREADS = 1
 PAGES = index tutorial-phase tutorial-hidden tutorial-longrun tutorial-stochastic-precision tutorial-imex-ssp tutorial-geometric tutorial-lie-highorder equation models choose run estimate formulas imex-ssp geometric lie-group high-order problems reference methods
@@ -35,3 +36,5 @@ weeks:
 figures:
 	$(JULIA) --startup-file=no -O0 --project=. docs/default.jl >docs/data/default.txt
 	$(PYTHON) -B docs/plots/build.py
+	$(JULIA) --startup-file=no -O1 --project=. docs/plots/trajectories.jl
+	$(PYTHON) -B docs/plots/tutorials.py

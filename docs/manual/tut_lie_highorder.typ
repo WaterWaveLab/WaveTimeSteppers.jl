@@ -1,6 +1,6 @@
 // Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
 == Tutorial 7: Which error should decide the time step? <tutorial-lie-highorder>
-#import "/WaterWaveDocs/manual.typ": name, example, drawing
+#import "/WaterWaveDocs/manual.typ": name, example, drawing, animation
 
 A rotating body can keep its shape and point the wrong way. A wave can keep its norm and arrive out of phase. We shall check the geometry first, then measure the error against exact solutions. The same distinction matters when several processors share the time interval. Agreement between successive calculations can hide a substantial error.
 
@@ -12,7 +12,7 @@ The generator is skew, so differentiating $Q^⊤ Q$ gives zero. Starting from th
 
 #example("tut_lie_highorder-1")
 
-#drawing("tut_lie_highorder", placement:top, width:98%, caption:[At left, classical RK4 loses orthogonality over sixteen steps. The defects of both RKMK4 rotations and both Lagrangian frames stay below $10^(-14)$. The frame updates are `StiefelRKMK4` and second-order `StiefelCayley`. At right, the largest Parareal update across twelve intervals falls below the dotted tolerance of $10^(-14)$ after three iterations for $ω=1$ and five for $ω=3$.]) <fig-tut_lie_highorder>
+#drawing("body_axes", placement:none, width:98%, caption:[The body rotates under a fixed angular momentum in space. Its three components in the moving axes change, yet their squared sum stays at six to roundoff with the exponential RKMK4 update.]) <fig-body_axes>
 
 *Step 2. Check the wave itself and follow a growing frame.* Use #name("LinearNonautonomousProblem") for a two-mode Schrödinger equation $y'=A(t)y$ with a skew-Hermitian generator #cite(<Blanes2009>, supplement:[Section 6.1], form:"normal"). Differentiate $y(t)=(e^(-i t) cos t, e^(i t) sin t)^⊤$ to check the two rows below. All four methods keep the norm within $10^(-14)$ of one at $h=1\/16$. Yet the vector error ranges from $1.27 times 10^(-3)$ for #name("Magnus2") to $8.54 times 10^(-10)$ for #name("Magnus6"). The two exponentials of #name("CommutatorFree4") give $1.82 times 10^(-7)$ against $1.81 times 10^(-6)$ for #name("Magnus4") on this wave #cite(<Blanes2000>, form:"normal") #cite(<Blanes2006>, form:"normal") (@magnus-methods).
 
@@ -21,6 +21,8 @@ Now suppose we need the expanding subspace and its growth. The first column of t
 The first three rows are positions and the last three are their conjugate momenta. A Lagrangian frame must have zero symplectic pairings #cite(<Chardard2011a>, form:"normal") #cite(<Chardard2015>, form:"normal"). With $J(q,p)=(p,-q)$, the frame defect is the larger of $norm(Q^⊤ Q-I)_2$ and $norm(Q^⊤ J Q)_2$ (@stiefel-methods).
 
 #example("tut_lie_highorder-2")
+
+#animation("mode_transfer", placement:none, width:98%, caption:[The exact squared amplitudes cross near time 0.79. Symbols mark the sixteen Magnus2 steps and the initial state. Both modes together carry unit norm, even when their phases are inaccurate. (Animated on the online tutorial page.)]) <fig-mode_transfer>
 
 *Step 3. Try two requests that cannot work.* The wave $u'=i u+e^(i t)+γ abs(u)^2 u$ starts from rest. The cubic term vanishes there, yet for $γ=1$ the forcing changes with the state. The linear superposition of #cite(<Gander2013>, form:"prose") would miss that interaction. The checks in #name("ParaExp") detect it and raise `ArgumentError`. A finite test cannot establish independence for an arbitrary force (@parallel-time).
 
@@ -41,6 +43,8 @@ Return to `Float64` and split the interval into twelve parts with #name("Pararea
 Finally set $γ=0$ in the wave equation. Multiplying by $e^(-i t)$ gives $(e^(-i t) u)'=1$, hence $u(t)=t e^(i t)$. The superposition in #name("paraexp!") now applies and gives an error of $1.15 times 10^(-11)$ at time one.
 
 #example("tut_lie_highorder-4")
+
+#drawing("tut_lie_highorder", placement:none, width:98%, caption:[At left, classical RK4 loses orthogonality over sixteen steps. The defects of both RKMK4 rotations and both Lagrangian frames stay below $10^(-14)$. The frame updates are `StiefelRKMK4` and second-order `StiefelCayley`. At right, the largest Parareal update across twelve intervals falls below the dotted tolerance of $10^(-14)$ after three iterations for $ω=1$ and five for $ω=3$.]) <fig-tut_lie_highorder>
 
 *Step 5. Reverse the body and check the parallel run.* Compare every boundary and every correction between serial and threaded fine solves. The two runs agree bit for bit here. Use deterministic, thread-safe forces when enabling `parallel = true`.
 
