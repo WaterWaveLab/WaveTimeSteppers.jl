@@ -9,7 +9,7 @@
     ETDHeun21()
 
 The exponential Heun method of order two: `a = exp(hL) u + h φ₁(hL) N(u, t)`, then
-`a + h φ₂(hL) (N(a, t + h) − N(u, t))` (Cox and Matthews 2002, Eqs. (20) and (22)).
+`a + h φ₂(hL) (N(a, t + h) − N(u, t))` ([Cox and Matthews (2002)](@cite:Cox2002), Eqs. (20) and (22)).
 Two evaluations of `N` in each step. The difference of the two results estimates
 the error.
 
@@ -44,9 +44,9 @@ struct ETDHeun21 <: TimeMethod end
 """
     ETDRK4()
 
-The exponential Runge–Kutta method of order four of Cox and Matthews (2002,
-Eqs. (26) to (29)). Equal steps, four evaluations of `N` in each. It suits strong
-damping and strong dispersion.
+The exponential Runge–Kutta method of order four of [Cox and Matthews (2002)](@cite:Cox2002),
+Eqs. (26) to (29). Equal steps, four evaluations of `N` in each. It suits strong
+damping and strong dispersion (see [Hochbruck and Ostermann (2010)](@cite:Hochbruck2010)).
 
 An undamped wave may grow a little. When a frequency shift `N = iαu` turns it by a
 tenth of a radian in each step, `hα = 0.1`, the height grows by up to 1.2 parts in a
@@ -79,7 +79,7 @@ struct ETDRK4 <: TimeMethod end
 """
     ETDRK43()
 
-The method [`ETDRK4`](@ref) with an error estimate, so that it chooses its steps
+The method [`ETDRK4`](@ref) of [Cox and Matthews (2002)](@cite:Cox2002) with an error estimate, so that it chooses its steps
 from a tolerance: order 4(3), five evaluations of `N` in each step, or four when
 the steps are equal. This is the method of [`evolve!`](@ref) for every problem
 with a linear part when none is named.
@@ -87,7 +87,7 @@ with a linear part when none is named.
 It serves waves of all kinds, slow or fast, free or bound to slower ones, damped or
 not. A finer grid can leave the number of evaluations unchanged when the new short
 waves stay weak and the linear part outgrows `N` for them, as on the travelling
-Korteweg–de Vries train. Each evaluation still costs more. A current left in `N`
+Korteweg–de Vries train ([Korteweg and de Vries (1895)](@cite:Korteweg1895)). Each evaluation still costs more. A current left in `N`
 can also increase the number of evaluations. Seas of free waves cost less with [`LawsonDP54`](@ref),
 and more so at tight tolerances. The help of the module says how to choose.
 
@@ -99,7 +99,7 @@ where `c = g/2` and `g = (1 + √5)/2` is the golden ratio:
 It integrates exactly, with the linear part, the parabola through the values of
 `N` at `t`, `t + h/2` and `t + ch`. With a rational `c` a wave could turn a whole
 number of times between any two of the stages and so hide its error from the
-estimate. With this irrational `c` no frequency does so.
+estimate. With this irrational `c` no frequency does so (compare [Zoto and Bowman (2023)](@cite:Zoto2023) on robust exponential pairs).
 
 A force that turns with a wave faster than the steps is averaged out. A damping of
 fast waves written in `N` is such a force. The estimate sees less and less of this
@@ -136,13 +136,14 @@ struct ETDRK43 <: TimeMethod end
 """
     DingKang43()
 
-The Cox and Matthews method [`ETDRK4`](@ref) with the third-order companion
-of Ding and Kang (2017, Table 4, p. 8), of order 4(3). The fifth evaluation of `N`
-is at the result itself and serves as the first of the next step. Once the run is
+The method [`ETDRK4`](@ref) of [Cox and Matthews (2002)](@cite:Cox2002) with the third-order companion
+of [Ding and Kang (2017)](@cite:Ding2017a), Table 4, p. 8, of order 4(3). The fifth evaluation of `N`
+is at the result itself and serves as the first of the next step (as in the endpoint-reusing
+strategy of [Whalen et al. (2015)](@cite:Whalen2015), p. 584). Once the run is
 under way a step therefore costs four evaluations. On sixteen waves, at the final
 relative error 10⁻⁶, this saved 11 to 26 % of the calls to `N` compared with [`ETDRK43`](@ref).
 
-The estimate of the error can be zero for a wrong step. It is
+The estimate of the error can be zero for a wrong step (see also [Zoto and Bowman (2023)](@cite:Zoto2023), p. 14). It is
 `h (4φ₃ − φ₂)(N₄ − N₅)`, with the functions evaluated at `hL`, and both forces belong to
 the end of the step. They are equal when `N` depends on time alone, and also when
 it depends only on components that no force acts on. The first harmonic of a weak wave nearly
@@ -184,7 +185,7 @@ struct DingKang43 <: TimeMethod end
 """
     Krogstad4()
 
-The method ETDRK4-B of Krogstad (2005, Eq. (51)), of order four, more
+The method ETDRK4-B of [Krogstad (2005)](@cite:Krogstad2005), Eq. (51), of order four, more
 accurate than [`ETDRK4`](@ref) in the examples of that paper. The ranking
 depends on the equation: on a simple decay it may be reversed. Equal steps, four
 evaluations of `N` in each; [`Krogstad43`](@ref) chooses its steps.
@@ -219,7 +220,7 @@ struct Krogstad4 <: TimeMethod end
 """
     Krogstad43()
 
-The method [`Krogstad4`](@ref) with the companion of [`ETDRK43`](@ref): order
+The method [`Krogstad4`](@ref) of [Krogstad (2005)](@cite:Krogstad2005) with the companion of [`ETDRK43`](@ref): order
 4(3), five evaluations of `N` in each step, or four when the steps are equal. The
 two pairs have worst costs within ten per cent on the short tests. On the long
 travelling train this pair takes 1.08 to 4.70 times as many calls as [`ETDRK43`](@ref) at the
@@ -249,9 +250,9 @@ struct Krogstad43 <: TimeMethod end
 """
     HochbruckOstermann4()
 
-The five-stage method of Hochbruck and Ostermann (2005, Eq. (5.19)), of order
+The five-stage method of [Hochbruck and Ostermann (2005)](@cite:Hochbruck2005), Eq. (5.19), of order
 four also when the damping is strong, where [`ETDRK4`](@ref) and
-[`Krogstad4`](@ref) may fall to orders two and three (p. 1086). Equal steps,
+[`Krogstad4`](@ref) may fall to orders two and three (p. 1086; see also [Hochbruck and Ostermann (2010)](@cite:Hochbruck2010)). Equal steps,
 five evaluations of `N` in each. An undamped wave may grow nearly as
 much as in [`Krogstad4`](@ref).
 
@@ -287,16 +288,16 @@ main step on symmetric nodes `(0, 1/4, 1/4, 1/2, 3/4, 1)` and a seventh stage at
 half the golden ratio, `c₇ = (1 + √5)/4`, used by the error estimate alone. Seven
 evaluations of `N` per adaptive step, and six when the steps are equal.
 
-The main weights obey reflection symmetry `exp(−z) bⱼ(z) = bⱼ′(−z)`, so an
+The main weights obey reflection symmetry `exp(−z) bⱼ(z) = bⱼ′(−z)` (compare [Celledoni et al. (2008)](@cite:Celledoni2008), Eq. (8), p. 306), so an
 isolated undamped harmonic carries no first-order numerical growth, and reduce at
-`z = 0` to the classical fifth-order weights `(7, 0, 32, 12, 32, 7)/90`. For a
+`z = 0` to the classical six-stage fifth-order weights `(7, 0, 32, 12, 32, 7)/90` ([Butcher (1964)](@cite:Butcher1964)). For a
 fixed linear operator `L` the pair achieves full orders five and four on coupled
 systems; under strong damping that grows as the step shrinks, its uniform order
-is three.
+is three (compare the stiff stage barrier of [Luan and Ostermann (2014)](@cite:Luan2014), Theorem 5.1).
 
 The error estimate compares the force at the irrational node `c₇` with the cubic
 interpolant through `(0, 1/4, 1/2, 1)` and never vanishes for any single rotating
-force `exp(iνt)` (`ν ≠ 0`) at any real linear phase angle. Because its leading
+force `exp(iνt)` (`ν ≠ 0`) at any real linear phase angle (compare [Zoto and Bowman (2023)](@cite:Zoto2023) on robust exponential pairs). Because its leading
 multiplier tends to six rather than zero at high frequencies, it remains sensitive
 to fast damping left in `N`, though superposed forces (such as a cosine at an
 independent frequency) can still cancel. At tight tolerances (`10⁻⁶` and below) it
@@ -335,7 +336,7 @@ a fourth-order companion whose seventh stage is the accepted step itself. Once a
 run is under way its force opens the next step (first same as last), so both
 adaptive and equal steps cost six evaluations of `N`. Without a linear part the
 weights `(7, 0, 32, 12, 32, 7, 0)/90` and `(3, 0, 16, 4, 16, 0, 3)/42` belong to
-the family of Balac (2013).
+the family of [Balac (2013)](@cite:Balac2013a) (see also [Papakostas and Papageorgiou (1996)](@cite:Papakostas1996)).
 
 Unlike [`DingKang43`](@ref), the estimate sees generic time-dependent forcing,
 but it has exact blind spots on modes whose linear angle `θ = |ωh|` satisfies

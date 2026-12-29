@@ -19,13 +19,13 @@ The linear part can be stiff. Integrating it exactly removes its own linear stab
 
 Write `method = LawsonDP54()` after the semicolon in `evolve!` to choose a method. Type `?WaveTimeSteppers` for the full list. Give `step = h` for equal steps of length `h` or slightly less to fit the duration. Methods without an estimator require this. For long deterministic runs prefer a tolerance. A disturbance can grow over [many periods](run.md#Long-runs) at a fixed step.
 
-White noise makes the equation stochastic. Set `noise = WhiteNoise(σ)`, keep the default method, take equal steps forward and halve the step to check the statistics. See [forcing and noise](equation.md#Forcing-and-noise) for sampling and method restrictions.
+White noise makes the equation stochastic. Set `noise = WhiteNoise(σ)`, keep the default method, take equal steps forward (with exact linear transition covariances following [Jentzen2009](@cite) and second-order weak split kicks following [Talay1990](@cite) and [Leimkuhler2015](@cite)) and halve the step to check the statistics. See [forcing and noise](equation.md#Forcing-and-noise) for sampling and method restrictions.
 
 ## Do you need to preserve energy or phase space?
 
-For an equation that conserves energy on the grid, give the problem `energy = u -> ...` and the run `method = Relaxation(LawsonDP54())`. Exclude linear growth, damping and noise. The steps can become a little shorter or longer. See [energy](equation.md#Nonlinear-terms-and-energy).
+For an equation that conserves energy on the grid, give the problem `energy = u -> ...` and the run `method = Relaxation(LawsonDP54())`, which applies the relaxation method of [Ketcheson2019](@cite), [Ranocha2020](@cite) and [Ranocha2020a](@cite). Exclude linear growth, damping and noise. The steps can become a little shorter or longer. See [energy](equation.md#Nonlinear-terms-and-energy).
 
-Preserving one energy does not imply that the method is symplectic. None of the methods here guarantees preservation of the canonical two-form for a general Hamiltonian system. For the cubic Schrödinger equation on a collocation grid, a fixed split-step scheme can preserve it. Alternate half a step of linear dispersion, an exact nonlinear phase rotation at each point and another half step of dispersion. Each map is a Hamiltonian flow.
+Preserving one energy does not imply that the method is symplectic ([Hairer2002](@cite)). None of the methods here guarantees preservation of the canonical two-form for a general Hamiltonian system. For the cubic Schrödinger equation on a collocation grid, a fixed split-step scheme ([Weideman1986](@cite)) can preserve it. Alternate half a step of linear dispersion, an exact nonlinear phase rotation at each point and another half step of dispersion. Each map is a Hamiltonian flow.
 
 ## Is your wave missing?
 
@@ -37,7 +37,7 @@ At equal tolerances the two methods make similar errors here. The default needs 
 
 ## What does a method charge for?
 
-An exponential method charges for accuracy, a Lawson method for the grid. The figure shows this on a disturbed KdV train. There each further digit costs the default about [oneDigitFourth](@number) times more calls, on every grid. The method `LawsonDP54()` gives further digits almost for nothing, but needs four times more calls when the number of points doubles.
+An exponential method ([Hochbruck2010](@cite)) charges for accuracy, a Lawson method ([Lawson1967](@cite)) for the grid. The figure shows this on a disturbed KdV train ([Korteweg1895](@cite)). There each further digit costs the default about [oneDigitFourth](@number) times more calls, on every grid. The method `LawsonDP54()` ([Dormand1980](@cite)) gives further digits almost for nothing, but needs four times more calls when the number of points doubles.
 
 [The sloping curves show ETDRK43 and the nearly vertical ones LawsonDP54. Circles, squares and diamonds mark 65, 129 and 257 points. The first harmonic of the train is disturbed by a tenth, and each of the next four by half as much as the one before.](@drawing:pays)
 
@@ -57,7 +57,7 @@ At the same tolerance `Krogstad43()` needs [pairRange](@number) times as many ca
 
 ## The option without a fifth call
 
-The method `DingKang43()` advances the wave like the default and compares its result with a companion that needs no call of its own. This saves one call in each adaptive step, [savedLeast](@number) to [savedMost](@number) per cent of the calls on the sixteen waves. In return the companion can be blind.
+The method `DingKang43()` advances the wave like the default ([Cox2002](@cite)) and compares its result with the endpoint-reusing companion of [Ding2017a](@cite), Table 4 (compare [Whalen2015](@cite), p. 584), which needs no call of its own. This saves one call in each adaptive step, [savedLeast](@number) to [savedMost](@number) per cent of the calls on the sixteen waves. In return the companion can be blind (see [Zoto2023](@cite) on robust exponential pairs).
 
 It sees nothing of a force that depends on time alone. At the start of a run with a tolerance the library therefore refuses the pair when it finds that `N` changes with time at the same state. The companion sees little of a damping that turns with a fast wave. One wave with the damping `−0.01u` left in `N` ends with an error of [blindEnd](@number) per cent, the whole of the damping, against [blindInside](@number) per cent with the default. And it can miss the work of a free wave on its second harmonic. Two such modes, followed with the tolerance 10⁻⁹, end with an error of [drivenEnd](@number) per cent, against [drivenInside](@number) with the default.
 
@@ -69,15 +69,15 @@ Check this pair against another method before you rely on it. See [estimate](@ma
 
 ## Strong damping
 
-Put linear damping in `L`, for example `λ = −γ − iω` in `DiagonalLinear` or a damping term in `PairLinear`. The default can miss fast damping left in `N`. On selected adaptive steps with more than one turn, `ETDRK43()` and `Krogstad43()` [warn once](estimate.md#When-the-warning-appears) if the estimated missed change exceeds twenty tolerances. Silence gives no guarantee. Equal steps give no warning. Cash and Karp’s method and Verner’s methods from order seven refuse linear decay in the direction of the step.
+Put linear damping in `L`, for example `λ = −γ − iω` in `DiagonalLinear` or a damping term in `PairLinear`. The default can miss fast damping left in `N`. On selected adaptive steps with more than one turn, `ETDRK43()` and `Krogstad43()` [warn once](estimate.md#When-the-warning-appears) if the estimated missed change exceeds twenty tolerances. Silence gives no guarantee. Equal steps give no warning. The pair of [Cash1990](@cite) (`LawsonCashKarp54()`) and the pairs of [Verner1978](@cite) from order seven (`LawsonVerner(7)` to `LawsonVerner(9)`) refuse linear decay in the direction of the step, whereas [Bogacki1989](@cite), [Dormand1980](@cite), [Tsitouras2011](@cite) and `LawsonVerner(6)` allow it.
 
-Under strong damping the order of an exponential method can fall. The table gives the factor by which the calls rise from a final error of [target](@number) to [tight](@number) on four damped waves. Order four alone would give [threeDigitsFourth](@number) and order five [threeDigitsFifth](@number).
+Under strong damping the order of an exponential method can fall, as analysed by [Hochbruck2005](@cite), pp. 1086 to 1087 (who built `HochbruckOstermann4()` to preserve stiff order four; see also [Luan2014](@cite) on the fifth-order barrier). The table gives the factor by which the calls rise from a final error of [target](@number) to [tight](@number) on four damped waves. Order four alone would give [threeDigitsFourth](@number) and order five [threeDigitsFifth](@number).
 
 [webStiff](@table)
 
 ## Bring a formula of your own
 
-The function [`LawsonRungeKutta`](@ref) turns an explicit Runge–Kutta formula into a Lawson method. Give its nodes, the rows of its coefficients without the empty first one, and its weights. With the weights of a companion the method can choose its steps from a tolerance. The library works out the orders of both formulas from these numbers. The program does this for the method of Heun, with that of Euler as its companion, and measures the order on a wave with a known solution.
+The function [`LawsonRungeKutta`](@ref) turns an explicit Runge–Kutta formula into a Lawson method ([Lawson1967](@cite)). Give its nodes, the rows of its coefficients without the empty first one, and its weights. With the weights of a companion the method can choose its steps from a tolerance. The library works out the orders of both formulas from these numbers using Butcher's rooted-tree conditions ([Hairer1993a](@cite), Theorem 2.13, p. 153). The program does this for the method of Heun, with that of Euler as its companion, and measures the order on a wave with a known solution.
 
 [own](@example)
 

@@ -38,7 +38,7 @@
     "suits": "Use a pair when two free amplitudes exchange energy, as elevation and surface potential do.",
     "conserves": "No law holds for every matrix. For free gravity waves take ``x=\\eta`` and ``y=\\psi``, the elevation and the surface potential. Set ``b=K``, ``c=-g`` and both diagonal entries to zero. The exchange terms cancel in the rate of ``g\\lvert\\eta\\rvert^2+K\\lvert\\psi\\rvert^2``.",
     "solutions": "With gravity ``g`` and depth ``d`` put ``K=\\lvert k\\rvert\\,\\tanh(\\lvert k\\rvert d)`` and ``\\omega=\\sqrt{g K}``. From rest at elevation ``A`` a nonzero mode has ``\\eta=A\\,\\cos(\\omega t)`` and ``\\psi=-g A\\,\\sin(\\omega t)/\\omega``.",
-    "source": "[Zakharov1968](@cite) wrote the full equations of waves on deep water for the elevation and the potential at the surface, see p. 190, Eqs. (1.5) and (1.6), and [Craig1993](@cite) over a flat bed, see p. 75, Eq. (2.5). For their linear part see [Ablowitz2011](@cite), p. 104, above Eq. (5.8), where the potential is taken at the bed.",
+    "source": "The full equations of waves on deep water for the elevation and the surface potential were formulated by [Zakharov1968](@cite), p. 190, Eqs. (1.5) and (1.6), and extended to a flat bed by [Craig1993](@cite), p. 75, Eq. (2.5). For their linear part see [Ablowitz2011](@cite), p. 104, above Eq. (5.8), where the potential is taken at the bed.",
     "use": "Use [`PairLinear`](@ref) as `PairLinear(a, b, c, d)`. For free gravity waves use `PairLinear(0, K, -g, 0)` on `(η, ψ)` and set both fields of the force to zero.",
     "covers": ["PairLinear"]
   },
@@ -77,7 +77,7 @@
     "suits": "Use this form to measure mean energy or its spread under rapidly varying forcing.",
     "conserves": "The mean square of one free mode gains ``\\lvert\\sigma\\rvert^2`` per unit time from the noise. The cross term has zero mean because the next increment is independent of the present state.",
     "solutions": "For a free mode starting at zero with damping ``\\gamma>0``, the exact mean square is ``\\lvert\\sigma\\rvert^2(1-e^{-2\\gamma t})/(2\\gamma)``.",
-    "source": "See [Jentzen2009](@cite), p. 653, the modal increments above Theorem 3.1 for real rates. Rotation leaves their mean square unchanged.",
+    "source": "See [Jentzen2009](@cite), p. 653, the modal increments above Theorem 3.1 for real rates, and [Gardiner2004](@cite), pp. 106 to 107, for the exact Ornstein–Uhlenbeck transition variance. Rotation leaves their mean square unchanged.",
     "use": "For fixed forward steps pass [`WhiteNoise`](@ref) as `SemilinearProblem(force!, L; noise=WhiteNoise(σ))`. Keep noise out of `force!`. For pressure on the second field use `WhiteNoise(0, σ)`.",
     "covers": ["WhiteNoise"]
   },
@@ -95,7 +95,7 @@
     "suits": "Use this equation when the first change of speed is proportional to the square of the amplitude.",
     "conserves": "The mean and the integral of ``u^2`` stay fixed. The rate is a spatial derivative, and multiplication by ``u`` again gives a derivative.",
     "solutions": "On the line a pulse of signed height ``a`` is ``a/\\cosh(a(x-a^2 t))``.",
-    "source": "[Miura1968a](@cite) wrote it for ``v=\\sqrt{6}\\,u`` and refers to Zabusky for lattices, see p. 1202, Eq. (2). See [Ruderman2008](@cite), p. 639, for the cancellation in a plasma and [Ablowitz2011](@cite), p. 14, exercise 1.2, for this sign and scale.",
+    "source": "The modified equation was written for ``v=\\sqrt{6}\\,u`` by [Miura1968a](@cite), p. 1202, Eq. (2), who refers to Zabusky for lattices. See [Ruderman2008](@cite), p. 639, for the cancellation in a plasma and [Ablowitz2011](@cite), p. 14, exercise 1.2, for this sign and scale.",
     "use": "Use `DiagonalLinear(im .* k.^3)` and `N = -2im .* k .* F(u.^3)`.",
     "covers": ["mkdv"]
   },
@@ -114,7 +114,7 @@
     "suits": "Use this equation for internal waves whose linear frequency in the moving frame grows like the square of the wavenumber.",
     "conserves": "The mean and the integral of ``u^2`` stay fixed. The multiplier ``i k\\lvert k\\rvert`` only rotates each mode and the nonlinear flux contributes a boundary term.",
     "solutions": "On a period of ``2\\pi`` the train ``12/(13-5\\cos(x-13t/12))`` travels at speed ``13/12``.",
-    "source": "[Benjamin1967b](@cite) derived the equation of the steady waves, see p. 573, Eq. (3.51), and p. 560, Fig. 1(c), for the two layers. For the evolution see [Ablowitz1981](@cite), p. 204, Eqs. (3.5.1) and (3.5.2), who credit Ono with its derivation in 1975. Their Hilbert transform multiplies positive modes by ``i``.",
+    "source": "The equation of the steady internal waves was derived by [Benjamin1967b](@cite), p. 573, Eq. (3.51), with the two-layer configuration in Fig. 1(c), p. 560. For the evolution equation see [Ablowitz1981](@cite), p. 204, Eqs. (3.5.1) and (3.5.2), who credit Ono in 1975 with its derivation. Their Hilbert transform multiplies positive modes by ``i``.",
     "use": "Use `DiagonalLinear(im .* k .* abs.(k))` and `N = -im .* k .* F(u.^2)`.",
     "covers": ["bo"]
   },
@@ -132,7 +132,7 @@
     "suits": "Use this equation for a solitary pulse where surface tension nearly cancels the effect of depth on the speed. With this sign of the fifth derivative the pulse is smooth, and its short waves turn very rapidly.",
     "conserves": "The mean and the integral of ``u^2`` stay fixed. Odd derivatives contribute nothing to the integral of the product with ``u``.",
     "solutions": "On the line set ``z=x-360t/169``. The pulse is ``u=(175/169)/\\cosh^4(\\sqrt{5/26}\\,z)``.",
-    "source": "[Kakutani1969](@cite) found the fifth derivative in a plasma, see p. 1309, Eq. (3.10). [Kawahara1972](@cite) credits Hasimoto in 1970 for shallow water with surface tension and writes this form, see p. 260, Eq. (1). Set ``f=4u``, ``\\alpha=1`` and ``\\beta=1/10`` there.",
+    "source": "The fifth-derivative term was found in a cold plasma by [Kakutani1969](@cite), p. 1309, Eq. (3.10). The present form appears in [Kawahara1972](@cite), p. 260, Eq. (1), who credits Hasimoto in 1970 for shallow water with surface tension. Set ``f=4u``, ``\\alpha=1`` and ``\\beta=1/10`` there.",
     "use": "Use `DiagonalLinear(im .* (k.^3 .+ k.^5 ./ 10))` and `N = -3im .* k .* F(u.^2)`.",
     "covers": ["kawahara"]
   },
@@ -168,7 +168,7 @@
     "suits": "Use this equation for a pulse whose steepening depends on both its size and its phase. The derivative acts on the whole cubic product.",
     "conserves": "The mean and the integral of the intensity ``\\lvert\\psi\\rvert^2`` stay fixed. Both rates are spatial derivatives.",
     "solutions": "The wave ``\\psi=e^{i(2x-9t/2)}/2`` has constant intensity.",
-    "source": "[Rogister1971](@cite) derived it for waves along the magnetic field of a plasma, see p. 2737, Eq. (26). The sign and scale are those of [Colin2006](@cite), p. 753, Eq. (1.1). See p. 754 there, Eq. (1.6), for the mass.",
+    "source": "The derivative equation was derived for waves along the magnetic field of a plasma by [Rogister1971](@cite), p. 2737, Eq. (26). The sign and scale are those of [Colin2006](@cite), p. 753, Eq. (1.1). See p. 754 there, Eq. (1.6), for the mass.",
     "use": "Use `DiagonalLinear(-im .* k.^2)` and `N = -im .* k .* F(abs2.(ψ) .* ψ)`.",
     "covers": ["derivative"]
   },
@@ -204,7 +204,7 @@
     "suits": "Use this equation to see which waves survive the competition between gain, diffusion and saturation.",
     "conserves": "The squared norm is not conserved. The bath feeds it at twice the growth rate. Diffusion removes it in proportion to ``\\lvert\\psi_x\\rvert^2`` and the cubic term in proportion to ``\\lvert\\psi\\rvert^4``.",
     "solutions": "The wave ``\\psi=\\sqrt{11/40}\\,e^{i(3x-6.3275t)}`` has just enough gain to balance both losses.",
-    "source": "[Stewartson1971](@cite) derived it for travelling waves in a shear flow, see p. 542, Eq. (4.10). For this form see [Aranson2002](@cite), p. 100, Eq. (1). Take ``b=1.5`` and ``c=1.75``, evaluate their amplitude at ``X=\\sqrt{20}(x-2t)`` and ``T=t/5`` and divide it by ``\\sqrt{2}``.",
+    "source": "The amplitude equation was derived for travelling waves in a shear flow by [Stewartson1971](@cite), p. 542, Eq. (4.10). For this form see [Aranson2002](@cite), p. 100, Eq. (1). Take ``b=1.5`` and ``c=1.75``, evaluate their amplitude at ``X=\\sqrt{20}(x-2t)`` and ``T=t/5`` and divide it by ``\\sqrt{2}``.",
     "use": "Use `DiagonalLinear(-(0.01+0.015im) .* k.^2 .- 2im .* k)`. Leave the gain in the force, where it nearly cancels the cubic loss of a saturated wave. With the transform `q` that `force!` receives, `N = 0.2 .* q .- (0.4+0.7im) .* F(abs2.(ψ) .* ψ)`.",
     "covers": ["cgl"]
   },
@@ -241,7 +241,7 @@
     "suits": "Use this pair to follow the exchange between kinetic and potential energy, from rest or with an initial velocity.",
     "conserves": "With ``v=\\varphi_t`` the energy ``\\int((v^2+\\varphi_x^2+\\varphi^2)/2+\\varphi^4/4)\\,\\mathrm{d}x`` stays fixed. Work done by tension and the springs balances the change of kinetic energy.",
     "solutions": "Release the whole string from rest at height ``A``. Then ``\\varphi=A\\,\\cos y``, where the phase starts at zero and grows at the rate ``\\sqrt{1+A^2(1+\\cos^2 y)/2}``.",
-    "source": "[Whitham1974](@cite) names Schiff in 1951 for the cubic force, see pp. 486 to 487, Eq. (14.1), with ``V=\\varphi^2/2+\\varphi^4/4``. See also [Sedletsky2020](@cite), p. 022202-1, Eq. (1), with the wave speed and both restoring coefficients equal to one.",
+    "source": "The cubic restoring force is attributed to Schiff in 1951 by [Whitham1974](@cite), pp. 486 to 487, Eq. (14.1), with ``V=\\varphi^2/2+\\varphi^4/4``. See also [Sedletsky2020](@cite), p. 022202-1, Eq. (1), with the wave speed and both restoring coefficients equal to one.",
     "use": "Put velocity first. Use `PairLinear(0, -(1 .+ k.^2), 1, 0)` on `(F(v), F(φ))`. Write `-F(φ.^3)` into the first field of `N` and fill the second with zeros.",
     "covers": ["kg", "kg_rest"]
   }

@@ -14,9 +14,8 @@ The last error suggests the length `0.9 hₙ errₙ^(−1/p)`, as for the [`Elem
 If this lies between `0.95 hₙ` and `1.2 hₙ`, the next step has the length `hₙ` again.
 
 The default for an equation with a linear part. A new length needs new functions of `hL`,
-which can cost more than the step itself. Hairer and Wanner (1996, p. 124) keep the step
-in this way between the limits 1 and 1.2, and Whalen, Brio and Moloney (2015, p. 583)
-between 1 and 1.25.
+which can cost more than the step itself. Holding the step in this way is recommended by [Hairer and Wanner (1996)](@cite:Hairer1996), p. 124, between the limits 1 and 1.2, and by [Whalen et al. (2015)](@cite:Whalen2015), p. 583,
+between 1 and 1.25 (see [Söderlind and Wang (2006)](@cite:Soderlind2006), pp. 229 to 232, for the effect of dead-zone cut-outs on computational stability).
 
 # Example
 
@@ -46,8 +45,8 @@ struct SteadyController <: StepController end
 """
     ElementaryController()
 
-The classical law `hₙ₊₁ = 0.9 hₙ errₙ^(−1/p)`, from the last error alone.
-Here and in the other laws, `errₙ` is the estimated error relative to the
+The classical law `hₙ₊₁ = 0.9 hₙ errₙ^(−1/p)`, from the last error alone ([Söderlind (2003)](@cite:Soderlind2003), Table I, p. 7).
+This deadbeat rule is standard in explicit Runge–Kutta codes ([Hairer et al. (1993)](@cite:Hairer1993a), Eq. (4.13), p. 168; [Söderlind and Wang (2006)](@cite:Soderlind2006), Table 1, p. 231). Here and in the other laws, `errₙ` is the estimated error relative to the
 tolerance. The estimate shrinks like `hᵖ`, where `p` is one more than the lower
 of the two orders of the pair. For the pairs of this library `p` is the order of
 the method.
@@ -77,9 +76,8 @@ struct ElementaryController <: StepController end
 """
     PIController()
 
-The controller PI.4.2 of Söderlind (2002), `hₙ₊₁ = 0.9 hₙ errₙ^(−3/(5p)) errₙ₋₁^(1/(5p))`,
-the default for an equation without linear part. Gustafsson, Lundh and Söderlind (1988) introduced controllers of this
-kind. It reacts more smoothly than the [`ElementaryController`](@ref).
+The controller PI.4.2 of [Söderlind (2002)](@cite:Soderlind2002), `hₙ₊₁ = 0.9 hₙ errₙ^(−3/(5p)) errₙ₋₁^(1/(5p))`,
+the default for an equation without linear part. Proportional–integral controllers of this kind were introduced by [Gustafsson et al. (1988)](@cite:Gustafsson1988), Eq. (9), p. 276, and summarised in [Söderlind and Wang (2006)](@cite:Soderlind2006), Eq. (4) and Table 1, pp. 230 to 231. It reacts more smoothly than the [`ElementaryController`](@ref).
 
 # Example
 
@@ -103,9 +101,9 @@ struct PIController <: StepController end
 """
     H211b()
 
-The digital filter H211b of Söderlind (2003, Eq. (31)) with `b = 4`,
+The digital filter H211b of [Söderlind (2003)](@cite:Soderlind2003), Eq. (31), p. 13, with `b = 4`,
 `hₙ₊₁ = 0.9 hₙ (errₙ errₙ₋₁)^(−1/(4p)) (hₙ/hₙ₋₁)^(−1/4)`, for step sequences
-that vary smoothly.
+that vary smoothly (see also [Söderlind and Wang (2006)](@cite:Soderlind2006), Table 1, p. 231).
 
 # Example
 
@@ -130,8 +128,8 @@ struct H211b <: StepController end
 """
     H211PI()
 
-The digital filter H211PI of Söderlind (2003, p. 17 and Table III),
-`hₙ₊₁ = 0.9 hₙ (errₙ errₙ₋₁)^(−1/(6p))`, which gives the last two errors equal weight.
+The digital filter H211PI of [Söderlind (2003)](@cite:Soderlind2003), p. 17 and Table III, p. 24,
+`hₙ₊₁ = 0.9 hₙ (errₙ errₙ₋₁)^(−1/(6p))`, which gives the last two errors equal weight (see also the unified recursion in [Söderlind and Wang (2006)](@cite:Soderlind2006), Eq. (4), p. 230).
 
 # Example
 

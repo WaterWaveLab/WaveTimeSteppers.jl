@@ -16,7 +16,7 @@
 """
     ModifiedLawson(method, q)
 
-The modified integrating factor of Eichwald (2013, Chapter IV): before the
+The modified integrating factor of [Eichwald (2013)](@cite:Eichwald2013), Chapter IV: before the
 change of variables, subtract from `N` its Taylor polynomial of degree
 `q = 0, 1, 2` at the start of the step, and integrate this polynomial exactly
 with the linear part. The thesis takes the derivatives of `N` from a continuous
@@ -75,12 +75,12 @@ end
 """
     GeneralizedLawson(method = LawsonDP54(), q = 2)
 
-The generalized integrating factor of Krogstad (2005, Eqs. (58) and (59)),
+The generalized integrating factor of [Krogstad (2005)](@cite:Krogstad2005), Eqs. (58) and (59),
 extended to steps of unequal lengths: like [`ModifiedLawson`](@ref), with the
 polynomial of degree `q = 1, 2` that passes through the present and the `q`
 preceding values of `N`, at the true times of the accepted steps. The degree grows from zero over the first steps.
 
-Krogstad finds these methods best suited to damped problems, with rates `λ` near
+In [Krogstad (2005)](@cite:Krogstad2005), p. 81, these methods are found best suited to damped problems, with rates `λ` near
 the negative real axis (p. 81). The three conditions of [`ModifiedLawson`](@ref),
 which are an addition to the paper, make them serve other waves as well. For
 wave packets, viscous fronts and falling films try `q = 1`. The table in
@@ -122,8 +122,9 @@ end
 """
     OptimizedLawson(method)
 
-The optimized integrating factor of Lovisetto, Clamond and Marcos (2022), in the
-form of their Eq. (15), which needs no further evaluation, and for any `N`. It serves
+An optimized integrating factor that moves the mean nonlinear frequency into the
+linear part at each step. Following [Lovisetto et al. (2022)](@cite:Lovisetto2022), Eq. (15),
+the shift needs no further evaluation and applies to any `N`. It serves
 complex fields such as the envelope of a wave train. At each
 step the equation is rewritten, exactly, as
 

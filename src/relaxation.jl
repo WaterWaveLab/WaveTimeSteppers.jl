@@ -5,9 +5,7 @@
 
 Keep the energy of the problem constant: after each step of `method` from `u`
 to `v`, move along the chord to `u + γ(v − u)`, where the energy is that of
-the start, and count the time `γh` for the step (Ketcheson 2019; Ranocha,
-Sayyari, Dalcin, Parsani and Ketcheson 2020). The number `γ` tends to one with short steps,
-and the order of the method is kept (Ranocha, Lóczi and Ketcheson 2020, Lemma 2.7). It is
+the start, and count the time `γh` for the step ([Ketcheson (2019)](@cite:Ketcheson2019)). The extension to convex invariants is due to [Ranocha et al. (2020)](@cite:Ranocha2020), pp. A614 to A615, while [Ranocha et al. (2020)](@cite:Ranocha2020a), Theorem 2.14, p. 884, proves that `γ` tends to one with short steps and keeps the order of the method. It is
 sought within a tenth of one, and a step without such a number is too long. The problem needs its `energy`, and
 no linear growth, damping or noise. The energy is kept to its rounding errors, which are
 measured when its terms cancel. Near rest the chord can be too short to

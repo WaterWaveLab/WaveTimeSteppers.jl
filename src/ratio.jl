@@ -12,8 +12,8 @@ or goes its own way, for the state `u` at the time `t`. The result is the number
 
 where `N′` is the rate at which `N(u, t)` changes along the motion, found from two
 evaluations of `N`. In a step of length `h`, a wave of frequency `ω` under a force of
-frequency `ν` asks a Lawson method to follow the phase `(ω − ν)h`, and an exponential
-method to follow `νh`. The number is the quotient of these two phases, for all waves
+frequency `ν` asks a Lawson method ([Lawson (1967)](@cite:Lawson1967)) to follow the phase `(ω − ν)h`, and an exponential
+method ([Hochbruck and Ostermann (2010)](@cite:Hochbruck2010)) to follow `νh` (see also [Yang et al. (2021)](@cite:Yang2021c) on resonant free-wave forcing). The number is the quotient of these two phases, for all waves
 together. It is 0 for a force that turns with each undamped wave, 1 for a changing force
 without a linear part, and infinite for a force that stands still, as in a wave at rest.
 

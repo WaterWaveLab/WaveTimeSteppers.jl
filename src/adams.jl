@@ -4,7 +4,7 @@
     LawsonAdamsBashforth(order)
 
 The Adams–Bashforth method of order 3 or 4 with the linear part integrated
-exactly, as in the two-step method of Cox and Matthews (2002, Eq. (31)). The first two steps for order 3 or three for
+exactly ([Lawson (1967)](@cite:Lawson1967); compare the two-step scheme of [Cox and Matthews (2002)](@cite:Cox2002), Eq. (31)). The classical multistep weights and error constants follow [Hairer et al. (1993)](@cite:Hairer1993a), Table 1.1, p. 358, and the first two steps for order 3 or three for
 order 4 use [`LawsonRK4`](@ref). Each further step of the same length needs
 one evaluation of `N`. Changing the length starts this sequence again.
 

@@ -8,7 +8,7 @@ A random forcing, white in time: the equation becomes
 
     du = (L u + N(u, t)) dt + σ dW.
 
-`σ` is a number or an array of the shape of the field, zero where nothing is
+The amplitude `σ` is a number or an array of the shape of the field, zero where nothing is
 forced. Each entry has its own Brownian motion, complex for a complex field
 with `E|W(t)|² = t`, so that forcing alone raises the mean of `Σ|u_k|²` at the
 rate `Σ |σ_k|²`. With a [`DiagonalLinear`](@ref) part, give one amplitude per
@@ -24,13 +24,15 @@ covariances add up to the exact one for the linear part,
 
     C(h) = ∫₀ʰ exp(sL) σ σ* exp(sL)* ds,
 
-that is `|σ|² h φ₁(2h Re λ)` for one rate `λ` (Jentzen and Kloeden 2009, p. 653,
-for real rates).
+that is `|σ|² h φ₁(2h Re λ)` for one rate `λ` ([Jentzen and Kloeden (2009)](@cite:Jentzen2009), p. 653,
+for real rates; see also [Gardiner (2004)](@cite:Gardiner2004), pp. 106 to 107, for the exact
+Ornstein–Uhlenbeck variance).
 For `N = 0` a method that integrates `L` exactly therefore gives the exact
 statistics at the step ends. For a smooth nonlinear problem with an exact linear step,
 the error in the mean of a smooth observable is generally of order `h²`
-and would be of order `h` if the whole increment came at the end (symmetric splittings,
-Leimkuhler and Shang 2015). Use a one-step method without relaxation and take equal
+and would be of order `h` if the whole increment came at the end (weak convergence
+analysis of [Talay and Tubaro (1990)](@cite:Talay1990) and symmetric splittings of
+[Leimkuhler and Shang (2015)](@cite:Leimkuhler2015)). Use a one-step method without relaxation and take equal
 steps forward in time. Give the generator of random numbers to
 [`evolve!`](@ref) or [`TimeStepper`](@ref) as `rng`.
 

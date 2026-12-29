@@ -7,7 +7,7 @@ A single pulse, a pair of waves that exchange energy and a wave under a random p
 
 == Run nine checks <nine-checks>
 
-Run the three blocks in order. The first follows four real waves to time $1/4$. It prints the largest error over the grid. Three pulses live on the line. We put them in a box of length 80, with the crest far from either end. The box, grid and step all affect the error. For Kawahara try halving the step, then doubling the number of grid points alone. Only the shorter step helps here.
+Run the three blocks in order. The first follows four real waves to time $1/4$. It prints the largest error over the grid. Three pulses live on the line. We put them in a box of length 80, with the crest far from either end. The box, grid and step all affect the error. For the Kawahara pulse #cite(<Kawahara1972>, form: "normal") try halving the step, then doubling the number of grid points alone. Only the shorter step helps here.
 
 #example("equations-1")
 
@@ -22,7 +22,7 @@ The moving string takes velocity first and displacement second. Sums of squared 
 
 #example("equations-3")
 
-*Room for the product.* Let $K$ be the largest index kept on either side of zero. A product of degree $p$ reaches at most $p K$. On $n$ points a mode can fold back into the retained band only from distance at least $n-K$. Thus $(p+1) K < n$ suffices. It also makes the mean of the fourth power exact for the retained modes of the string.
+*Room for the product.* Let $K$ be the largest index kept on either side of zero. A product of degree $p$ reaches at most $p K$. On $n$ points a mode can fold back into the retained band only from distance at least $n-K$. Thus $(p+1) K < n$ suffices #cite(<Shen2011>, form: "normal"). It also makes the mean of the fourth power exact for the retained modes of the string.
 
 The letters U and V stand for units of two fields. The nine test equations use scaled variables. In the proofs take smooth periodic waves or waves with enough decay that boundary terms vanish.
 

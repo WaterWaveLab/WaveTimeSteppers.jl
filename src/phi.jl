@@ -8,10 +8,10 @@ integer `j` and a real or complex number `z`, where
 
     φ₀(z) = exp(z),   φⱼ₊₁(z) = (φⱼ(z) − 1/j!) / z,   φⱼ(0) = 1/j!
 
-(Hochbruck and Ostermann 2010, Eqs. (2.10) and (2.11)).
+([Hochbruck and Ostermann (2010)](@cite:Hochbruck2010), Eqs. (2.10) and (2.11)).
 
-For positive `j` the power series serves for `|z| ⩽ j`, where the recurrence would lose
-digits by cancellation, and the recurrence for larger `|z|`. For non-finite arguments,
+For positive `j` the power series serves for `|z| ⩽ j`, where the direct recurrence would lose
+digits by cancellation (compare [Kassam and Trefethen (2005)](@cite:Kassam2005), Table 2.1 and Eqs. (2.5) to (2.7), pp. 1219 to 1220, who address the same cancellation with contour integrals), and the recurrence serves for larger `|z|`. For non-finite arguments,
 real `+Inf` returns `+Inf`, real `-Inf` and complex `-Inf + i y` with finite `y` return
 zero, and all other non-finite inputs return `NaN`.
 

@@ -90,7 +90,7 @@ These are the heights of the envelope at the two times. Type `?evolve!` in Julia
 ## Two fields and a forcing
 
 Drive a standing wave at its natural frequency. In dimensionless units the
-elevation `η` and the surface potential `ψ` satisfy `η′ = ψ` and
+elevation `η` and the surface potential `ψ` (linearising the water-wave system of [Zakharov1968](@cite) and [Craig1993](@cite)) satisfy `η′ = ψ` and
 `ψ′ = −η + cos(t)`, and from rest the elevation is `t sin(t)/2`. The matrix with the
 rows `(0, 1)` and `(−1, 0)` holds the free oscillation, and only the forcing goes
 into `drive!`.
@@ -135,7 +135,7 @@ If `?evolve!` or `?step!` shows WaterWaveBase first, scroll to `evolve!(u, probl
 
 ## Compare the whole field
 
-Follow the breather from [crestStart](@number) to [crestEnd](@number). The first call at each tolerance uses [shortDefault](@number). The second uses `GeneralizedLawson(LawsonDP54(), 1)`. Both compare the field with the exact wave after every step.
+Follow the breather from [crestStart](@number) to [crestEnd](@number). The first call at each tolerance uses [shortDefault](@number) (built on the fourth-order exponential scheme of [Cox2002](@cite), surveyed in [Hochbruck2010](@cite)). The second uses `GeneralizedLawson(LawsonDP54(), 1)` (combining the integrating factor of [Lawson1967](@cite), the pair of [Dormand1980](@cite) and the past-fitted polynomial of [Krogstad2005](@cite)). Both compare the field with the exact wave after every step.
 
 [breather](@example)
 

@@ -9,13 +9,13 @@ Use an array of floating point values for one field or a tuple of arrays for sev
 
 Give [`SemilinearProblem`](@ref) the rate function first. A linear equation needs one too, a function that writes zeros, such as `(rate, u, t) -> fill!(rate, 0)`. Omit the second argument if `L = 0`. The default method is then [plainDefault](@number), also when `DiagonalLinear(nothing)` leaves every field without a rate. Supplying a linear rate, even a numerical zero, selects [shortDefault](@number). For modes with frequency `ω` and damping `γ` use `DiagonalLinear(-γ .- im .* ω)`. Positive real parts are allowed. A negative `γ` gives linear growth. Supply one scalar or array per field. For two coupled fields `PairLinear(a, b, c, d)` applies the rows `(a, b)` and `(c, d)` at each mode.
 
-A uniform current changes the phase of every mode. See [lawson-methods](@manual) for the cost of putting it in `L` or in `N`. For a slowly varying force, [exponential-methods](@manual) explains how exponential methods integrate the force against the linear motion.
+A uniform current changes the phase of every mode. See [lawson-methods](@manual) for the cost of putting it in `L` or in `N` ([Lawson1967](@cite)). For a slowly varying force, [exponential-methods](@manual) explains how exponential methods ([Hochbruck2010](@cite)) integrate the force against the linear motion.
 
 ## From a Fourier grid to a soliton
 
-Start Julia with `julia --project=@WaterWaveLab` after the [one-time setup](index.md#Install). The same FFTW package serves both the breather and this example.
+Start Julia with `julia --project=@WaterWaveLab` after the [one-time setup](index.md#Install). The same FFTW package serves both the breather ([Akhmediev1986](@cite)) and this example.
 
-The focusing Schrödinger equation also has the solitary wave `ψ(x, t) = sech(x) exp(it/2)`. Take one long interval without duplicating the right endpoint. Centre the pulse far from both ends. Starting at the pulse maximum on `[0, L)` would put a jump at the periodic boundary. Use an odd grid to pair each positive frequency with its negative. The second argument in `fftfreq(n, n)` sets the sampling rate to `n`, giving integer mode numbers in FFT order. Multiply by `2π/L` for angular wavenumbers. The first Fourier coefficient is the mean. The grid starts at `−L/2`, so the Fourier basis here uses distance from the left endpoint.
+The focusing Schrödinger equation also has the solitary wave `ψ(x, t) = sech(x) exp(it/2)` ([Ablowitz1981](@cite); [Ablowitz2011](@cite)). Take one long interval without duplicating the right endpoint. Centre the pulse far from both ends. Starting at the pulse maximum on `[0, L)` would put a jump at the periodic boundary. Use an odd grid to pair each positive frequency with its negative. The second argument in `fftfreq(n, n)` sets the sampling rate to `n`, giving integer mode numbers in FFT order. Multiply by `2π/L` for angular wavenumbers. The first Fourier coefficient is the mean. The grid starts at `−L/2`, so the Fourier basis here uses distance from the left endpoint.
 
 ```jldoctest
 using WaveTimeSteppers, FFTW
@@ -53,9 +53,9 @@ With `fft`, differentiation multiplies each Fourier coefficient by `+ik`. For a 
 
 A field over a rectangle is a matrix and needs nothing else. Store `fft(v) ./ length(v)`. The wavenumbers follow the axes, and `hypot.(kx, ky')` gives their magnitude.
 
-For the Korteweg–de Vries (KdV) equation `u_t + 6u u_x + u_xxx = 0` write the nonlinear term as the derivative of `−3u²`. Use `DiagonalLinear(im .* k.^3)` and fill `rate .= -3im .* k .* modes(field(u).^2)`. For a solitary wave moving to the right, use `exact(t) = 0.5 .* sech.((x .- t)./2).^2`. With the full spectrum try `n = 385` and `L = 128.0`. Compare the default on this isolated pulse with `method = LawsonDP54()`. For a periodic train, [growth](@manual) shows why refining the grid can force a Lawson method to take much shorter steps. Recompute the grid, rates and initial coefficients whenever the interval changes.
+For the Korteweg–de Vries (KdV) equation `u_t + 6u u_x + u_xxx = 0` ([Korteweg1895](@cite), Eq. (12), p. 428) write the nonlinear term as the derivative of `−3u²`. Use `DiagonalLinear(im .* k.^3)` and fill `rate .= -3im .* k .* modes(field(u).^2)`. For a solitary wave moving to the right ([Korteweg1895](@cite), Eq. (17), p. 429), use `exact(t) = 0.5 .* sech.((x .- t)./2).^2`. With the full spectrum try `n = 385` and `L = 128.0`. Compare the default on this isolated pulse with `method = LawsonDP54()`. For a periodic train, [growth](@manual) shows why refining the grid can force a Lawson method to take much shorter steps. Recompute the grid, rates and initial coefficients whenever the interval changes.
 
-For a film with `u_t + u u_x + u_xx + u_xxxx = 0` on a period of `32π`, use `DiagonalLinear(k.^2 .- k.^4)` and `rate .= -0.5im .* k .* modes(field(u).^2)`. Long waves grow and short ones decay. For example, take `x = (0:n-1) .* (32π/n)` and `u = modes(@. cos(x/16) * (1 + sin(x/16)))`. Recompute `k` with the same period. Even without external forcing the nonlinear flux drives the short waves. Try `method = GeneralizedLawson(LawsonDP54(), 1)` as well as the default. See [past](@manual) for how previous force values enter the step, and [the measured costs](choose.md#Which-method-fits-the-wave-).
+For a film with the Kuramoto–Sivashinsky equation `u_t + u u_x + u_xx + u_xxxx = 0` on a period of `32π` ([Oron1997](@cite), Eq. (6.7), p. 971), use `DiagonalLinear(k.^2 .- k.^4)` and `rate .= -0.5im .* k .* modes(field(u).^2)`. Long waves grow and short ones decay. For example, take `x = (0:n-1) .* (32π/n)` and `u = modes(@. cos(x/16) * (1 + sin(x/16)))` ([Kassam2005](@cite), Eq. (3.3), p. 1222). Recompute `k` with the same period. Even without external forcing the nonlinear flux drives the short waves. Try `method = GeneralizedLawson(LawsonDP54(), 1)` as well as the default. See [past](@manual) for how previous force values enter the step, and [the measured costs](choose.md#Which-method-fits-the-wave-).
 
 The product of two fields holds waves too short for the grid, which then appear as false longer ones. Repeat the run on a finer grid to see whether this matters. To avoid it, compute the products on a finer grid, with zeros in place of the added modes, and keep the modes of the original grid from the result.
 
@@ -77,7 +77,7 @@ The program gives the waves random phases. It counts the calls of two methods, f
 
 ## A standing wave in deep water
 
-At rest the surface has a crest at the origin and zero velocity potential. Follow the wave for half the linear period of the first mode. The two fields are the surface elevation `η` and the potential `ψ` at the surface, with gravity set to one. The linear part couples the fields through `η_t = |k|ψ` and `ψ_t = −η` in Fourier space. The function `second_order!` adds the quadratic terms. Both fields are real, so half of the spectrum suffices. The number of points is odd, and no wave stands alone at the end of the spectrum.
+At rest the surface has a crest at the origin and zero velocity potential. Follow the wave for half the linear period of the first mode. The two fields are the surface elevation `η` and the potential `ψ` at the surface, following the Hamiltonian formulation of [Zakharov1968](@cite) and [Craig1993](@cite) with gravity set to one. The linear part couples the fields through `η_t = |k|ψ` and `ψ_t = −η` in Fourier space. The function `second_order!` adds the quadratic terms. Both fields are real, so half of the spectrum suffices. The number of points is odd, and no wave stands alone at the end of the spectrum.
 
 [standing](@example)
 
@@ -87,7 +87,7 @@ Keep the grid of this model coarse. In second order the short waves can grow, th
 
 ## Nonlinear terms and energy
 
-Write every component of `N` into `rate` on every call. Leave `u` untouched and omit the part already in `L`. Here the fields are the angle and angular velocity of a pendulum. The function `energy` gives its conserved quantity. Select [`Relaxation`](@ref) to enforce it. See [exact-properties](@manual) for the conditions under which this correction preserves the order of the method.
+Write every component of `N` into `rate` on every call. Leave `u` untouched and omit the part already in `L`. Here the fields are the angle and angular velocity of a pendulum. The function `energy` gives its conserved quantity. Select [`Relaxation`](@ref) ([Ketcheson2019](@cite); [Ranocha2020](@cite); [Ranocha2020a](@cite)) to enforce it. See [exact-properties](@manual) for the conditions under which this correction preserves the order of the method.
 
 [pendulum](@example)
 
@@ -97,7 +97,7 @@ Write every component of `N` into `rate` on every call. Leave `u` untouched and 
 
 Add a prescribed forcing to `rate` at the stage time `t`. For example, with `L = −1` use `rate .= cos(t) .- sin(t)` to track the solution `u = cos t` from `u(0) = 1`.
 
-For white noise, pass [`WhiteNoise`](@ref) separately, keep the default method and take equal forward steps. All methods but `LawsonAdamsBashforth` and `Relaxation` can do this. In the program each entry is an independent complex wave starting at zero. The exact mean square is `1 − exp(−t)`. The same seed can give different samples in different Julia versions. Compare the mean square with its sampling error. With a pair of coupled fields, `WhiteNoise(0, σ)` applies the forcing to the second equation. The linear coupling can carry it to both fields. Save only at step boundaries. In a sea without damping of the mean, use an array for `σ` that vanishes at `k = 0`. The mean would otherwise wander without end.
+For white noise, pass [`WhiteNoise`](@ref) separately (using exact linear transition covariances following [Gardiner2004](@cite) and [Jentzen2009](@cite), and symmetric split kicks for second-order weak accuracy following [Talay1990](@cite) and [Leimkuhler2015](@cite)), keep the default method and take equal forward steps. All methods but `LawsonAdamsBashforth` and `Relaxation` can do this. In the program each entry is an independent complex wave starting at zero. The exact mean square is `1 − exp(−t)`. The same seed can give different samples in different Julia versions. Compare the mean square with its sampling error. With a pair of coupled fields, `WhiteNoise(0, σ)` applies the forcing to the second equation. The linear coupling can carry it to both fields. Save only at step boundaries. In a sea without damping of the mean, use an array for `σ` that vanishes at `k = 0`. The mean would otherwise wander without end.
 
 [noise](@example)
 

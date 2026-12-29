@@ -24,8 +24,8 @@ abstract type RungeKuttaMethod <: TimeMethod end
     LawsonRK4()
 
 The classical Runge–Kutta method of order four with the linear part integrated
-exactly (Lawson 1967), also known as the integrating factor method. Equal
-steps, four evaluations of `N` in each. An undamped wave with a frequency shift
+exactly ([Lawson (1967)](@cite:Lawson1967)), also known as the integrating factor method. Equal
+steps, four evaluations of `N` in each, using Kutta's four-stage tableau ([Hairer et al. (1993)](@cite:Hairer1993a), Table 1.2, p. 138). An undamped wave with a frequency shift
 `N = iαu` never grows in it while `|hα| ⩽ 2√2`. This single mode gives no guarantee for a long train.
 
 # Example
@@ -55,9 +55,9 @@ struct LawsonRK4 <: RungeKuttaMethod end
     LawsonRK43()
 
 The method [`LawsonRK4`](@ref) with an error estimate: order 4(3), five
-evaluations of `N` in each trial, or four with `step = h`. The companion
-is the third-order formula of Ralston, as given by Bogacki and Shampine (1989,
-Eq. (2.6)), which shares the first two stages.
+evaluations of `N` in each trial, or four with `step = h` ([Lawson (1967)](@cite:Lawson1967)). The companion
+is the third-order formula of Ralston, as given by [Bogacki and Shampine (1989)](@cite:Bogacki1989),
+Eq. (2.6), which shares the first two stages.
 
 # Example
 
@@ -83,8 +83,8 @@ struct LawsonRK43 <: RungeKuttaMethod end
 """
     LawsonBS32()
 
-The pair of Bogacki and Shampine (1989), order 3(2), built on the third-order
-formula of Ralston, with the linear part integrated exactly. The first trial needs four evaluations and further
+The pair of [Bogacki and Shampine (1989)](@cite:Bogacki1989), order 3(2), built on the third-order
+formula of Ralston, with the linear part integrated exactly following [Lawson (1967)](@cite:Lawson1967). The first trial needs four evaluations and further
 trials three when the starting rate can be reused. It suits loose tolerances.
 
 # Example
@@ -107,8 +107,8 @@ struct LawsonBS32 <: RungeKuttaMethod end
 """
     LawsonCashKarp54()
 
-The pair of Cash and Karp (1990), order 5(4), six evaluations, with the linear
-part integrated exactly. Its last stage lies before the previous one in time,
+The pair of [Cash and Karp (1990)](@cite:Cash1990), Eq. (5), order 5(4), six evaluations, with the linear
+part integrated exactly following [Lawson (1967)](@cite:Lawson1967). Its last stage lies before the previous one in time,
 so no linear mode may decay in the direction of the step.
 
 # Example
@@ -137,18 +137,18 @@ struct LawsonCashKarp54 <: RungeKuttaMethod end
 """
     LawsonDP54()
 
-The pair of Dormand and Prince (1980), order 5(4), with the linear part
-integrated exactly. The first trial needs seven evaluations of `N` and each
+The pair of [Dormand and Prince (1980)](@cite:Dormand1980), Table 2, order 5(4), with the linear part
+integrated exactly following [Lawson (1967)](@cite:Lawson1967). The first trial needs seven evaluations of `N` and each
 further trial six when the starting rate can be reused. This is the method of [`evolve!`](@ref) for a problem
 without linear part, and the first to try for free waves, damped or not.
 On a sea with independent phases it needs about a third of the evaluations of [`ETDRK43`](@ref)
-for the same error. For three weak waves in resonance Yang, Grooms and Julien (2021, Eq. (27))
-prove that every such method keeps the slow exchange exact, even when a step is long for the waves.
+for the same error. For three weak waves in resonance, the analysis of [Yang et al. (2021)](@cite:Yang2021c), Eq. (27),
+proves that every such method keeps the slow exchange exact, even when a step is long for the waves.
 
 The method works in the frame that turns, and decays, with each linear wave. Its
 steps become short when a wave follows a slower forcing instead, as a strongly
 damped mode does, or a fast harmonic bound to a longer wave. In a periodic train
-of the Korteweg–de Vries equation all harmonics are bound. In the travelling
+of the Korteweg–de Vries equation ([Korteweg and de Vries (1895)](@cite:Korteweg1895)) all harmonics are bound. In the travelling
 train tested, the number of evaluations grew roughly as the square of the
 number of grid points. There [`ETDRK43`](@ref) needs far fewer evaluations.
 
@@ -179,8 +179,8 @@ struct LawsonDP54 <: RungeKuttaMethod end
 """
     LawsonTsit54()
 
-The pair of Tsitouras (2011), order 5(4), with the linear part integrated
-exactly. The first trial needs seven evaluations and further trials six when the starting rate can be reused.
+The pair of [Tsitouras (2011)](@cite:Tsitouras2011), Table 1, order 5(4), with the linear part integrated
+exactly following [Lawson (1967)](@cite:Lawson1967). The first trial needs seven evaluations and further trials six when the starting rate can be reused.
 Its coefficients are computed to 84 digits from the order conditions, since
 the published ones are rounded to sixteen.
 
@@ -204,8 +204,8 @@ struct LawsonTsit54 <: RungeKuttaMethod end
 """
     LawsonVerner(order)
 
-The pairs of Verner (1978) of order 6(5), 7(6), 8(7) and 9(8), with the linear
-part integrated exactly: 8, 10, 13 and 16 evaluations of `N` in each step, one
+The pairs of [Verner (1978)](@cite:Verner1978), Tables 5 to 8, of order 6(5), 7(6), 8(7) and 9(8), with the linear
+part integrated exactly following [Lawson (1967)](@cite:Lawson1967): 8, 10, 13 and 16 evaluations of `N` in each step, one
 fewer with `step = h`. The orders 7, 8 and 9 have stages that go back
 in time, so no linear mode may decay in the direction of the step. Order 9
 also evaluates `N` beyond the end of each step, at the time `t + 4h/3`, and so a
@@ -244,8 +244,9 @@ end
     ClassicalRK4()
 
 The classical Runge–Kutta method of order four applied to the whole right-hand
-side `L u + N(u, t)`, for comparison. For the linear wave `u′ = iωu`,
-stability requires `|hω| ⩽ 2√2`.
+side `L u + N(u, t)`, for comparison. Its tableau is Kutta's classical four-stage
+scheme ([Hairer et al. (1993)](@cite:Hairer1993a), Table 1.2, p. 138), and for the
+linear wave `u′ = iωu`, stability requires `|hω| ⩽ 2√2`.
 
 # Example
 
@@ -274,13 +275,14 @@ struct ClassicalRK4 <: RungeKuttaMethod end
     LawsonRungeKutta(; nodes, rows, weights, companion = ())
 
 Your own explicit Runge–Kutta formula, with the linear part integrated exactly as in
-[`LawsonRK4`](@ref). Copy its table as a book prints it: the `nodes`, which are the
+[`LawsonRK4`](@ref) ([Lawson (1967)](@cite:Lawson1967)). Copy its table as a book prints it: the `nodes`, which are the
 fractions of the step at which the stages stand, the `rows` of coefficients of every
 stage but the first, and the `weights` of the result. The weights of a second result, the
 `companion`, provide the error estimate that a tolerance needs. Fractions such as
 `1//3` serve every precision.
 
-The orders of both results are computed from the table with the conditions of Butcher, so
+The orders of both results are computed from the table with the rooted-tree conditions
+of Butcher ([Hairer et al. (1993)](@cite:Hairer1993a), Theorem 2.13, p. 153), so
 that a misprint shows as a lower [`method_order`](@ref). The formula can enter
 [`ModifiedLawson`](@ref), [`GeneralizedLawson`](@ref), [`OptimizedLawson`](@ref) and
 [`Relaxation`](@ref) like the others.

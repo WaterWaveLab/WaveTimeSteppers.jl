@@ -13,10 +13,10 @@ abstract type LinearPart end
     DiagonalLinear(λ₁, λ₂, rest...)
 
 The linear part that multiplies each entry of the state by its own number,
-`(L u)ₖ = λₖ uₖ`. A dispersive wave of frequency `ωₖ` has `λₖ = −i ωₖ`, and a
+`(L u)ₖ = λₖ uₖ` (a diagonal instance of the semilinear form in [Hochbruck and Ostermann (2010)](@cite:Hochbruck2010), Eq. (2.1), p. 213). A dispersive wave of frequency `ωₖ` has `λₖ = −i ωₖ`, and a
 damping rate `γₖ ⩾ 0` adds `−γₖ`. A mode with a positive real part grows.
 With the usual Fourier coefficients the derivative `∂ₓ` multiplies mode `k` by
-`ik`, so that `u_t + u_xxx = 0` has `λₖ = ik³`. A uniform current `U` adds `−ikU`.
+`ik`, so that the linear Korteweg–de Vries equation `u_t + u_xxx = 0` ([Korteweg and de Vries (1895)](@cite:Korteweg1895), Eq. (12), p. 428) has `λₖ = ik³`. A uniform current `U` adds `−ikU`.
 Put it here: in `N` it can shorten the steps eightfold.
 
 Give an array of the shape of the state, or one number for all its entries. For a
@@ -54,7 +54,7 @@ The linear part that acts on the first two fields `(x, y)` of the state by a
 Both fields must have the same shape and number type. Each matrix entry
 is a number or an array of that shape. The linear water waves
 `η′ = K ψ`, `ψ′ = −g η`, with `K = |k| tanh(|k| d)` in water of
-depth `d`, are `PairLinear(0, K, -g, 0)`. Further fields have no linear part.
+depth `d` ([Zakharov (1968)](@cite:Zakharov1968), Eqs. (1.5) and (1.6), p. 190; [Craig and Sulem (1993)](@cite:Craig1993), Eq. (2.5), p. 75), are `PairLinear(0, K, -g, 0)`. Further fields have no linear part.
 
 # Example
 
@@ -97,7 +97,7 @@ end
 """
     NoLinear()
 
-The zero linear part of `du/dt = N(u, t)`. Each plain Lawson Runge–Kutta method then
+The zero linear part of `du/dt = N(u, t)` ([Hochbruck and Ostermann (2010)](@cite:Hochbruck2010), Eq. (2.1), p. 213, with `L = 0`). Each plain Lawson Runge–Kutta method ([Lawson (1967)](@cite:Lawson1967)) then
 reduces to the classical method of the same name. This is the default linear
 part of [`SemilinearProblem`](@ref).
 

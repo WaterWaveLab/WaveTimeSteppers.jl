@@ -11,7 +11,7 @@ A local estimate can miss [a rapidly turning wave](estimate.md). Reduce `max_ste
 
 ## Damping causes trouble
 
-For a problem with linear damping start with the default [shortDefault](@number). Some methods have stages that go backwards and amplify damped modes. For a viscous front try `method = GeneralizedLawson(LawsonDP54(), 1)`. Under strong damping with rough forcing compare `method = Krogstad43()`. For equal steps the balance below illustrates `ETDRK4()`.
+For a problem with linear damping start with the default [shortDefault](@number) (built on [Cox2002](@cite)). Some methods have stages that go backwards and amplify damped modes. For a viscous front try `method = GeneralizedLawson(LawsonDP54(), 1)` ([Krogstad2005](@cite); [Dormand1980](@cite)). Under strong damping with rough forcing compare `method = Krogstad43()` or `HochbruckOstermann4()` ([Hochbruck2005](@cite), pp. 1086 to 1087). For equal steps the balance below illustrates `ETDRK4()`.
 
 [For a mode tracking the cosine under strong damping, the error at time one depends on how the forcing is integrated. The gap marks zero measured error.](@drawing:balance)
 
@@ -19,7 +19,7 @@ For a problem with linear damping start with the default [shortDefault](@number)
 
 When `GeneralizedLawson()` or `ModifiedLawson()` costs more than expected or its answer drifts, repeat the run with `method = LawsonDP54()` and with the default, and keep the cheapest that agrees with a smaller tolerance. The rest of this section tells when these two methods use their polynomial.
 
-The method [`GeneralizedLawson`](@ref) fits the present forcing and up to two past values at their accepted times. The method [`ModifiedLawson`](@ref) takes derivatives from a cubic on the previous step. Both integrate the polynomial exactly with the linear part. If any of the three tests fails, the plain Lawson method advances that wave without the polynomial on the same step.
+The method [`GeneralizedLawson`](@ref) ([Krogstad2005](@cite), Eqs. (58) and (59)) fits the present forcing and up to two past values at their accepted times. The method [`ModifiedLawson`](@ref) ([Eichwald2013](@cite), Chapter IV) takes derivatives from a cubic on the previous step. Both integrate the polynomial exactly with the linear part. If any of the three tests fails, the plain Lawson method ([Lawson1967](@cite)) advances that wave without the polynomial on the same step.
 
 **Does the step resolve the wave?** Require `|Im(hλ)| + Re(hλ) ⩽ 1`. A pure rotation allows one radian. Damping permits a larger turn. An unresolved rotation can feed the free wave through a quadrature error. At ten radians the weights of `LawsonDP54()` miss [defect](@number) in the integral of `exp(10i(1 − s))` from zero to one.
 
@@ -38,6 +38,6 @@ Over [gainSteps](@number) steps from one, the second rule changes the gain by up
 - If the method has no error estimate, supply `step` or choose a method with [`has_error_estimate`](@ref) equal to `true`. Remove tolerance and controller keywords when setting `step`.
 - If a short step leaves the clock unchanged at a large start time, count time from a nearer origin. Shift any time-dependent forcing consistently.
 - If the step collapses, inspect the last finite state with `observe`. Check that every rate entry is assigned and that `u` is unchanged. Look for a singularity before raising `max_steps`.
-- If a random run rejects sample times, choose equal forward steps with every requested time at a step endpoint. Choose a one-step method without relaxation.
-- If relaxation fails, verify conservation on the spatial grid and remove linear growth, damping and noise. Shorten a long step. At a very short step the energy difference can be lost to rounding. Read the [energy experiment](equation.md#Nonlinear-terms-and-energy) before choosing the invariant.
+- If a random run rejects sample times, choose equal forward steps with every requested time at a step endpoint ([Jentzen2009](@cite)). Choose a one-step method without relaxation.
+- If relaxation fails, verify conservation on the spatial grid and remove linear growth, damping and noise ([Ketcheson2019](@cite); [Ranocha2020](@cite)). Shorten a long step. At a very short step the energy difference can be lost to rounding. Read the [energy experiment](equation.md#Nonlinear-terms-and-energy) before choosing the invariant.
 - If a restart disagrees, restore the saved state and the same equation. After editing either, start a new run at the saved time.

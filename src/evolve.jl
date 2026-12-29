@@ -123,7 +123,7 @@ steps forward in time, with `saveat` at step boundaries only.
   by default one hundredth of `rtol` times the largest modulus in each field at the start.
   For a pair this estimate includes the linear motion due to the other field.
   Give `atol` if the estimate is zero for any field;
-- `first_step`, chosen from the equation by default, and `max_step`, a bound for the length of a trial;
+- `first_step`, chosen automatically from the equation by default (adapted from [Hairer et al. (1993)](@cite:Hairer1993a), Algorithm (4.14), p. 169), and `max_step`, a bound for the length of a trial;
 - `controller`, the law that proposes the next step, by default [`SteadyController`](@ref), which keeps
   the length while it is about right, or [`PIController`](@ref) for a problem without linear part;
 - `saveat`, the times, between `t₀` and `t₁` and in any order, at which a copy of the state is kept, one for each time
@@ -136,7 +136,7 @@ steps forward in time, with `saveat` at step boundaries only.
 # How far to trust a tolerance
 
 In each entry the estimated error of one step must be at most
-`atol + rtol max(|old|, |new|)`, before a relaxation. The final error can be much larger.
+`atol + rtol max(|old|, |new|)`, before a relaxation ([Hairer et al. (1993)](@cite:Hairer1993a), Eq. (4.10), p. 167). The final error can be much larger (compare [Whalen et al. (2015)](@cite:Whalen2015), p. 590, and [Söderlind and Wang (2006)](@cite:Soderlind2006) on tolerance proportionality).
 Repeat an important run with a smaller tolerance and compare. For a weak
 wave the absolute tolerance may dominate. Give a smaller `atol` if that
 wave matters.

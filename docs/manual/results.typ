@@ -139,7 +139,7 @@ The linear terms stand in $L$, and in the seas the damping and the forcing as we
     group[*Developed seas,* $i ψ_t = abs(∂_x)^(1\/2) ψ ∓ abs(ψ)^2 ψ - i γ ψ$ with zero mean #cite(<Zakharov2001>, supplement:[pp. 591 and 592], form:"normal")],
     [Focusing sea],[Upper sign, the state after a long run with the forcing and the damping $γ$],[$2 π$],number("focusing_seaPoints"),number("focusing_seaTime"),
     [Defocusing sea],[Lower sign, the same],[$2 π$],number("defocusing_seaPoints"),number("defocusing_seaTime"),
-    group[*Korteweg–de Vries waves,* $u_t + 6 u u_x + u_(x x x) = 0$],
+    group[*Korteweg–de Vries waves,* $u_t + 6 u u_x + u_(x x x) = 0$ #cite(<Korteweg1895>, supplement:[Eqs. (12) and (20)], form:"normal")],
     [KdV train],[$1\/6 + "cn"^2(x)$],[$2 cal(K)$],number("cnoidalPoints"),number("cnoidalTime"),
     [Steady KdV train],[$"cn"^2(x)$],[$2 cal(K)$],number("steady_trainPoints"),number("steady_trainTime"),
     [Disturbed KdV train],[The KdV train with $0.1 abs(hat(u)_1) 2^(1-j) e^(i θ_j)$ added to $hat(u)_j$ for $j=1,...,5$, and the conjugate to $hat(u)_(-j)$, with $θ_j = j^2 + π j (1\/n - 1\/65)$],[$2 cal(K)$],number("disturbed_trainPoints"),number("disturbed_trainTime"),
@@ -159,7 +159,7 @@ The linear terms stand in $L$, and in the seas the damping and the forcing as we
 
 *The waves of Serre.* The depth at rest and gravity are one, and the state holds $η$ and $G = H u - (H^3 u_x)_x\/3$ with $H = 1+η$. Both waves travel without change at a speed $V$, so that $u = V (1-1\/H)$ and
 $ G = V η - V/3 (η_x^2 + H η_(x x)). $
-The solitary wave has $V^2 = 5\/4$. For the train $m = π\/(2 cal(K)^2)$, with the $cal(K)$ of @definitions, is the mean of $"cn"^2$, and $V^2 = b (b+1\/8) (b+1\/4)$ with $b = (7-m)\/8$. The linear terms in $L$ are those of still water, $η_t = -v_x$ and $G_t = -η_x$, where the velocity $v$ of small waves solves $v - v_(x x)\/3 = G$. #cite(<Serre1953a>, supplement:[Eq. (22), p. 860]) derived the equations, and #cite(<Su1969>, supplement:[p. 536]) found them again. This form of them is due to #cite(<LeMetayer2010>, supplement:[Eqs. (10) to (12), p. 2038]), and both waves stand in #cite(<Carter2011>, supplement:[pp. 260 and 261]).
+The solitary wave has $V^2 = 5\/4$. For the train $m = π\/(2 cal(K)^2)$, with the $cal(K)$ of @definitions, is the mean of $"cn"^2$, and $V^2 = b (b+1\/8) (b+1\/4)$ with $b = (7-m)\/8$. The linear terms in $L$ are those of still water, $η_t = -v_x$ and $G_t = -η_x$, where the velocity $v$ of small waves solves $v - v_(x x)\/3 = G$. The equations were derived by #cite(<Serre1953a>, supplement:[Eq. (22), p. 860]) and rediscovered by #cite(<Su1969>, supplement:[p. 536]). This form of them is due to #cite(<LeMetayer2010>, supplement:[Eqs. (10) to (12), p. 2038]), and both waves stand in #cite(<Carter2011>, supplement:[pp. 260 and 261]).
 
 *The film.* The equation bears the names of Kuramoto and Sivashinsky, and #cite(<Oron1997>, supplement:[Eq. (6.7), p. 971]) credit Nepomnyashchy with it as well. The start is that of #cite(<Kassam2005>, supplement:[Eq. (3.3), p. 1222]).
 

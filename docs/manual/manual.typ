@@ -38,15 +38,15 @@ in units in which the undisturbed envelope has modulus one. Among all ripples on
 
 == Why not simply take short steps? <why>
 
-On the #number("classicalPoints") points of our first grid the shortest wave turns with the frequency $k^2\/2 = #number("classicalFrequency")$, although it carries almost nothing. The classical method of Runge and Kutta amplifies a free wave that turns by more than $2 sqrt(2)$ in a step. To follow the breather from $t=-5$ to $t=5$ it therefore needs at least #number("classicalLeast") steps. With #number("classicalFew") steps the computation breaks up, and with #number("classicalEnough") its largest error is #number("classicalError"). On a grid twice as fine all these numbers of steps are four times larger. The breather itself does not ask for them.
+On the #number("classicalPoints") points of our first grid the shortest wave turns with the frequency $k^2\/2 = #number("classicalFrequency")$, although it carries almost nothing. The classical method of Runge and Kutta #cite(<Hairer1993a>, supplement:[p. 138], form:"normal") amplifies a free wave that turns by more than $2 sqrt(2)$ in a step. To follow the breather from $t=-5$ to $t=5$ it therefore needs at least #number("classicalLeast") steps. With #number("classicalFew") steps the computation breaks up, and with #number("classicalEnough") its largest error is #number("classicalError"). On a grid twice as fine all these numbers of steps are four times larger. The breather itself does not ask for them.
 
-A remark of Lawson removes this burden. Write the equation as
+A remark of @Lawson1967 removes this burden. Write the equation as
 $ u' = L u + N(u), $
 where $L$ turns each mode by itself and $N$ holds the rest, which acts on the modes as a _force_. Without the force a step of length $h$ multiplies $u$ by $e^(h L)$. This is exact, however fast the modes turn. The simplest method of this kind adds the effect of the force at the start of the step,
 $ u(t+h) ≈ e^(h L) (u(t) + h N(u(t))). $ <simplest>
 On the breather the fast empty modes no longer limit the step. The change of the force does, and with it the accuracy that you want.
 
-The methods of the library evaluate the force several times in a step and are far more accurate. They form two families. The _methods of Lawson_ let the whole computation turn with the free modes, as @simplest does. The _exponential methods_ replace the force by a polynomial in time and integrate its effect exactly. The letters ETD in some of their names stand for exponential time differencing. Which family serves your wave better is the subject of @choice.
+The methods of the library evaluate the force several times in a step and are far more accurate. They form two families. The _methods of Lawson_ let the whole computation turn with the free modes, as @simplest does. The _exponential methods_ #cite(<Hochbruck2010>, form:"normal") replace the force by a polynomial in time and integrate its effect exactly. The letters ETD in some of their names stand for exponential time differencing. Which family serves your wave better is the subject of @choice.
 
 == Run a first wave <install>
 
@@ -67,7 +67,7 @@ From then on start Julia with `julia --project=@WaterWaveLab` in any folder. The
 
 The state `u` holds the Fourier coefficients `fft(ψ)/n` of the envelope on `n` points. The library advances these numbers in time and leaves the rest to you: the grid, the boundaries, and the products of fields. The function `breather` is the exact wave of @check, which serves here for the start. The linear part $L$ multiplies the mode of wavenumber $k$ by $-i k^2\/2$. The function `cubic!` writes the force, the term $i abs(ψ)^2 ψ$, into `rate`. The call of #name("evolve!") replaces `u` by the state at the end of the interval, and its option `saveat` keeps copies at the times that you name. In Julia `im` is the imaginary unit, `cis(t)` is $e^(i t)$, `abs2(ψ)` is $abs(ψ)^2$, and dots or `@.` apply an operation to every entry.
 
-*A wave of your own.* Change `n`, `period` and the two terms. With these coefficients a derivative in $x$ multiplies each mode by $i k$. The equation $u_t + 6 u u_x + u_(x x x) = 0$ of Korteweg and de Vries (KdV), for example, has a real field $u$, of which half of the modes suffice. Use `rfft(v) ./ n` for the coefficients of a field `v` and `(2π / period) .* rfftfreq(n, n)` for the wavenumbers. The linear part is then `DiagonalLinear(im .* k .^ 3)`, and the rate squares the field on the grid before it transforms:
+*A wave of your own.* Change `n`, `period` and the two terms. With these coefficients a derivative in $x$ multiplies each mode by $i k$. The equation $u_t + 6 u u_x + u_(x x x) = 0$ of @Korteweg1895 (KdV), for example, has a real field $u$, of which half of the modes suffice. Use `rfft(v) ./ n` for the coefficients of a field `v` and `(2π / period) .* rfftfreq(n, n)` for the wavenumbers. The linear part is then `DiagonalLinear(im .* k .^ 3)`, and the rate squares the field on the grid before it transforms:
 
 ```julia
 rate .= (-3im / n) .* k .* rfft(irfft(n .* u, n) .^ 2)
@@ -130,8 +130,11 @@ In method names such as `LawsonDP54` the final two digits give the orders of the
 // These author and year citations already appear in the Julia help summaries.
 #for key in (<Lawson1967>, <Bogacki1989>, <Dormand1980>, <Tsitouras2011>,
              <Cash1990>, <Verner1978>, <Eichwald2013>, <Krogstad2005>,
-             <Lovisetto2022>, <Cox2002>, <Hochbruck2005>, <Ketcheson2019>,
-             <Ranocha2020>, <Soderlind2002>, <Soderlind2003>, <Balac2013a>) {
+             <Lovisetto2022>, <Cox2002>, <Ding2017a>, <Hochbruck2005>,
+             <Hochbruck2010>, <Kassam2005>, <Ketcheson2019>, <Ranocha2020>,
+             <Ranocha2020a>, <Gustafsson1988>, <Hairer1993a>, <Hairer1996>,
+             <Whalen2015>, <Soderlind2002>, <Soderlind2003>, <Soderlind2006>,
+             <Balac2013a>, <Jentzen2009>, <Korteweg1895>) {
   cite(key, form:none)
 }
 
