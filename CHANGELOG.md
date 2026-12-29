@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 0.2.0
+
+- Relicence `WaveTimeSteppers.jl` from `MIT` to `AGPL-3.0-only` (free for academic, educational, open-source, and non-commercial research use) paired with an optional commercial licence handled through Eudaemonic Enterprises Inc. (`COMMERCIAL.md`); previously published `v0.1.0` and `v0.1.1` snapshots remain under their original `MIT` licence.
+
 ## 0.1.1
 
 - Add verified primary bibliographic citations across all public Julia docstrings (`src/**/*.jl`), online pages, tutorials, model catalogue entries, and the 129-page PDF manual (`refs.bib` expanded from 78 to 80 verified works), linked directly to the permanent sidebar Bibliography.

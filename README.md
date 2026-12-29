@@ -97,5 +97,13 @@ julia --project=test test/runtests.jl
 ## Citation and licence
 
 Please cite Dr. Denys Dutykh, *WaveTimeSteppers.jl*, WaterWaveLab, with the
-version you used. The library is released under the [MIT licence](LICENSE). To
-change it or to add a method, read [AGENTS.md](AGENTS.md).
+version you used (see [CITATION.cff](CITATION.cff)). From version `0.2.0`
+onward, the library is released under the [GNU Affero General Public License,
+version 3 only](LICENSE), free for academic, educational, open-source, and
+non-commercial research use. Organizations wishing to embed or deploy this
+library inside proprietary commercial software or cloud services without
+`AGPL-3.0-only` source-disclosure obligations may request a commercial licence
+through Eudaemonic Enterprises Inc., as described in
+[COMMERCIAL.md](COMMERCIAL.md). For voluntary support see
+[SUPPORT.md](SUPPORT.md), and to change it or add a method read
+[AGENTS.md](AGENTS.md).
