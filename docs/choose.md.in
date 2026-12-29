@@ -21,11 +21,20 @@ Write `method = LawsonDP54()` after the semicolon in `evolve!` to choose a metho
 
 White noise makes the equation stochastic. Set `noise = WhiteNoise(σ)`, keep the default method, take equal steps forward (with exact linear transition covariances following [Jentzen2009](@cite) and second-order weak split kicks following [Talay1990](@cite) and [Leimkuhler2015](@cite)) and halve the step to check the statistics. See [forcing and noise](equation.md#Forcing-and-noise) for sampling and method restrictions.
 
-## Do you need to preserve energy or phase space?
+## Do you need to preserve energy, phase space, or manifold geometry?
 
-For an equation that conserves energy on the grid, give the problem `energy = u -> ...` and the run `method = Relaxation(LawsonDP54())`, which applies the relaxation method of [Ketcheson2019](@cite), [Ranocha2020](@cite) and [Ranocha2020a](@cite). Exclude linear growth, damping and noise. The steps can become a little shorter or longer. See [energy](equation.md#Nonlinear-terms-and-energy).
+For a semilinear equation that conserves energy on the grid, give the problem `energy = u -> ...` and the run `method = Relaxation(LawsonDP54())`, which applies the relaxation method of [Ketcheson2019](@cite), [Ranocha2020](@cite) and [Ranocha2020a](@cite). Exclude linear growth, damping and noise. The steps can become a little shorter or longer. See [energy](equation.md#Nonlinear-terms-and-energy).
 
-Preserving one energy does not imply that the method is symplectic ([Hairer2002](@cite)). None of the methods here guarantees preservation of the canonical two-form for a general Hamiltonian system. For the cubic Schrödinger equation on a collocation grid, a fixed split-step scheme ([Weideman1986](@cite)) can preserve it. Alternate half a step of linear dispersion, an exact nonlinear phase rotation at each point and another half step of dispersion. Each map is a Hamiltonian flow.
+Preserving one energy does not imply that a method is symplectic ([Hairer2002](@cite)). When your equation carries geometric, stiff, or high-precision structure beyond periodic diagonal Fourier modes, choose one of the four companion families directly:
+
+| Structure or goal | Page | Representative methods |
+|:---|:---|:---|
+| Sharp fronts, non-diagonal `L`, or stiff diffusion | [Sharp fronts, implicit midpoint and IMEX](imex-ssp.md) | `SSPRK33()`, `SSPRK104()`, `ImplicitMidpoint()`, `IMEXARS443()`, `IMEXSBDF(4)` |
+| Hamiltonian waves, variational PDEs, or gradient flows | [Symplectic, multi-symplectic and energy-stable](geometric.md) | `StormerVerlet()`, `Yoshida4()`, `BlanesMoan6()`, `GaussLegendreRK(3)`, `PreissmannBox()`, `SAVCN()`, `RelaxedSAV()`, `IEQCN()`, `AverageVectorField()` |
+| Matrix Lie groups, nonautonomous flows, or Stiefel frames | [Lie-group and Stiefel-frame methods](lie-group.md) | `RKMK4()`, `Magnus4()`, `Magnus6()`, `CommutatorFree4()`, `StiefelRKMK4()`, `StiefelCayley()` |
+| Arbitrary order, stiff order preservation, or parallel time | [Deferred correction, Taylor, parallel time and Laguerre](high-order.md) | `SDC()`, `TaylorMethod()`, `Parareal`, `ParaExp`, `LaguerreStep(4)` |
+
+For a separable Hamiltonian in `PartitionedProblem` or an exact subflow splitting in `SplitProblem` (including the split-step scheme of [Weideman1986](@cite) for cubic Schrödinger waves), `StormerVerlet()`, `Yoshida4()`, `Yoshida6()`, `BlanesMoan4()` and `BlanesMoan6()` preserve the canonical two-form explicitly. Non-separable Hamiltonians preserve the two-form with `GaussLegendreRK(s)` or `ImplicitMidpoint()`. See [symplectic-energy](@manual), [stiff-imex](@manual), [lie-group](@manual) and [high-order](@manual).
 
 ## Is your wave missing?
 

@@ -3,21 +3,21 @@
 #set cite(form:"prose")
 #let part(title) = [#v(4mm)#text(size:14pt,fill:navy,title)#parbreak()]
 #show: manual.with(subtitle:"Time integration of waves",opening:[
-  On a fine grid a wave is a sum of many modes. The shortest of them turn fastest and carry almost nothing. All methods of WaveTimeSteppers but the classical one move every free mode exactly, however fast it turns. They spend their steps on the forces between the modes. This book is the manual of the library. It teaches how to run a wave, also under a random force, how to choose a method for it, and how far to trust the result. It writes out every method of the library and proves its order.
+  On a fine grid a wave is a sum of many modes whose shortest harmonics turn fastest and carry almost nothing. The exponential and integrating-factor methods of WaveTimeSteppers move every free Fourier mode exactly, spending their steps on nonlinear coupling. Four companion chapters cover equations beyond diagonal Fourier modes: SSP, implicit midpoint and IMEX schemes; symplectic, multi-symplectic, SAV, IEQ and Average Vector Field integrators; Lie-group, Magnus and Stiefel-frame methods; and spectral deferred correction, arbitrary-precision Taylor, Parareal, ParaExp and Laguerre steppers. This book teaches how to run a wave (also under random forcing), choose a method, and check every proof and conservation law.
 
-  One idea carries the book. A method has to follow the phase between a wave and the force that acts on it. The methods of Lawson are at ease when the force turns with the wave, the exponential methods when the force is slow. Two questions therefore lead from a wave to a method, and forty waves put this rule to the test.
+  One idea carries the semilinear chapters: a method must follow the phase between a wave and its force. Lawson methods excel when the force turns with the wave, exponential methods when it is slow, and forty waves test the resulting two-question rule.
 
-  Two results are proved here that we have not found elsewhere. The first follows a small disturbance through a step of a Lawson method and gives, away from resonance, the rate at which a weak coupling makes it grow. On a travelling train this rate explains why such a method can need four times as many steps on a grid twice as fine. The second places one more evaluation of the force at half the golden ratio. To first order in its damping, no weakly damped wave then hides from the estimate of the error.
-  #v(4mm)
-  #drawing("breather",placement:none,width:72%,caption:[An Akhmediev breather grows from an almost uniform train and recedes. The ring marks the largest computed modulus, #number("peak"), at the origin. Space and time are dimensionless.]) <fig-breather>
+  Four results proved here extend or correct the published literature: the weak-coupling growth rate of a Lawson step, a golden-ratio error estimate that prevents weakly damped modes from hiding (including fifth-order pairs), the third-order Laguerre A-stability correction of Theorem 6(3) in @Causley2016 (with L-stability proved through order six), and two published misprints in @Blanes2009 alongside the exact two-level energy dissipation of BDF2-SAV on oscillators.
+  #v(2mm)
+  #drawing("breather",placement:none,width:66%,caption:[An Akhmediev breather grows from an almost uniform train and recedes. The ring marks the largest computed modulus, #number("peak"), at the origin. Space and time are dimensionless.]) <fig-breather>
 ],guide:[
   #pagebreak()
   #part[Where to begin]
-  If you have a wave to compute, read @first and then @choice. The first runs a wave and shows what a tolerance promises. The other leads by two questions from a wave to a call and gathers all advice of the book in one table (@advice). It goes on to long runs, coupled fields, conserved energies, random forces and interrupted runs.
+  If you have a periodic semilinear wave to compute, read @first and then @choice. The first runs a wave and shows what a tolerance promises. The other leads by two questions from a wave to a call and gathers all advice of the book in one table (@advice). It goes on to long runs, coupled fields, conserved energies, random forces and interrupted runs.
 
-  If you want to know why, read @split. It says what a step has to follow, when a finer grid costs more, and when an error estimate can be deceived. @methods writes out every method with its coefficients, the proof of its order, its estimate and its author, so that you can rebuild or change it. @results holds what was measured, first in one table (@findings), with the definitions of the forty waves. If such methods are new to you, read the first pages of @split before @choice, and the opening of @angles, which defines the number that the choice begins with. The proofs can wait.
+  If you want to know why, read @split. It says what a step has to follow, when a finer grid costs more, and when an error estimate can be deceived. @methods writes out every Lawson and exponential method with its coefficients, the proof of its order, its estimate and its author. Four dedicated chapters then develop the broader time-integration families in full: @stiff-imex covers dense and matrix-free linear operators, strong-stability-preserving Runge–Kutta, implicit midpoint and implicit–explicit schemes; @symplectic-energy covers symplectic splittings, Gauss–Legendre collocation, multi-symplectic box schemes and unconditionally energy-stable SAV, IEQ and Average Vector Field integrators; @lie-group covers matrix Lie-group, Magnus, commutator-free and Stiefel or Lagrangian-frame methods; and @high-order covers spectral deferred correction, arbitrary-precision Taylor integration, parallel-in-time Parareal and ParaExp, and Laguerre time stepping. @results holds what was measured on the forty periodic waves, first in one table (@findings). If these methods are new to you, read the first pages of @split before @choice, and the opening of @angles, which defines the number that the choice begins with. The proofs can wait.
 
-  To run a different equation, try the nine checks in @models, or walk through the four progressive hands-on studies in @tutorials. The reference at the end lists every public name, and @long-tables the long tables of coefficients. The web pages hold the same examples and numbers.
+  To run a different equation, try the nine checks in @models, or walk through the seven progressive hands-on studies in @tutorials. The reference at the end lists every public name, and @long-tables the long tables of coefficients. The web pages hold the same examples and numbers.
 
   #part[What this book proves and what it measures]
   A proposition, a lemma or a theorem is proved where it stands. Those on the order of a method hold for every smooth equation, in the limit of short steps. Most of the others treat one wave under one force, which isolates one effect. A result is called _computed_ when it follows from the equations of a step without a run, and _measured_ when a run was compared with an exact solution or with a much finer computation. No theorem here covers a nonlinear wave followed with steps of varying length. The advice on methods therefore rests on measurements, and the theorems explain them.
@@ -109,6 +109,14 @@ The grid adds an error of its own. On $n$ points the waves of index $j$ and $j-n
 #include "theory.typ"
 #pagebreak()
 #include "methods.typ"
+#pagebreak()
+#include "stiff_imex.typ"
+#pagebreak()
+#include "symplectic_energy.typ"
+#pagebreak()
+#include "lie_group.typ"
+#pagebreak()
+#include "high_order.typ"
 #pagebreak()
 #include "choice.typ"
 #pagebreak()

@@ -2,7 +2,7 @@
 #import "/WaterWaveDocs/manual.typ": *
 = Guided tutorials <tutorials>
 
-The four tutorials in this chapter walk through complete time-integration decisions in `WaveTimeSteppers`. Each tutorial starts with a hand-checkable prediction, confronts intuition with numerical evidence, triggers a realistic failure mode so that a library guardrail or quantitative check catches it, recovers cleanly and closes with boundary checks and a production checklist. Every program matches its online page line for line and runs inside one shared Julia session.
+The seven tutorials in this chapter walk through complete time-integration decisions in `WaveTimeSteppers`. Each tutorial starts with a hand-checkable prediction, confronts intuition with numerical evidence, triggers a realistic failure mode so that a library guardrail or quantitative check catches it, recovers cleanly and closes with boundary checks and a production checklist. Every program matches its online page line for line and runs inside one shared Julia session.
 
 == Tutorial 1: Choosing a method with the phase ratio <tutorial-phase>
 
@@ -82,7 +82,7 @@ Advanced wave studies combine white-noise forcing, precision escalation past dou
 
 #example("tut_stochastic_precision-1")
 
-Step 2 sweeps #name("ETDRK54") across `Float32`, `Float64` and `Double64` on $u' = 3 i u + u^2 cos t$ down to $h = 1\/64$, revealing the single- and double-precision roundoff ceilings while `Double64` maintains exact fifth-order convergence to $1.14 × 10^(-17)$ (and @fig-tut_stochastic_precision continues the same sweep down to $h = 1\/512$ past $10^(-24)$), and verifies that the factored fifth-order defect vanishes bit for bit on a constant force in `Float32` (@digits, @accuracy, @functions and @exponential-fifth; compare @Kassam2005 on small-argument cancellation).
+Step 2 sweeps #name("ETDRK54") across `Float32`, `Float64` and `Double64` on $u' = 3 i u + u^2 cos t$ down to $h = 1\/1024$, revealing the single- and double-precision roundoff ceilings while `Double64` maintains exact fifth-order convergence to $1.14 × 10^(-17)$ (and @fig-tut_stochastic_precision continues the same sweep down to $h = 1\/16384$ past $10^(-24)$), and verifies that the factored fifth-order defect vanishes bit for bit on a constant force in `Float32` (@digits, @accuracy, @functions and @exponential-fifth; compare @Kassam2005 on small-argument cancellation).
 
 #example("tut_stochastic_precision-2")
 
@@ -99,3 +99,9 @@ Step 4 verifies zero heap allocations per #name("step!") across #name("ETDRK43")
 Step 5 verifies deterministic time reversal to $1.27 × 10^(-13)$ and coupled two-field stochastic forcing with #name("PairLinear") and #name("WhiteNoise")`(0, 1.0)` (@pair-kicks). In production runs, silence noise on undamped mean modes, check weak observables by halving `step`, type problem constants in the state's floating-point type and verify zero allocations before moving to a graphics card.
 
 #example("tut_stochastic_precision-5")
+
+#include "tut_imex_ssp.typ"
+
+#include "tut_geometric.typ"
+
+#include "tut_lie_highorder.typ"

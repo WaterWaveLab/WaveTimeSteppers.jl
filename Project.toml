@@ -3,7 +3,7 @@
 name = "WaveTimeSteppers"
 uuid = "e71bfc26-e85f-4b0d-938c-f5d036c101d7"
 authors = ["Dr. Denys Dutykh <contact@waterwavelab.org>"]
-version = "0.2.0"
+version = "0.3.0"
 license = "AGPL-3.0-only"
 
 [deps]

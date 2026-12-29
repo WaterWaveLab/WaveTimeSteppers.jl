@@ -57,9 +57,23 @@ mutable struct TimeStepper{T,C,S,M,P,K,R,W,G}
     started::Bool
 end
 
-function TimeStepper(problem::SemilinearProblem, u; method = nothing, start_time::Real = 0,
+needs_rotation(::TimeMethod) = true
+allows_relaxation(::TimeMethod) = true
+allows_relaxation(::LawsonAdamsBashforth) = false
+allows_noise(::TimeMethod) = true
+allows_noise(::LawsonAdamsBashforth) = false
+is_time_symmetric(::TimeMethod) = false
+
+function make_kernel(base::TimeMethod, problem::AbstractTimeProblem, u)
+    problem isa SemilinearProblem || throw(ArgumentError(
+        "$(nameof(typeof(base))) requires a SemilinearProblem (got $(nameof(typeof(problem))))"))
+    return make_kernel(base, problem_linear(problem), u)
+end
+default_method(p::AbstractTimeProblem) = default_method(problem_linear(p))
+
+function TimeStepper(problem::AbstractTimeProblem, u; method = nothing, start_time::Real = 0,
                      rng::AbstractRNG = default_rng())
-    method = something(method, default_method(problem.linear))
+    method = something(method, default_method(problem))
     T = real_type(u)
     C = clock_type(T)
     isfinite(C(start_time)) || throw(ArgumentError("start_time must be finite (got $start_time)"))
@@ -69,15 +83,25 @@ function TimeStepper(problem::SemilinearProblem, u; method = nothing, start_time
         "method must be a time-stepping method with its parentheses, such as ETDRK43() (got $method)"))
     any(isempty, components(u)) && throw(ArgumentError("a field of the state is empty"))
     p = adapt_problem(problem, u)
+    L = problem_linear(p)
+    wn = problem_noise(p)
     if relaxed
-        p.energy === nothing && throw(ArgumentError(
+        problem_energy(p) === nothing && throw(ArgumentError(
             "Relaxation needs the conserved energy: SemilinearProblem(nonlinear!, linear; energy = u -> ...)"))
-        p.noise === nothing && growth_bounds(p.linear, T) == (0, 0) || throw(ArgumentError(
+        wn === nothing && growth_bounds(L, T) == (0, 0) || throw(ArgumentError(
             "Relaxation preserves an energy, and so needs a problem without damping and noise"))
     end
-    p.noise === nothing || !(base isa LawsonAdamsBashforth) || throw(ArgumentError(
-        "LawsonAdamsBashforth relies on a smooth past, which a random forcing does not give; choose a one-step method"))
-    return TimeStepper(method, p, make_kernel(base, p.linear, u), Rotation(p.linear, u), make_kick(p.noise, p.linear, u), rng,
+    if wn !== nothing && !allows_noise(base)
+        base isa LawsonAdamsBashforth && throw(ArgumentError(
+            "LawsonAdamsBashforth relies on a smooth past, which a random forcing does not give; choose a one-step method"))
+        throw(ArgumentError("$(nameof(typeof(base))) does not support WhiteNoise random forcing; choose a one-step Lawson or ETD method"))
+    end
+    if wn !== nothing && !(L isa Union{NoLinear,DiagonalLinear,PairLinear})
+        throw(ArgumentError(
+            "WhiteNoise random forcing supports NoLinear, DiagonalLinear and PairLinear (got $(nameof(typeof(L))))"))
+    end
+    rot = needs_rotation(base) ? Rotation(L, u) : nothing
+    return TimeStepper(method, p, make_kernel(base, p, u), rot, make_kick(wn, L, u), rng,
                        new_state(u), new_state(u), new_state(u), new_state(u), new_state(u),
                        C(start_time), Moment(C(start_time)), Moment(C(start_time)), zero(T), T(NaN), T(NaN), zero(T), false)
 end
@@ -171,7 +195,7 @@ function begin_step!(u, s::TimeStepper{T}, h) where {T}
     s.kick === nothing || h >= 0 || throw(ArgumentError("a random forcing acts forward in time only (got the step $h)"))
     iszero(h) || !iszero(s.last_step) || sees(s, h) || throw(ArgumentError(unseen_step(current_time(s), h)))
     if !s.started
-        check_problem!(u, s)
+        probe_problem!(u, s, s.kernel)
         s.started = true
     elseif !same_state(u, s.right)
         finite_state(u) || throw(DomainError(h, "the state holds infinite or undefined values at t = $(current_time(s))"))
@@ -185,6 +209,13 @@ function begin_step!(u, s::TimeStepper{T}, h) where {T}
 end
 
 # The first evaluation of N also finds the two usual mistakes in writing it.
+probe_problem!(u, s::TimeStepper, ::Union{LawsonStages,ExponentialStages,AdamsStages}) = check_problem!(u, s)
+function probe_problem!(u, s::TimeStepper, kernel)
+    finite_state(u) || throw(ArgumentError(
+        "the initial state, at t = $(current_time(s)), holds infinite or undefined values; look for them with all(isfinite, x) in each field x"))
+    return nothing
+end
+
 function check_problem!(u, s::TimeStepper{T}) where {T}
     finite_state(u) || throw(ArgumentError(
         "the initial state, at t = $(current_time(s)), holds infinite or undefined values; look for them with all(isfinite, x) in each field x"))
@@ -205,7 +236,7 @@ rate_holder(k::AdamsStages) = k.starter
 # Accept the trial as the state after a step of length H, which ends at the time `to` if one was given. `unchanged` tells
 # that it is the result of the method itself, so that the last evaluation of N belongs to it.
 function finish_step!(u, s::TimeStepper, H, unchanged, to)
-    s.kick === nothing ? accept!(s.kernel, s.problem.linear, u, s.trial, H, unchanged) : forget!(s.kernel)
+    s.kick === nothing ? accept!(s.kernel, problem_linear(s.problem), u, s.trial, H, unchanged) : forget!(s.kernel)
     copy_state!(s.left, u)
     copy_state!(u, s.trial)
     copy_state!(s.right, u)
@@ -315,8 +346,8 @@ function adaptive_step!(u, s::TimeStepper{T}, h::Real; rtol::Real = T(1) / 10^6,
     s.kick === nothing || throw(ArgumentError(RANDOM_NEEDS_EQUAL_STEPS))
     isfinite(h) && !iszero(h) || throw(ArgumentError("an adaptive step starts from a trial of finite length other than zero (got $h)"))
     max_retries >= 0 || throw(ArgumentError("max_retries must not be negative (got $max_retries)"))
-    floors = tolerances(atol, s.problem.linear, u, T(rtol), h)
-    law = something(controller, default_controller(s.problem.linear))
+    floors = tolerances(atol, problem_linear(s.problem), u, T(rtol), h)
+    law = something(controller, default_controller(problem_linear(s.problem)))
     return controlled_step!(u, s, h, T(rtol), floors, law, max_retries, nothing)
 end
 

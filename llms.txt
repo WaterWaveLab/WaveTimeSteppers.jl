@@ -2,7 +2,7 @@
 
 # WaveTimeSteppers.jl
 
-> Advance a semilinear equation in time. A constant linear part can act on each Fourier mode by a scalar or a two-by-two matrix.
+> Advance semilinear, stiff, Hamiltonian, energy-stable, Lie-group, manifold and high-order differential equations in time, from `Float32` to arbitrary-precision `BigFloat`.
 
 Use Julia 1.10 or later with WaveTimeSteppers in the active environment.
 
@@ -30,6 +30,15 @@ For the other problems compute `R = phase_ratio(u, p, t)` on a typical state `u`
 
 The method `DingKang43()` saves one call in each adaptive step, 11 to 26 % of the calls on our sixteen waves at the error 10⁻⁶, but its estimate of the error can be blind, even for a force without explicit time dependence. Check it against another method before you rely on it. Two fifth-order exponential pairs are also available: `ETDRK54()` (seven calls per adaptive step, six per equal step, whose seventh stage at half the golden ratio sees every single turning force) and `ETDRK54FSAL()` (six calls per step by reusing the endpoint force, with blind spots at roots of `tan(θ/2) = θ/2` and at `θ = 8πm`, to be checked against `ETDRK54()` or `ETDRK43()`). An explicit Runge–Kutta formula of your own becomes a method with `LawsonRungeKutta`.
 
+## Beyond diagonal Fourier problems
+
+Five additional integrator families share the same `TimeStepper`, `step!`, `evolve!`, restart and multi-precision interface:
+
+- **Sharp fronts, non-diagonal `L` and stiff diffusion:** `MatrixLinear`, `OperatorLinear`, `SSPRK22`, `SSPRK33`, `SSPRK43`, `SSPRK104`, `ImplicitMidpoint`, `IMEXEuler`, `IMEXARS222`, `IMEXARS232`, `IMEXARS233`, `IMEXARS343`, `IMEXARS443`, `IMEXCNAB` and `IMEXSBDF(1..4)`.
+- **Symplectic, multi-symplectic and energy-stable flows:** `PartitionedProblem`, `SplitProblem`, `SymplecticEuler`, `StormerVerlet`, `Yoshida4`, `Yoshida6`, `BlanesMoan4`, `BlanesMoan6`, `SymmetricComposition`, `GaussLegendreRK(s)`, `MultiSymplecticProblem`, `PreissmannBox`, `multisymplectic_residual`, `EnergyProblem`, `SAVCN`, `SAVBDF2`, `RelaxedSAV`, `IEQCN`, `IEQBDF2`, `AverageVectorField`, `modified_energy` and `sav_variable`.
+- **Lie groups, nonautonomous linear flows and Stiefel frames:** `LieGroupProblem`, `LinearNonautonomousProblem`, `StiefelProblem`, `RKMK2`, `RKMK3`, `RKMK4`, `Magnus2`, `Magnus4`, `Magnus6`, `CommutatorFree4`, `StiefelMidpoint`, `StiefelRKMK4`, `StiefelCayley`, `orthogonality_error`, `symplectic_frame_error` and matrix Lie-algebra utilities (`matrix_exp`, `cayley_map`, `commutator`, `dexpinv`, `dcayinv`, `hat_so3`, `vee_so3`).
+- **Deferred correction, Taylor, parallel-in-time and Laguerre stepping:** `SDC`, `TaylorMethod`, `TaylorJet`, `taylor_eval`, `Parareal` (`parareal!`), `ParaExp` (`paraexp!`) and `LaguerreStep(1..6)`.
+
 ## Check a run
 
 A tolerance limits the estimated error of each step, not the error of the result. Repeat an important run with a tolerance ten times smaller and on a finer grid. For long deterministic runs prefer a tolerance to equal steps, which can feed a tiny disturbance until the wave breaks up.
@@ -46,6 +55,13 @@ In the Julia REPL, open `?evolve!` for fixed and adaptive steps, sampling and re
 - [Tutorial 2: hidden fast damping](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/tutorial-hidden.md): Catch deceived error estimates and apply recovery guardrails.
 - [Tutorial 3: long conservative runs](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/tutorial-longrun.md): Keep dispersive runs grid-independent, relaxed and resumable.
 - [Tutorial 4: white noise and precision](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/tutorial-stochastic-precision.md): Validate stochastic statistics, escalate to Double64 and run zero-allocation loops.
+- [Tutorial 5: SSP, implicit midpoint, IMEX and Laguerre](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/tutorial-imex-ssp.md): Enforce positivity, treat non-diagonal stiff operators and avoid stiff order reduction.
+- [Tutorial 6: symplectic, multi-symplectic and energy-stable](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/tutorial-geometric.md): Preserve phase-space volume, local conservation laws and modified or exact energies.
+- [Tutorial 7: Lie groups, Stiefel frames, SDC, Taylor and parallel time](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/tutorial-lie-highorder.md): Stay on orthogonal and symplectic manifolds, reach arbitrary precision and parallelize across time slices.
 - [Interface and tests](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/AGENTS.md): Find the conventions and the test commands.
-- [Every method written out](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/formulas.md): Read the formula, the coefficients and the source of each method, the rules for the length of the step and the random increments.
+- [Every method written out](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/formulas.md): Read the formula, the coefficients and the source of each Lawson and exponential method, the rules for the length of the step and the random increments.
+- [Sharp fronts, implicit midpoint and IMEX](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/imex-ssp.md): Read the formulas and API for `MatrixLinear`, `OperatorLinear`, SSP, implicit midpoint and IMEX methods.
+- [Symplectic, multi-symplectic and energy-stable](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/geometric.md): Read the formulas and API for symplectic splittings, Gauss–Legendre, Preissmann box, SAV, IEQ and Average Vector Field methods.
+- [Lie-group and Stiefel-frame integrators](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/lie-group.md): Read the formulas and API for RKMK, Magnus, commutator-free and Stiefel-manifold integrators.
+- [Deferred correction, Taylor, parallel time and Laguerre](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/docs/src/high-order.md): Read the formulas and API for SDC, Taylor series, Parareal, ParaExp and Laguerre stepping.
 - [Module](https://raw.githubusercontent.com/WaterWaveLab/WaveTimeSteppers.jl/main/src/WaveTimeSteppers.jl): Read the module help and see the public names.

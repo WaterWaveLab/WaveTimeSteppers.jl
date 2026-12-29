@@ -5,15 +5,15 @@ This page leads from a wave to a call. It tells which method was the fastest on 
 
 ## Which method fits the wave?
 
-Without a `method`, [`evolve!`](@ref) uses [`LawsonDP54`](@ref) ([Lawson1967](@cite); [Dormand1980](@cite)) for a problem without a linear
-part, and this choice can stay. With a linear part it uses [`ETDRK43`](@ref) (built on [Cox2002](@cite)), a safe start
+Without a `method`, [`evolve!`](@ref) uses [`LawsonDP54`](@ref) ([Lawson (1967)](@cite:Lawson1967); [Dormand and Prince (1980)](@cite:Dormand1980)) for a problem without a linear
+part, and this choice can stay. With a linear part it uses [`ETDRK43`](@ref) (built on [Cox and Matthews (2002)](@cite:Cox2002)), a safe start
 and seldom the cheapest choice. Two questions then lead to a better one.
 
 Does the force turn with the waves? Take a typical state `u` of the run at its time `t`, not
 the start, and compute `R = phase_ratio(u, problem, t)`, see [`phase_ratio`](@ref). This number
 divides the speed at which the force changes for an observer who turns with each free wave by
 its speed for one at rest. Below one the force turns with the waves. Is the
-wave of Korteweg–de Vries type ([Korteweg1895](@cite))? We call it so when the force contains a derivative, the
+wave of Korteweg–de Vries type ([Korteweg and de Vries (1895)](@cite:Korteweg1895))? We call it so when the force contains a derivative, the
 frequency grows at least like `k²`, and no strong damping acts on the short waves.
 
 | Phase ratio | Wave | Method to try |
@@ -33,11 +33,11 @@ costlier. On our disturbed wave train its cost grew like the square of the numbe
 while the default made the same calls on every grid.
 
 On sixteen waves the default cost at most about [etdRisk](@number) times as much as the cheapest method, for
-the same error. The method [`Krogstad43`](@ref) (built on [Krogstad2005](@cite)) did as well, with [krogstadRisk](@number) times, since a difference
+the same error. The method [`Krogstad43`](@ref) (built on [Krogstad (2005)](@cite:Krogstad2005)) did as well, with [krogstadRisk](@number) times, since a difference
 below ten per cent decides nothing. A wave train followed over [pairPeriods](@number) periods decided. There
 `Krogstad43()` took [pairRange](@number) times as many evaluations as `ETDRK43()`.
 
-The method [`DingKang43`](@ref) ([Ding2017a](@cite)) uses the force at the end of a step again in the next one. This saves
+The method [`DingKang43`](@ref) ([Ding and Kang (2017)](@cite:Ding2017a)) uses the force at the end of a step again in the next one. This saves
 one evaluation in each adaptive step, [savedShare](@number) of the cost on these waves. Its
 estimate of the error can be blind, that is, see almost nothing of a large error, even for a
 force without explicit time dependence. Check it against another method before you rely on it.
@@ -45,7 +45,7 @@ force without explicit time dependence. Check it against another method before y
 Two fifth-order exponential pairs are available when higher accuracy is needed on bound or stiff
 waves. The pair [`ETDRK54`](@ref) adds a seventh force evaluation at half the golden ratio for
 its fourth-order estimate and sees every single turning force, at the price of seven evaluations
-per adaptive step (six for equal steps) and more storage. The pair [`ETDRK54FSAL`](@ref) (whose classical limit belongs to [Balac2013a](@cite)) reuses
+per adaptive step (six for equal steps) and more storage. The pair [`ETDRK54FSAL`](@ref) (whose classical limit belongs to [Balac (2013)](@cite:Balac2013a)) reuses
 the force at the accepted endpoint so both adaptive and equal steps cost six evaluations, but its
 estimate has exact blind spots where the linear angle `θ = |ωh|` satisfies `tan(θ/2) = θ/2` or
 `θ = 8πm`, so check it against [`ETDRK54`](@ref) or [`ETDRK43`](@ref) before relying on it.
@@ -64,11 +64,20 @@ Write `method = LawsonDP54()` after the semicolon in `evolve!` to choose a metho
 
 White noise makes the equation stochastic. Set `noise = WhiteNoise(σ)`, keep the default method, take equal steps forward (with exact linear transition covariances following [Jentzen2009](@cite) and second-order weak split kicks following [Talay1990](@cite) and [Leimkuhler2015](@cite)) and halve the step to check the statistics. See [forcing and noise](equation.md#Forcing-and-noise) for sampling and method restrictions.
 
-## Do you need to preserve energy or phase space?
+## Do you need to preserve energy, phase space, or manifold geometry?
 
-For an equation that conserves energy on the grid, give the problem `energy = u -> ...` and the run `method = Relaxation(LawsonDP54())`, which applies the relaxation method of [Ketcheson2019](@cite), [Ranocha2020](@cite) and [Ranocha2020a](@cite). Exclude linear growth, damping and noise. The steps can become a little shorter or longer. See [energy](equation.md#Nonlinear-terms-and-energy).
+For a semilinear equation that conserves energy on the grid, give the problem `energy = u -> ...` and the run `method = Relaxation(LawsonDP54())`, which applies the relaxation method of [Ketcheson2019](@cite), [Ranocha2020](@cite) and [Ranocha2020a](@cite). Exclude linear growth, damping and noise. The steps can become a little shorter or longer. See [energy](equation.md#Nonlinear-terms-and-energy).
 
-Preserving one energy does not imply that the method is symplectic ([Hairer2002](@cite)). None of the methods here guarantees preservation of the canonical two-form for a general Hamiltonian system. For the cubic Schrödinger equation on a collocation grid, a fixed split-step scheme ([Weideman1986](@cite)) can preserve it. Alternate half a step of linear dispersion, an exact nonlinear phase rotation at each point and another half step of dispersion. Each map is a Hamiltonian flow.
+Preserving one energy does not imply that a method is symplectic ([Hairer2002](@cite)). When your equation carries geometric, stiff, or high-precision structure beyond periodic diagonal Fourier modes, choose one of the four companion families directly:
+
+| Structure or goal | Page | Representative methods |
+|:---|:---|:---|
+| Sharp fronts, non-diagonal `L`, or stiff diffusion | [Sharp fronts, implicit midpoint and IMEX](imex-ssp.md) | `SSPRK33()`, `SSPRK104()`, `ImplicitMidpoint()`, `IMEXARS443()`, `IMEXSBDF(4)` |
+| Hamiltonian waves, variational PDEs, or gradient flows | [Symplectic, multi-symplectic and energy-stable](geometric.md) | `StormerVerlet()`, `Yoshida4()`, `BlanesMoan6()`, `GaussLegendreRK(3)`, `PreissmannBox()`, `SAVCN()`, `RelaxedSAV()`, `IEQCN()`, `AverageVectorField()` |
+| Matrix Lie groups, nonautonomous flows, or Stiefel frames | [Lie-group and Stiefel-frame methods](lie-group.md) | `RKMK4()`, `Magnus4()`, `Magnus6()`, `CommutatorFree4()`, `StiefelRKMK4()`, `StiefelCayley()` |
+| Arbitrary order, stiff order preservation, or parallel time | [Deferred correction, Taylor, parallel time and Laguerre](high-order.md) | `SDC()`, `TaylorMethod()`, `Parareal`, `ParaExp`, `LaguerreStep(4)` |
+
+For a separable Hamiltonian in `PartitionedProblem` or an exact subflow splitting in `SplitProblem` (including the split-step scheme of [Weideman1986](@cite) for cubic Schrödinger waves), `StormerVerlet()`, `Yoshida4()`, `Yoshida6()`, `BlanesMoan4()` and `BlanesMoan6()` preserve the canonical two-form explicitly. Non-separable Hamiltonians preserve the two-form with `GaussLegendreRK(s)` or `ImplicitMidpoint()`. See [symplectic-energy](@manual), [stiff-imex](@manual), [lie-group](@manual) and [high-order](@manual).
 
 ## Is your wave missing?
 
@@ -141,11 +150,11 @@ from the result estimates the error.
 With [`LawsonRungeKutta`](@ref) an explicit Runge–Kutta formula of your own becomes a Lawson method.
 
 Three more build on a Lawson Runge–Kutta method `m` and keep its order and its
-evaluation count for deterministic steps. The methods [`GeneralizedLawson`](@ref)`(m, q)` ([Krogstad2005](@cite)) and [`ModifiedLawson`](@ref)`(m, q)` ([Eichwald2013](@cite))
-integrate a polynomial fitted to `N` exactly. The method [`OptimizedLawson`](@ref)`(m)` ([Lovisetto2022](@cite))
+evaluation count for deterministic steps. The methods [`GeneralizedLawson`](@ref)`(m, q)` ([Krogstad (2005)](@cite:Krogstad2005)) and [`ModifiedLawson`](@ref)`(m, q)` ([Eichwald (2013)](@cite:Eichwald2013))
+integrate a polynomial fitted to `N` exactly. The method [`OptimizedLawson`](@ref)`(m)` ([Lovisetto et al. (2022)](@cite:Lovisetto2022))
 moves the mean nonlinear frequency into the linear part. With any one-step method,
-[`Relaxation`](@ref)`(m)` ([Ketcheson2019](@cite); [Ranocha2020](@cite)) conserves the energy of the problem by adjusting the step
-and may need extra evaluations. Random forcing ([Jentzen2009](@cite)) requires equal forward steps
+[`Relaxation`](@ref)`(m)` ([Ketcheson (2019)](@cite:Ketcheson2019); [Ranocha et al. (2020)](@cite:Ranocha2020)) conserves the energy of the problem by adjusting the step
+and may need extra evaluations. Random forcing ([Jentzen and Kloeden (2009)](@cite:Jentzen2009)) requires equal forward steps
 with a one-step method without relaxation. Each kick invalidates the saved rate. Keep the
 default there and repeat the run with half the step.
 

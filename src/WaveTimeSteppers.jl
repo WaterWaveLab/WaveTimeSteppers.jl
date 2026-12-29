@@ -136,11 +136,11 @@ true
 """
 module WaveTimeSteppers
 
-using LinearAlgebra: dot, norm
+using LinearAlgebra: I, SymTridiagonal, dot, eigen, issuccess, ldiv!, lu, mul!, norm
 using Random: AbstractRNG, default_rng, randn!
 import WaterWaveBase: energy, evolve!, step!
 
-export SemilinearProblem, DiagonalLinear, PairLinear, NoLinear, WhiteNoise
+export AbstractTimeProblem, SemilinearProblem, DiagonalLinear, PairLinear, MatrixLinear, OperatorLinear, NoLinear, WhiteNoise
 export evolve!, step!, adaptive_step!, interpolate!
 export TimeStepper, Evolution, EvolutionRestart, components, current_time
 export LawsonRK4, LawsonRK43, LawsonBS32, LawsonCashKarp54, LawsonDP54, LawsonTsit54
@@ -149,8 +149,11 @@ export ModifiedLawson, GeneralizedLawson, OptimizedLawson
 export ETDHeun21, ETDRK4, ETDRK43, DingKang43, Krogstad4, Krogstad43, HochbruckOstermann4, ETDRK54, ETDRK54FSAL
 export Relaxation, SteadyController, ElementaryController, PIController, H211b, H211PI
 export TimeMethod, phi, phase_ratio, method_order, has_error_estimate
+export SSPMethod, SSPRK22, SSPRK33, SSPRK43, SSPRK104, ImplicitMidpoint
+export IMEXMethod, IMEXEuler, IMEXARS222, IMEXARS232, IMEXARS233, IMEXARS343, IMEXARS443, IMEXCNAB, IMEXSBDF
 
 include("states.jl")
+include("quadrature.jl")
 include("phi.jl")
 include("linear.jl")
 include("noise.jl")
@@ -166,5 +169,18 @@ include("ratio.jl")
 include("relaxation.jl")
 include("evolve.jl")
 include("show.jl")
+include("ssp.jl")
+include("implicit.jl")
+include("imex.jl")
+include("symplectic.jl")
+include("multisymplectic.jl")
+include("energy_stable.jl")
+include("lie_utils.jl")
+include("lie_group.jl")
+include("stiefel.jl")
+include("sdc.jl")
+include("taylor.jl")
+include("laguerre.jl")
+include("parallel_time.jl")
 
 end

@@ -9,7 +9,7 @@ function record(f, key, header)
     end
 end
 cases = ("frames", "cut", "breather", "orders", "tables", "damped", "regions", "laws", "balance", "estimate", "gain", "energy", "noise", "phases", "growth", "memory", "current", "ratio")
-tut_cases = ("tut_phase", "tut_hidden", "tut_longrun", "tut_stochastic_precision")
+tut_cases = ("tut_phase", "tut_hidden", "tut_longrun", "tut_stochastic_precision", "tut_imex_ssp", "tut_geometric", "tut_lie_highorder")
 selected = isempty(ARGS) ? cases : ARGS
 for key in selected
     key in (cases..., tut_cases..., "others", "trains", "forced", "weeks") || error("Choose a measurement from $cases, $tut_cases, others, trains, forced or weeks.")

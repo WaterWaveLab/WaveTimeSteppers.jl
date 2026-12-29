@@ -34,7 +34,7 @@
 
 = The methods, written out <methods>
 
-This chapter writes out every method of the library: its formula and its coefficients, the reason for its order, the way it judges its own error, what a step costs and who found it. With these pages and a pencil, or another programming language, you can rebuild each of them. @split says which waves a method suits and @choice leads from a wave to a call, so that a first reading may pass over this chapter and return to it with a question. @glance shows them side by side. The next sections explain its columns.
+This chapter writes out every Lawson and exponential method of the library: its formula and its coefficients, the reason for its order, the way it judges its own error, what a step costs and who found it (the stiff, geometric, Lie-group and high-order families follow in @stiff-imex through @high-order). With these pages and a pencil, or another programming language, you can rebuild each of them. @split says which waves a method suits and @choice leads from a wave to a call, so that a first reading may pass over this chapter and return to it with a question. @glance shows them side by side. The next sections explain its columns.
 
 #figure(kind:table,placement:none,{
   let (head, ..rows) = data.tables.methods

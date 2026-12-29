@@ -7,7 +7,7 @@ Split the right-hand side of your equation into the motion you can solve exactly
 
 Use an array of floating point values for one field or a tuple of arrays for several. For a custom state define [`components`](@ref) and `Base.similar`. Use complex entries for rotating modes.
 
-Give [`SemilinearProblem`](@ref) the rate function first. A linear equation needs one too, a function that writes zeros, such as `(rate, u, t) -> fill!(rate, 0)`. Omit the second argument if `L = 0`. The default method is then [plainDefault](@number), also when `DiagonalLinear(nothing)` leaves every field without a rate. Supplying a linear rate, even a numerical zero, selects [shortDefault](@number). For modes with frequency `ω` and damping `γ` use `DiagonalLinear(-γ .- im .* ω)`. Positive real parts are allowed. A negative `γ` gives linear growth. Supply one scalar or array per field. For two coupled fields `PairLinear(a, b, c, d)` applies the rows `(a, b)` and `(c, d)` at each mode.
+Give [`SemilinearProblem`](@ref) the rate function first. A linear equation needs one too, a function that writes zeros, such as `(rate, u, t) -> fill!(rate, 0)`. Omit the second argument if `L = 0`. The default method is then [plainDefault](@number), also when `DiagonalLinear(nothing)` leaves every field without a rate. Supplying a linear rate, even a numerical zero, selects [shortDefault](@number). For modes with frequency `ω` and damping `γ` use `DiagonalLinear(-γ .- im .* ω)`. Positive real parts are allowed. A negative `γ` gives linear growth. Supply one scalar or array per field. For two coupled fields `PairLinear(a, b, c, d)` applies the rows `(a, b)` and `(c, d)` at each mode. For non-diagonal linear operators in physical or finite-difference space, wrap a dense or sparse matrix in [`MatrixLinear`](@ref) or provide matrix-free action and shifted linear solves with [`OperatorLinear`](@ref) (using GMRES from [Saad1986](@cite) when no custom preconditioner or solver is supplied; see [sharp fronts, implicit midpoint and IMEX](imex-ssp.md) and [matrix-operator-linear](@manual)).
 
 A uniform current changes the phase of every mode. See [lawson-methods](@manual) for the cost of putting it in `L` or in `N` ([Lawson1967](@cite)). For a slowly varying force, [exponential-methods](@manual) explains how exponential methods ([Hochbruck2010](@cite)) integrate the force against the linear motion.
 
@@ -110,6 +110,10 @@ No tolerance chooses the step of a random run, but two means can test it. The fi
 [forced](@example)
 
 The balance holds with all three steps. The loss outside the band shows that the longest of them is too long. With the step 3/8 the computation breaks down. Halve the step until the balance holds and no mean that matters to you changes any more. See [stochastic](@manual) for a comparison of five methods.
+
+## Beyond semilinear Fourier problems
+
+Problems whose natural structure is not a constant diagonal linear operator have dedicated problem types documented on four companion pages: partitioned and split Hamiltonians (`PartitionedProblem`, `SplitProblem`), variational multi-symplectic PDEs (`MultiSymplecticProblem`) and energy-stable gradient or Hamiltonian flows (`EnergyProblem`) stand on [symplectic, multi-symplectic and energy-stable methods](geometric.md); matrix Lie-group flows, nonautonomous linear equations and Stiefel or Lagrangian frames (`LieGroupProblem`, `LinearNonautonomousProblem`, `StiefelProblem`) stand on [Lie-group and Stiefel-frame integrators](lie-group.md); and arbitrary-order deferred correction, automatic-differentiation Taylor series, parallel-in-time sweeps and Laguerre stepping stand on [deferred correction, Taylor, parallel-in-time and Laguerre methods](high-order.md).
 
 ## A whole solver
 

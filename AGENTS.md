@@ -24,20 +24,30 @@ history for one trajectory.
   commits it. The laws in [controllers.jl](src/controllers.jl) propose
   the next length from the scaled error. A time is the sum of two numbers, see
   [clock.jl](src/clock.jl), so that a run ends at the time given and goes on from there.
-* [linear.jl](src/linear.jl) applies functions of a scalar or a block.
+* [linear.jl](src/linear.jl) applies functions of a scalar, a two-field block, a dense or sparse matrix (`MatrixLinear`) or a matrix-free operator (`OperatorLinear` with shifted solves via LU or GMRES).
   In [phi.jl](src/phi.jl) the four functions `φ₀,…,φ₃` (and `φ₀,…,φ₄` plus the
   cancellation-free combination `3φ₃ − φ₂` for the fifth-order exponential pairs)
   share an exponential and, near zero, a downward series recurrence. Preserve the
   limits at zero and at coincident eigenvalues. Reuse prepared coefficients for unchanged `h`.
+  Gauss–Legendre and Gauss–Lobatto quadrature rules live in [quadrature.jl](src/quadrature.jl).
+* Five post-opening integrator families share the same `TimeStepper`, `evolve!`, restart and multi-precision core:
+  [ssp.jl](src/ssp.jl), [implicit.jl](src/implicit.jl) and [imex.jl](src/imex.jl) implement SSP-RK, implicit midpoint and IMEX-RK/SBDF;
+  [symplectic.jl](src/symplectic.jl), [multisymplectic.jl](src/multisymplectic.jl) and [energy_stable.jl](src/energy_stable.jl) implement canonical splittings, Gauss–Legendre collocation, Preissmann box, SAV, IEQ and Average Vector Field;
+  [lie_utils.jl](src/lie_utils.jl), [lie_group.jl](src/lie_group.jl) and [stiefel.jl](src/stiefel.jl) implement RKMK, Magnus, commutator-free and Stiefel-frame integrators; and
+  [sdc.jl](src/sdc.jl), [taylor.jl](src/taylor.jl), [parallel_time.jl](src/parallel_time.jl) and [laguerre.jl](src/laguerre.jl) implement spectral deferred correction, automatic-differentiation Taylor series, Parareal, ParaExp and Laguerre stepping.
 * [relaxation.jl](src/relaxation.jl) adjusts the trial and elapsed time
   to conserve the supplied energy. In a noisy run [noise.jl](src/noise.jl)
   supplies two random increments, one before the motion and one after it.
   After linear propagation of the first, their covariances sum to the exact one. These options
   exclude each other.
 
-* The formulas of all methods, with their coefficients and proofs, stand in the chapter
-  [methods.typ](docs/manual/methods.typ) of the manual and in short on the page
-  [formulas.md](docs/src/formulas.md). Change both together with the code.
+* The formulas of all methods, with their coefficients and proofs, stand in the chapters
+  [methods.typ](docs/manual/methods.typ), [stiff_imex.typ](docs/manual/stiff_imex.typ),
+  [symplectic_energy.typ](docs/manual/symplectic_energy.typ), [lie_group.typ](docs/manual/lie_group.typ)
+  and [high_order.typ](docs/manual/high_order.typ) of the manual and in short on the pages
+  [formulas.md](docs/src/formulas.md), [imex-ssp.md](docs/src/imex-ssp.md),
+  [geometric.md](docs/src/geometric.md), [lie-group.md](docs/src/lie-group.md)
+  and [high-order.md](docs/src/high-order.md). Change both together with the code.
 * [ratio.jl](src/ratio.jl) estimates from two values of `N` whether the force turns
   with the free waves. The rule that leads from this number to a method stands in the
   module help, the [method table](docs/src/choose.md) and `llms.txt`.
@@ -176,11 +186,17 @@ with one thread.
 | `precision` | 41 | Arithmetic, inference and allocations |
 | `devices` | 60 | JLArrays with scalar indexing disabled |
 | `ratio` | 12 | The phase ratio of waves with a known answer, in any units |
-| `readers` | 41 | Public help, both pages, printed results and Aqua |
+| `shared_core` | 8 | Quadrature, `MatrixLinear`, `OperatorLinear`, shifted solves and `AbstractTimeProblem` |
+| `ssp_imex` | 18 | SSP-RK, implicit midpoint, IMEX-ARS and IMEX-CNAB/SBDF1–4 |
+| `symplectic` | 22 | Canonical splittings, Gauss–Legendre collocation and Preissmann box |
+| `energy_stable` | 16 | SAV, RelaxedSAV, IEQ and Average Vector Field energy laws |
+| `lie_group` | 14 | Matrix Lie-algebra maps, RKMK2–4, Magnus2–6, CF4 and Stiefel frames |
+| `high_order_pinit` | 20 | Spectral deferred correction, Taylor series, Parareal, ParaExp and Laguerre stepping |
+| `readers` | 45 | Public help, both pages, printed results and Aqua |
 
 ## Change the manual with the code
 
-The folder [docs](docs) holds the sources of the book and of the web pages, including the four progressive tutorials ([phase ratio](docs/src/tutorial-phase.md), [hidden fast damping](docs/src/tutorial-hidden.md), [long conservative runs](docs/src/tutorial-longrun.md) and [white noise, precision and custom loops](docs/src/tutorial-stochastic-precision.md); run all four standalone scripts with `make tutorials`). Examples,
+The folder [docs](docs) holds the sources of the book and of the web pages, including the seven progressive tutorials ([phase ratio](docs/src/tutorial-phase.md), [hidden fast damping](docs/src/tutorial-hidden.md), [long conservative runs](docs/src/tutorial-longrun.md), [white noise, precision and custom loops](docs/src/tutorial-stochastic-precision.md), [SSP, implicit midpoint, IMEX and Laguerre](docs/src/tutorial-imex-ssp.md), [symplectic, multi-symplectic and energy-stable](docs/src/tutorial-geometric.md) and [Lie groups, Stiefel frames, SDC, Taylor and parallel time](docs/src/tutorial-lie-highorder.md); run all seven standalone scripts with `make tutorials`). Examples,
 numbers, figures, notation and references are shared by both, and the function
 reference comes from the docstrings, so change each of them in one place only.
 Edit the first example in the README and its continuation in `docs/index.md.in`.

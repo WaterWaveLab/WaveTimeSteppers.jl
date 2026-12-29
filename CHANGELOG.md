@@ -2,6 +2,15 @@
 
 # Changelog
 
+## 0.3.0
+
+- Extend `WaveTimeSteppers.jl` with all five planned post-opening integrator families (78 new exported names, zero new package dependencies, full generic floating-point precision from `Float32` to arbitrary-precision `BigFloat` on Julia 1.10 and later) under `AGPL-3.0-only` with an optional commercial licence through Eudaemonic Enterprises Inc.:
+  - **General linear operators, SSP, implicit midpoint and IMEX:** add `AbstractTimeProblem`, `MatrixLinear`, `OperatorLinear`, `SSPMethod`, `SSPRK22`, `SSPRK33`, `SSPRK43`, `SSPRK104`, symplectic `ImplicitMidpoint`, `IMEXMethod`, `IMEXEuler`, `IMEXARS222`, `IMEXARS232`, `IMEXARS233`, `IMEXARS343`, `IMEXARS443`, `IMEXCNAB` and `IMEXSBDF(1..4)`.
+  - **Symplectic, multi-symplectic and energy-stable methods:** add `PartitionedProblem`, `SplitProblem`, `SymplecticMethod`, `SymplecticEuler`, `StormerVerlet`, `Yoshida4`, `Yoshida6`, `BlanesMoan4`, `BlanesMoan6`, `SymmetricComposition`, arbitrary-stage `GaussLegendreRK(s)`, `MultiSymplecticProblem`, `PreissmannBox`, `multisymplectic_residual`, `EnergyProblem`, `EnergyStableMethod`, `SAVCN`, `SAVBDF2`, `RelaxedSAV`, `IEQCN`, `IEQBDF2`, `AverageVectorField`, `modified_energy`, `sav_variable` and `default_energy_inner`.
+  - **Lie-group, Magnus and Stiefel-frame integrators:** add `matrix_exp`, `cayley_map`, `commutator`, `commutator!`, `dexpinv`, `dcayinv`, `hat_so3`, `vee_so3`, `LieGroupMethod`, `LieGroupProblem`, `LinearNonautonomousProblem`, `RKMK2`, `RKMK3`, `RKMK4`, `Magnus2`, `Magnus4`, `Magnus6`, `CommutatorFree4`, `StiefelProblem`, `StiefelMidpoint`, `StiefelRKMK4`, `StiefelCayley`, `orthogonality_error` and `symplectic_frame_error`.
+  - **Deferred correction, arbitrary-precision Taylor, parallel-in-time and Laguerre stepping:** add `SDC`, `TaylorJet`, `taylor_eval`, `TaylorMethod`, `Parareal`, `PararealResult`, `parareal!`, `ParaExp`, `ParaExpResult`, `paraexp!` and clean-room `LaguerreStep(1..6)` (crediting Ahmad Deeb and Vladimir Parezanović in `CONTRIBUTORS.md`).
+- Expand the synchronized documentation to a 205-page Typst manual, twenty-one searchable web pages with plain-text twins, and seven five-act assertion-checked tutorials (`tut_imex_ssp.jl`, `tut_geometric.jl` and `tut_lie_highorder.jl` added), documenting three corrections to published literature (`Causley2016` Theorem 6(3) third-order Laguerre A-stability, `Blanes2009` equations (253) and (294) misprints, and the exact two-level energy dissipation of `SAVBDF2` on undamped oscillators).
+
 ## 0.2.0
 
 - Relicence `WaveTimeSteppers.jl` from `MIT` to `AGPL-3.0-only` (free for academic, educational, open-source, and non-commercial research use) paired with an optional commercial licence handled through Eudaemonic Enterprises Inc. (`COMMERCIAL.md`); previously published `v0.1.0` and `v0.1.1` snapshots remain under their original `MIT` licence.

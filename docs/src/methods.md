@@ -1,11 +1,11 @@
 <!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
 # Methods and controllers
 
-Compare the methods available to `evolve!` and the rules for choosing the next step. See [every method written out](formulas.md) for the formulas.
+Compare the Lawson, exponential, and classical methods available to `evolve!` and the rules for choosing the next step. See [every method written out](formulas.md) for their formulas, and see the four companion pages for [sharp fronts, implicit midpoint and IMEX](imex-ssp.md), [symplectic, multi-symplectic and energy-stable methods](geometric.md), [Lie-group and Stiefel-frame integrators](lie-group.md), and [deferred correction, Taylor, parallel-in-time and Laguerre methods](high-order.md).
 
 ## Properties and linear functions
 
-Every method of this library fits the semilinear exponential-integrator framework surveyed by [Hochbruck2010](@cite), with cancellation-safe evaluation of the `φ` functions (compare the contour-integral remedy of [Kassam2005](@cite)).
+Every semilinear integrating-factor and exponential method on this page fits the framework surveyed by [Hochbruck2010](@cite), with cancellation-safe evaluation of the `φ` functions (compare the contour-integral remedy of [Kassam2005](@cite)).
 
 ```@docs
 TimeMethod

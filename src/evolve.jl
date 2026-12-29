@@ -202,7 +202,7 @@ julia> evolve!(u, pendulum, run.restart; until = 20.0).time
 20.0
 ```
 """
-function evolve!(u, p::SemilinearProblem, duration::Real; start_time::Real = 0, kwargs...)
+function evolve!(u, p::AbstractTimeProblem, duration::Real; start_time::Real = 0, kwargs...)
     C = clock_type(real_type(u))
     start = C(start_time)
     final = Moment(start) + duration
@@ -212,7 +212,7 @@ function evolve!(u, p::SemilinearProblem, duration::Real; start_time::Real = 0, 
     return advance!(u, p, start, final, doubt(duration, C), nothing; given(kwargs)...)
 end
 
-function evolve!(u, p::SemilinearProblem, times::Tuple{Real,Real}; kwargs...)
+function evolve!(u, p::AbstractTimeProblem, times::Tuple{Real,Real}; kwargs...)
     haskey(kwargs, :start_time) && throw(ArgumentError(
         "the pair (t₀, t₁) = $times gives the start already; start_time goes with a duration"))
     C = clock_type(real_type(u))
@@ -225,12 +225,12 @@ function evolve!(u, p::SemilinearProblem, times::Tuple{Real,Real}; kwargs...)
     return advance!(u, p, start, Moment(stop), sum(t -> doubt(t, C), times), nothing; given(kwargs)...)
 end
 
-function evolve!(u, p::SemilinearProblem, r::EvolutionRestart{T}; until::Real = r.final.t, kwargs...) where {T}
+function evolve!(u, p::AbstractTimeProblem, r::EvolutionRestart{T}; until::Real = r.final.t, kwargs...) where {T}
     real_type(u) === T || throw(ArgumentError("the restart belongs to a state of $T, and this one holds $(real_type(u))"))
     same_grid(u, r.state) && same_state(u, r.state) || throw(ArgumentError(
         "the state u differs from the one of the restart. Copy the field state of the restart into u to continue, or begin " *
         "a new run from the state that you changed with evolve!(u, problem, (t₀, t₁))"))
-    isequal(p.model, r.model) || throw(ArgumentError(
+    isequal(problem_model(p), r.model) || throw(ArgumentError(
         "the run began with another equation. Its restart remembers values of the former N, so begin a new run " *
         "from the time reached, evolve!(u, problem, ($(r.time.t), t₁))"))
     C, same = typeof(r.start), until == r.final.t
@@ -259,7 +259,7 @@ function given(kwargs)
     return NamedTuple(k => v for (k, v) in pairs(kwargs) if v !== nothing)
 end
 
-function advance!(u, p, start::C, final::Moment{C}, unsure, restart; method = default_method(p.linear), step = nothing,
+function advance!(u, p, start::C, final::Moment{C}, unsure, restart; method = default_method(p), step = nothing,
                   rtol = nothing, atol = nothing, first_step = nothing, max_step = nothing, controller = nothing, saveat = nothing,
                   observe = nothing, stop_after::Union{Nothing,Integer} = nothing, max_steps::Integer = 10^9,
                   rng::AbstractRNG = default_rng()) where {C}
@@ -281,7 +281,7 @@ function advance!(u, p, start::C, final::Moment{C}, unsure, restart; method = de
     run = Progress(s, final, saveat, restart)
     steps = if step === nothing
         AdaptiveSteps(u, s, final, T(something(rtol, T(1) / 10^6)), deepcopy(atol), first_step, T(something(max_step, Inf)),
-                      something(controller, default_controller(s.problem.linear)), former)
+                      something(controller, default_controller(problem_linear(s.problem))), former)
     else
         equal_steps(s, final, C(step), unsure, doubt(step, C), restart === nothing || restart.method != method ? nothing : former)
     end
@@ -302,8 +302,8 @@ function advance!(u, p, start::C, final::Moment{C}, unsure, restart; method = de
     continues = same_state(u, s.right)     # the observer may have changed the state
     checkpoint = EvolutionRestart(duplicate(u), method, steps, start, s.time, final,
                                   continues ? s.last_step : zero(T), s.last_error, s.energy, s.energy_rounding, memory(s.kernel),
-                                  s.kick === nothing ? nothing : copy(s.rng), run.times[length(run.samples)+1:end], p.model)
-    return Evolution(current_time(s), run.accepted, run.rejected, s.problem.nonlinear!.evaluations,
+                                  s.kick === nothing ? nothing : copy(s.rng), run.times[length(run.samples)+1:end], problem_model(p))
+    return Evolution(current_time(s), run.accepted, run.rejected, problem_evaluations(s.problem),
                      run.accepted == 0 ? zero(C) : run.smallest, run.largest,
                      run.times[1:length(run.samples)], run.samples, s, checkpoint)
 end
@@ -337,7 +337,7 @@ function AdaptiveSteps(u, s::TimeStepper{T}, final, rtol, atol, first_step, max_
     # The default absolute tolerance follows the size of the fields at the start of the run, not at a pause.
     kept = former isa AdaptiveSteps && (former.atol, former.rtol) == (atol, rtol) ? former.floors : nothing
     s.time == final && return AdaptiveSteps(rtol, atol, kept, max_step, controller, h)
-    floors = kept === nothing ? tolerances(atol, s.problem.linear, u, rtol, final - s.time) : kept
+    floors = kept === nothing ? tolerances(atol, problem_linear(s.problem), u, rtol, final - s.time) : kept
     iszero(h) && (h = first_trial(u, s, T(final - s.time), max_step, rtol, floors))
     return AdaptiveSteps(rtol, atol, floors, max_step, controller, h)
 end
@@ -414,10 +414,11 @@ function on_grid(steps::EqualSteps, s, m)
 end
 
 # The length of the first trial, adapted from Hairer, Nørsett and Wanner (1993), Sect. II.4, p. 169,
-# algorithm (4.14). It uses the nonlinear term alone, since the linear part costs no error.
+# algorithm (4.14). It uses the nonlinear term alone when linear motion is integrated exactly.
 function first_trial(u, s::TimeStepper{T}, remaining, max_step, rtol, atol) where {T}
+    s.rotation === nothing && return first_trial_generic(u, s, s.kernel, remaining, max_step, rtol, atol)
     longest, direction = min(abs(remaining), max_step), sign(remaining)
-    k, L, t = rate_holder(s.kernel), s.problem.linear, current_time(s)
+    k, L, t = rate_holder(s.kernel), problem_linear(s.problem), current_time(s)
     start_rate!(k, s.problem, u, t, true)
     zero_state!(s.scratch)
     d₀, d₁ = scaled_error(u, u, s.scratch, atol, rtol), scaled_error(k.first, u, s.scratch, atol, rtol)
@@ -435,6 +436,21 @@ function first_trial(u, s::TimeStepper{T}, remaining, max_step, rtol, atol) wher
     d = max(d₁, d₂)
     h₁ = iszero(d) ? longest : (1 / (100 * d))^(1 / T(error_order(s.kernel)))
     return min(100h₀, h₁, longest)
+end
+
+function first_trial_generic(u, s::TimeStepper{T}, kernel, remaining, max_step, rtol, atol) where {T}
+    longest = min(abs(remaining), max_step)
+    if s.problem isa SemilinearProblem
+        t = current_time(s)
+        s.problem.nonlinear!(s.trial, u, t)
+        add_linear!(s.trial, one(T), s.problem.linear, u)
+        zero_state!(s.scratch)
+        d₀ = scaled_error(u, u, s.scratch, atol, rtol)
+        d₁ = scaled_error(s.trial, u, s.scratch, atol, rtol)
+        h₀ = iszero(d₁) ? longest / 100 : min(d₀ / d₁ / 100, longest)
+        return max(iszero(h₀) ? longest / 10^6 : h₀, eps(T) * max(one(T), abs(T(t))))
+    end
+    return min(longest, max(longest / 100, rtol^(one(T) / T(max(1, error_order(kernel))))))
 end
 
 # What a run counts and keeps ------------------------------------------------------------------------------
@@ -495,6 +511,7 @@ duplicate(u) = copy_state!(new_state(u), u)
 
 # What each method keeps of the past -----------------------------------------------------------------------
 
+memory(k) = nothing
 memory(k::LawsonStages) = (first = k.known ? duplicate(k.first) : nothing, polynomial = memory(k.polynomial))
 memory(::Nothing) = nothing
 memory(k::ExponentialStages) = (; k.warned, k.alike, k.counted_h, k.checked,

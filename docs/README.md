@@ -21,7 +21,7 @@ make check
 
 ## Run tutorials and regenerate measurements
 
-Run all four progressive tutorials directly in Julia:
+Run all seven progressive tutorials directly in Julia:
 
 ```sh
 make tutorials
@@ -33,7 +33,7 @@ Six large curve tables (`breather.csv`, `energy.csv`, `estimate.csv`, `etd_growt
 BENCHMARKS=/path/to/WaterWaveBenchmarks make measure
 ```
 
-To regenerate only the four tutorial CSV datasets and their figures without rerunning the full benchmark sweep:
+To regenerate only the seven tutorial CSV datasets and their figures without rerunning the full benchmark sweep:
 
 ```sh
 make tut-measure

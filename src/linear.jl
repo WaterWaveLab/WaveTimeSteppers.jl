@@ -4,7 +4,8 @@
     LinearPart
 
 The linear part `L` of `du/dt = L u + N(u, t)`: [`DiagonalLinear`](@ref),
-[`PairLinear`](@ref) or [`NoLinear`](@ref).
+[`PairLinear`](@ref), [`MatrixLinear`](@ref), [`OperatorLinear`](@ref), or
+[`NoLinear`](@ref).
 """
 abstract type LinearPart end
 
@@ -121,6 +122,77 @@ true
 """
 struct NoLinear <: LinearPart end
 
+"""
+    MatrixLinear(A)
+
+The linear part `L u = A u` given by a square matrix `A` acting on a single vector
+field, such as a Chebyshev differentiation matrix or a finite-difference,
+finite-volume, or discontinuous-Galerkin diffusion operator. Works with implicit,
+IMEX ([Ascher, Ruuth and Spiteri (1997)](@cite:Ascher1997)), spectral deferred
+correction ([Dutt, Greengard and Rokhlin (2000)](@cite:Dutt2000)), Laguerre
+([Causley et al. (2016)](@cite:Causley2016)), and energy-stable methods
+([Shen, Xu and Yang (2019)](@cite:Shen2019)) via cached factorizations of
+`I − α A` in generic precision.
+
+# Example
+
+```jldoctest
+julia> using WaveTimeSteppers
+
+julia> A = [-2.0 1.0; 1.0 -2.0];
+
+julia> MatrixLinear(A)
+MatrixLinear: 2 × 2 Float64 matrix
+```
+"""
+struct MatrixLinear{M<:AbstractMatrix{<:Number}} <: LinearPart
+    matrix::M
+    function MatrixLinear(A::AbstractMatrix{<:Number})
+        size(A, 1) == size(A, 2) || throw(DimensionMismatch(
+            "MatrixLinear requires a square matrix (got $(size(A, 1)) × $(size(A, 2)))"))
+        isempty(A) && throw(ArgumentError("MatrixLinear matrix must not be empty"))
+        return new{typeof(A)}(A)
+    end
+end
+
+"""
+    OperatorLinear(apply!, solve!; growth = nothing)
+
+A matrix-free linear operator `L` supplied through two in-place callbacks:
+`apply!(out, u)` writes `L u` into `out` without modifying `u`, and
+`solve!(out, rhs, α)` solves `(I − α L) out = rhs` in place for scalar `α`
+(copying `rhs` into `out` when `α == 0`). Optional `growth = (low, high)`
+records known real-part spectral bounds on `L`. Use `OperatorLinear` with IMEX
+([Ascher, Ruuth and Spiteri (1997)](@cite:Ascher1997)), Laguerre
+([Causley et al. (2016)](@cite:Causley2016)), spectral deferred correction
+([Minion (2003)](@cite:Minion2003)), and energy-stable methods
+([Shen, Xu and Yang (2019)](@cite:Shen2019)) whenever assembling `L` as a dense
+matrix is undesirable.
+
+# Example
+
+```jldoctest
+julia> using WaveTimeSteppers
+
+julia> L = OperatorLinear((out, u) -> (out .= -10 .* u),
+                          (out, rhs, α) -> (out .= rhs ./ (1 + 10α)));
+
+julia> L
+OperatorLinear: matrix-free apply! and shifted solve!
+```
+"""
+struct OperatorLinear{A,S,G} <: LinearPart
+    apply!::A
+    solve!::S
+    growth::G
+    function OperatorLinear(apply!, solve!; growth = nothing)
+        apply! === nothing && throw(ArgumentError("OperatorLinear requires a callable apply!(out, u) callback"))
+        growth === nothing || (growth isa Tuple{Real,Real} && growth[1] <= growth[2]) ||
+            throw(ArgumentError("growth must be `nothing` or a pair (low, high) with low <= high"))
+        return new{typeof(apply!),typeof(solve!),typeof(growth)}(apply!, solve!, growth)
+    end
+end
+
 # The operator in the number type and in the memory (processor or graphics card) of the state. ----------
 
 adapt_linear(::NoLinear, u) = adapt_linear(DiagonalLinear(), u)
@@ -163,6 +235,26 @@ end
 
 has_linear(L::DiagonalLinear) = any(!isnothing, L.rates)
 has_linear(::PairLinear) = true
+has_linear(::MatrixLinear) = true
+has_linear(::OperatorLinear) = true
+has_linear(::NoLinear) = false
+
+function adapt_linear(L::MatrixLinear, u)
+    fields = components(u)
+    length(fields) == 1 || throw(ArgumentError(
+        "MatrixLinear acts on a single vector field (got $(length(fields)) fields)"))
+    x = first(fields)
+    n = length(x)
+    size(L.matrix, 1) == n || throw(DimensionMismatch(
+        "MatrixLinear of size $(size(L.matrix)) cannot act on a field of length $n"))
+    S = eltype(L.matrix) <: Complex ? Complex{real(eltype(x))} : real(eltype(x))
+    checked_type(S, x)
+    # Preserve structured matrix types (Tridiagonal, SymTridiagonal, Diagonal) when converting element type
+    A = eltype(L.matrix) === S ? L.matrix : S.(L.matrix)
+    return MatrixLinear(A)
+end
+
+adapt_linear(L::OperatorLinear, u) = L
 
 # The smallest and the largest real part of the eigenvalues, with rounding errors set to zero. ----------
 
@@ -178,6 +270,37 @@ end
 function growth_bounds(L::PairLinear, ::Type{T}) where {T}
     growth = pair_growth.(L.a, L.b, L.c, L.d)
     return min(zero(T), minimum(first, growth)), max(zero(T), maximum(last, growth))
+end
+growth_bounds(::NoLinear, ::Type{T}) where {T} = (zero(T), zero(T))
+growth_bounds(L::OperatorLinear, ::Type{T}) where {T} =
+    L.growth === nothing ? (zero(T), zero(T)) : (T(L.growth[1]), T(L.growth[2]))
+function growth_bounds(L::MatrixLinear, ::Type{T}) where {T}
+    # Bendixson–Gershgorin real-part envelope using the Hermitian part H = (A + A') / 2.
+    # Every eigenvalue of A has real part in [λ_min(H), λ_max(H)], and skew-Hermitian
+    # matrices give exact (0, 0) without calling eigvals on BigFloat.
+    A = L.matrix
+    n = size(A, 1)
+    scale = zero(T)
+    @inbounds for j in 1:n, i in 1:n
+        scale = max(scale, T(abs(A[i, j])))
+    end
+    noise = 8 * eps(T) * scale
+    low, high = zero(T), zero(T)
+    @inbounds for i in 1:n
+        d = T(real(A[i, i]))
+        r = zero(T)
+        for j in 1:n
+            j == i && continue
+            r += T(abs(A[i, j] + conj(A[j, i]))) / 2
+        end
+        lo = d - r
+        hi = d + r
+        abs(lo) <= noise && (lo = zero(T))
+        abs(hi) <= noise && (hi = zero(T))
+        low = min(low, lo)
+        high = max(high, hi)
+    end
+    return low, high
 end
 
 @inline function pair_growth(a, b, c, d)
@@ -222,6 +345,9 @@ allocate(L::DiagonalLinear, u, constant) =
     DiagonalFunction(map(λ -> λ === nothing ? nothing : similar(λ), L.rates), constant)
 allocate(L::PairLinear, u, constant) =
     PairFunction(similar(first(components(u)), Block{promote_type(eltype(L.a), eltype(L.b))}), constant)
+allocate(L::Union{MatrixLinear,OperatorLinear}, u, constant) = throw(ArgumentError(
+    "$(nameof(typeof(L))) does not support exact matrix-exponential Lawson or ETD steppers; " *
+    "use an IMEX, LaguerreStep, SDC, or GaussLegendreRK method instead"))
 
 struct Exponential{T}
     c::T
@@ -368,6 +494,143 @@ function add_linear!(v, a, L::PairLinear, u)
     z .+= a .* (L.a .* x .+ L.b .* y)
     w .+= a .* (L.c .* x .+ L.d .* y)
     return v
+end
+add_linear!(v, a, ::NoLinear, u) = v
+function add_linear!(v, a, L::MatrixLinear, u)
+    x = vec(first(components(u)))
+    z = vec(first(components(v)))
+    mul!(z, L.matrix, x, a, one(eltype(z)))
+    return v
+end
+function add_linear!(v, a, L::OperatorLinear, u)
+    tmp = new_state(u)
+    L.apply!(tmp, u)
+    add_state!(v, a, tmp)
+    return v
+end
+
+# out ← L u
+function apply_linear!(out, ::NoLinear, u)
+    zero_state!(out)
+    return out
+end
+function apply_linear!(out, L::DiagonalLinear, u)
+    map((z, λ, x) -> (λ === nothing ? fill!(z, zero(eltype(z))) : (z .= λ .* x); nothing),
+        components(out), L.rates, components(u))
+    return out
+end
+function apply_linear!(out, L::PairLinear, u)
+    (z, w), (x, y) = components(out), components(u)
+    z .= L.a .* x .+ L.b .* y
+    w .= L.c .* x .+ L.d .* y
+    map(q -> (fill!(q, zero(eltype(q))); nothing), other_fields(out))
+    return out
+end
+function apply_linear!(out, L::MatrixLinear, u)
+    mul!(vec(first(components(out))), L.matrix, vec(first(components(u))))
+    return out
+end
+function apply_linear!(out, L::OperatorLinear, u)
+    L.apply!(out, u)
+    return out
+end
+
+# Cached LU factorization for MatrixLinear shifted solves (I - α A) out = rhs.
+mutable struct ShiftedCache{T,F}
+    α::T
+    factor::F
+    valid::Bool
+end
+ShiftedCache(::Type{T}) where {T} = ShiftedCache{T,Any}(T(NaN), nothing, false)
+
+# Solve (I - α L) out = rhs in place (works for out === rhs as well).
+function solve_shifted!(out, ::NoLinear, α, rhs; cache = nothing)
+    out === rhs || copy_state!(out, rhs)
+    return out
+end
+function solve_shifted!(out, L::DiagonalLinear, α, rhs; cache = nothing)
+    iszero(α) && return (out === rhs ? out : copy_state!(out, rhs))
+    map(components(out), L.rates, components(rhs)) do z, λ, r
+        if λ === nothing
+            z === r || copyto!(z, r)
+        else
+            @inbounds for i in eachindex(z, r)
+                li = λ isa Number ? λ : λ[i]
+                denom = one(α * li) - α * li
+                iszero(denom) && throw(DomainError(α, "the shifted linear operator (I - α L) is singular at mode $i (1 - α λ = 0)"))
+                z[i] = r[i] / denom
+            end
+        end
+        nothing
+    end
+    return out
+end
+function solve_shifted!(out, L::PairLinear, α, rhs; cache = nothing)
+    iszero(α) && return (out === rhs ? out : copy_state!(out, rhs))
+    (zx, zy), (rx, ry) = components(out), components(rhs)
+    @inbounds for i in eachindex(zx, zy, rx, ry)
+        ai = L.a isa Number ? L.a : L.a[i]
+        bi = L.b isa Number ? L.b : L.b[i]
+        ci = L.c isa Number ? L.c : L.c[i]
+        di = L.d isa Number ? L.d : L.d[i]
+        m11 = one(α * ai) - α * ai
+        m12 = -α * bi
+        m21 = -α * ci
+        m22 = one(α * di) - α * di
+        r1, r2 = rx[i], ry[i]
+        # Partial pivoting avoids squaring large rates in a 2 × 2 determinant.
+        if abs(m11) >= abs(m21)
+            iszero(m11) && throw(DomainError(α, "the shifted 2 × 2 PairLinear operator (I - α L) is singular at index $i"))
+            f = m21 / m11
+            piv = m22 - f * m12
+            iszero(piv) && throw(DomainError(α, "the shifted 2 × 2 PairLinear operator (I - α L) is singular at index $i"))
+            y = (r2 - f * r1) / piv
+            x = (r1 - m12 * y) / m11
+        else
+            f = m11 / m21
+            piv = m12 - f * m22
+            iszero(piv) && throw(DomainError(α, "the shifted 2 × 2 PairLinear operator (I - α L) is singular at index $i"))
+            y = (r1 - f * r2) / piv
+            x = (r2 - m22 * y) / m21
+        end
+        zx[i] = x
+        zy[i] = y
+    end
+    map((q, r) -> (q === r || copyto!(q, r); nothing), other_fields(out), other_fields(rhs))
+    return out
+end
+function solve_shifted!(out, L::MatrixLinear, α, rhs; cache = nothing)
+    iszero(α) && return (out === rhs ? out : copy_state!(out, rhs))
+    z = vec(first(components(out)))
+    r = vec(first(components(rhs)))
+    T = typeof(α)
+    F = if cache isa ShiftedCache && cache.valid && cache.α == α
+        cache.factor
+    else
+        S = promote_type(eltype(L.matrix), eltype(z), T)
+        M = Matrix{S}(I, size(L.matrix, 1), size(L.matrix, 2)) .- S(α) .* L.matrix
+        fac = lu(M; check = false)
+        issuccess(fac) || throw(DomainError(α, "the shifted linear matrix (I - α A) is singular for α = $α"))
+        if cache isa ShiftedCache
+            cache.α = T(α)
+            cache.factor = fac
+            cache.valid = true
+        end
+        fac
+    end
+    if z === r
+        ldiv!(F, z)
+    else
+        ldiv!(z, F, r)
+    end
+    return out
+end
+function solve_shifted!(out, L::OperatorLinear, α, rhs; cache = nothing)
+    iszero(α) && return (out === rhs ? out : copy_state!(out, rhs))
+    L.solve! === nothing && throw(ArgumentError(
+        "OperatorLinear was constructed with solve! = nothing; supply solve!(out, rhs, α) for implicit or IMEX stepping"))
+    L.solve!(out, rhs, α)
+    return out
 end
 
 # exp(hL) for one h at a time

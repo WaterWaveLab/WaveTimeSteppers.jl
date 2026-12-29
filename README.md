@@ -3,10 +3,12 @@
 # WaveTimeSteppers.jl
 
 How far can a wave travel before the numerical phase drifts? WaveTimeSteppers
-advances `du/dt = L u + N(u, t)`. The constant linear part `L` acts separately
-on each Fourier mode. All methods except `ClassicalRK4()` integrate that part
-exactly. A free wave then has no time discretisation error. The steps still
-have to follow `N`, which couples the modes.
+advances `du/dt = L u + N(u, t)` with exponential and integrating-factor methods
+that integrate every free Fourier mode exactly, alongside strong-stability-preserving,
+implicit midpoint and IMEX schemes for sharp fronts and non-diagonal linear operators,
+symplectic, multi-symplectic and energy-stable methods, Lie-group, Magnus and
+Stiefel-frame integrators, and spectral deferred correction, arbitrary-precision
+Taylor, parallel-in-time and Laguerre steppers.
 
 ## Install
 
@@ -66,7 +68,10 @@ With a linear part `evolve!` starts with `ETDRK43()`. Without one it uses
 `method = LawsonDP54()`. Otherwise use the
 [method table](https://waterwavelab.org/docs/WaveTimeSteppers/choose.html).
 Compare the work at the same final error. Under white noise keep the default
-and take equal steps forward in time.
+and take equal steps forward in time. For sharp fronts, Hamiltonian or
+energy-stable waves, manifold dynamics, arbitrary-precision series or
+parallel-in-time runs, see the four companion method pages and seven tutorials
+in the online documentation.
 
 ## Check the answer
 

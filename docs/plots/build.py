@@ -5,6 +5,7 @@ import sys
 import breather, orders, damped as damped_plot, work, balance, gain, estimate, energy, noise, phases, growth, long, pays, ratio, weeks
 import regions, laws, trees, weights, coefficients
 import tut_phase, tut_hidden, tut_longrun, tut_stochastic_precision
+import tut_imex_ssp, tut_geometric, tut_lie_highorder
 import comparison as bench
 from style import docs, values, rows
 from quantities import measured, tolerance

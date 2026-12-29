@@ -25,6 +25,15 @@ function Base.show(io::IO, L::PairLinear)
           ", c = ", size_text(L.c), ", d = ", size_text(L.d))
 end
 
+function Base.show(io::IO, L::MatrixLinear)
+    print(io, "MatrixLinear: ", sizes(L.matrix), " ", eltype(L.matrix), " matrix")
+end
+
+function Base.show(io::IO, L::OperatorLinear)
+    print(io, L.solve! === nothing ? "OperatorLinear: matrix-free apply! only" :
+              "OperatorLinear: matrix-free apply! and shifted solve!")
+end
+
 function Base.show(io::IO, noise::WhiteNoise)
     amplitude(::Nothing) = "none"
     amplitude(σ::Number) = string(σ)

@@ -5,7 +5,11 @@
 
 using Test
 
-const GROUPS = ["reference", "orders", "linear", "stepping", "restarts", "relaxation", "messages", "clock", "noise", "precision", "devices", "ratio", "readers"]
+const GROUPS = [
+    "reference", "orders", "linear", "stepping", "restarts", "relaxation",
+    "messages", "clock", "noise", "precision", "devices", "ratio", "readers",
+    "shared_core", "ssp_imex", "symplectic", "energy_stable", "lie_group", "high_order_pinit",
+]
 const chosen = isempty(ARGS) ? GROUPS : ARGS
 issubset(chosen, GROUPS) || error("the groups of checks are $(join(GROUPS, ", ")) (got $(join(ARGS, ", ")))")
 

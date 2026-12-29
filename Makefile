@@ -7,7 +7,7 @@ export OMP_NUM_THREADS = 1
 export OPENBLAS_NUM_THREADS = 1
 export JULIA_NUM_THREADS = 1
 export RAYON_NUM_THREADS = 1
-PAGES = index tutorial-phase tutorial-hidden tutorial-longrun tutorial-stochastic-precision equation models choose run estimate formulas problems reference methods
+PAGES = index tutorial-phase tutorial-hidden tutorial-longrun tutorial-stochastic-precision tutorial-imex-ssp tutorial-geometric tutorial-lie-highorder equation models choose run estimate formulas imex-ssp geometric lie-group high-order problems reference methods
 
 .NOTPARALLEL:
 .PHONY: docs check tutorials measure waves growth others trains forced tut-measure weeks figures
@@ -29,7 +29,7 @@ trains:
 forced:
 	$(JULIA) --startup-file=no -O2 --threads=8 --project=. docs/measure.jl forced
 tut-measure:
-	$(JULIA) --startup-file=no -O1 --project=. docs/measure.jl tut_phase tut_hidden tut_longrun tut_stochastic_precision
+	$(JULIA) --startup-file=no -O1 --project=. docs/measure.jl tut_phase tut_hidden tut_longrun tut_stochastic_precision tut_imex_ssp tut_geometric tut_lie_highorder
 weeks:
 	$(JULIA) --startup-file=no -O3 --project=. docs/measure.jl weeks
 figures:

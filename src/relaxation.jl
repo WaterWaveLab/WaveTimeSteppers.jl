@@ -48,6 +48,8 @@ struct Relaxation{M<:TimeMethod}
     function Relaxation(method::TimeMethod; frame::Symbol = :physical)
         method isa LawsonAdamsBashforth && throw(ArgumentError(
             "Relaxation changes the length of each step, and LawsonAdamsBashforth needs equal steps; choose a Runge–Kutta method such as LawsonRK4()"))
+        allows_relaxation(method) || throw(ArgumentError(
+            "Relaxation changes the length of each step, which $(nameof(typeof(method))) does not support; choose a one-step method"))
         frame in (:physical, :interaction) || throw(ArgumentError("the frame is :physical or :interaction (got :$frame)"))
         return new{typeof(method)}(method, frame)
     end
@@ -85,10 +87,10 @@ function relax!(s, method::Relaxation, u, h::T, short) where {T}
     r = T(energy(s.problem, s.trial)) - s.energy
     abs(r) <= energy_tolerance(s) && return one(T)
     γ = T(NaN)
-    if method.frame === :interaction && has_linear(s.problem.linear)
-        rotate!(s.trial, s.rotation, s.problem.linear, -h)
-        γ = relax_along!(s, u, r, γ -> rotate!(s.scratch, s.rotation, s.problem.linear, γ * h))
-        isnan(γ) && rotate!(s.trial, s.rotation, s.problem.linear, h)
+    if method.frame === :interaction && s.rotation !== nothing && has_linear(problem_linear(s.problem))
+        rotate!(s.trial, s.rotation, problem_linear(s.problem), -h)
+        γ = relax_along!(s, u, r, γ -> rotate!(s.scratch, s.rotation, problem_linear(s.problem), γ * h))
+        isnan(γ) && rotate!(s.trial, s.rotation, problem_linear(s.problem), h)
     end
     isnan(γ) && (γ = relax_along!(s, u, r, γ -> nothing))
     return isnan(γ) && !short && rests(s, u, r) ? one(T) : γ

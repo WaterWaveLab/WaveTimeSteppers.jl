@@ -3,10 +3,12 @@
 # WaveTimeSteppers.jl
 
 How far can a wave travel before the numerical phase drifts? WaveTimeSteppers
-advances `du/dt = L u + N(u, t)`. The constant linear part `L` acts separately
-on each Fourier mode. All methods except `ClassicalRK4()` integrate that part
-exactly. A free wave then has no time discretisation error. The steps still
-have to follow `N`, which couples the modes.
+advances `du/dt = L u + N(u, t)` with exponential and integrating-factor methods
+that integrate every free Fourier mode exactly, alongside strong-stability-preserving,
+implicit midpoint and IMEX schemes for sharp fronts and non-diagonal linear operators,
+symplectic, multi-symplectic and energy-stable methods, Lie-group, Magnus and
+Stiefel-frame integrators, and spectral deferred correction, arbitrary-precision
+Taylor, parallel-in-time and Laguerre steppers.
 
 ## Install
 
@@ -123,13 +125,13 @@ The grid, boundary conditions and products belong to your equation. For parallel
 
 ## Follow a tutorial
 
-Four progressive, assertion-checked tutorials mirror [tutorials](@manual) step for step. Begin with [choosing a method with the phase ratio](tutorial-phase.md), continue to [catching deceived error estimates and hidden fast damping](tutorial-hidden.md), explore [long, conservative and resumable runs](tutorial-longrun.md), and finish with [mastering white-noise statistics, extended precision and custom loops](tutorial-stochastic-precision.md).
+Seven progressive, assertion-checked tutorials mirror [tutorials](@manual) step for step. Begin with [choosing a method with the phase ratio](tutorial-phase.md), continue to [catching deceived error estimates and hidden fast damping](tutorial-hidden.md), explore [long, conservative and resumable runs](tutorial-longrun.md), and master [white-noise statistics, extended precision and custom loops](tutorial-stochastic-precision.md). For non-diagonal stiff, geometric, manifold and high-order problems, work through [SSP, implicit midpoint, IMEX and Laguerre stepping](tutorial-imex-ssp.md), [symplectic, multi-symplectic and energy-stable integration](tutorial-geometric.md), and [Lie groups, Stiefel frames, SDC, Taylor and parallel-in-time methods](tutorial-lie-highorder.md).
 
 ## Where to go next
 
 Try [nine equations](models.md) in one short program. Each has an exact wave or an energy balance to check.
 
-The page [Choose a method](choose.md) shows how to compare two methods on your own wave, at the same final error, and [every method written out](formulas.md) gives the formula, the coefficients and the source of each. See [how to write another equation](equation.md) and [how to save or resume a run](run.md#Pause-and-keep-all-the-samples). When a run stops or its answer looks wrong, try [these remedies](problems.md).
+The page [Choose a method](choose.md) shows how to compare two methods on your own wave at the same final error, and [every method written out](formulas.md) gives the formula, coefficients and source of every Lawson and exponential integrator. Four companion pages document the structure-preserving, stiff and high-order families: [sharp fronts, implicit midpoint and IMEX](imex-ssp.md), [symplectic, multi-symplectic and energy-stable methods](geometric.md), [Lie-group and Stiefel-frame integrators](lie-group.md), and [deferred correction, Taylor, parallel-in-time and Laguerre methods](high-order.md). See [how to write another equation](equation.md) and [how to save or resume a run](run.md#Pause-and-keep-all-the-samples). When a run stops or its answer looks wrong, try [these remedies](problems.md).
 
 If `?evolve!` or `?step!` shows WaterWaveBase first, scroll to `evolve!(u, problem, duration; …)` or `step!(u, stepper, h)`. The library implements these calls. See [`evolve!`](@ref) and [`step!`](@ref) for all the options. A restart retains pending samples. Pass your `observe` function again.
 
