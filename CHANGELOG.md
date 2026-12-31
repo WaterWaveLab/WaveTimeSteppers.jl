@@ -2,6 +2,12 @@
 
 # Changelog
 
+## 0.3.2
+
+Collect Linux stable test coverage via `Pkg.test(coverage = true)` with Codecov
+upload in GitHub Actions and prepare untagged registration for Julia's `General`
+registry.
+
 ## 0.3.1
 
 - Add seven new static SVG illustrations (`soliton_modes`, `fast_turn`, `noisy_paths`, `pulse_cells`, `orbit_speed`, `triad_actions`, and `body_axes`) and seven synchronized animations (`soliton_travel`, `missed_decay`, `breather_focus`, `ensemble_law`, `pulse_sign`, `orbit_drift`, and `mode_transfer`) as looping GIFs for the online documentation paired with multi-panel static key-frame SVG montages in the Typst manual across all seven tutorials.

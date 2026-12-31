@@ -3,7 +3,7 @@ cff-version: 1.2.0
 message: "Please cite this version of WaveTimeSteppers.jl when you use it in research."
 type: software
 title: WaveTimeSteppers.jl
-version: "0.3.1"
+version: "0.3.2"
 authors:
   - given-names: Denys
     family-names: Dutykh
